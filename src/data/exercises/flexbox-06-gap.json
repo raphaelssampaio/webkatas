@@ -1,0 +1,36 @@
+{
+  "id": "flexbox-06-gap",
+  "trail": "flexbox",
+  "order": 6,
+  "title": {
+    "pt": "Gap",
+    "en": "Gap",
+    "es": "Gap",
+    "it": "Gap",
+    "fr": "Gap",
+    "de": "Gap"
+  },
+  "theory": {
+    "pt": "Antes da propriedade `gap`, espaçar itens flex exigia `margin` em cada item — o que criava espaço extra indesejado nas bordas do container, exigindo ajustes manuais. `gap` resolve isso de forma direta: define o espaço entre os itens sem afetar a borda externa do container.\nHoje, `gap` é suportado tanto em flexbox quanto em grid, tornando-se a forma padrão de espaçar itens em qualquer layout moderno.",
+    "en": "Before the `gap` property, spacing flex items required `margin` on each item — which created unwanted extra space at the container's edges, needing manual adjustments. `gap` solves this directly: it sets the space between items without affecting the container's outer edge.\nToday, `gap` is supported in both flexbox and grid, making it the standard way to space items in any modern layout.",
+    "es": "Antes de la propiedad `gap`, espaciar ítems flex requería `margin` en cada ítem — lo que creaba espacio extra no deseado en los bordes del contenedor, exigiendo ajustes manuales. `gap` resuelve esto directamente: define el espacio entre los ítems sin afectar el borde externo del contenedor.\nHoy, `gap` es compatible tanto con flexbox como con grid, convirtiéndose en la forma estándar de espaciar ítems en cualquier layout moderno.",
+    "it": "Prima della proprietà `gap`, spaziare gli elementi flex richiedeva `margin` su ciascun elemento — il che creava spazio extra indesiderato ai bordi del contenitore, richiedendo aggiustamenti manuali. `gap` risolve questo direttamente: definisce lo spazio tra gli elementi senza influenzare il bordo esterno del contenitore.\nOggi, `gap` è supportato sia in flexbox che in grid, diventando il modo standard per spaziare elementi in qualsiasi layout moderno.",
+    "fr": "Avant la propriété `gap`, espacer des éléments flex nécessitait des `margin` sur chaque élément — ce qui créait un espace supplémentaire indésirable sur les bords du conteneur, nécessitant des ajustements manuels. `gap` résout cela directement : il définit l'espace entre les éléments sans affecter le bord externe du conteneur.\nAujourd'hui, `gap` est pris en charge à la fois en flexbox et en grid, devenant la façon standard d'espacer les éléments dans toute mise en page moderne.",
+    "de": "Vor der Eigenschaft `gap` erforderte das Abstandhalten von Flex-Items `margin` auf jedem Element — was unerwünschten zusätzlichen Platz an den Rändern des Containers schuf und manuelle Anpassungen nötig machte. `gap` löst das direkt: Es legt den Abstand zwischen Elementen fest, ohne den äußeren Rand des Containers zu beeinflussen.\nHeute wird `gap` sowohl in Flexbox als auch in Grid unterstützt und ist damit die Standardmethode, um Elemente in jedem modernen Layout zu beabstanden."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: flex;` e `gap: 16px;`, contendo 3 `<div>` filhos, sem usar `margin`.",
+    "en": "Create a `<div class=\"container\">` with `display: flex;` and `gap: 16px;`, containing 3 child `<div>`s, without using `margin`.",
+    "es": "Crea un `<div class=\"container\">` con `display: flex;` y `gap: 16px;`, conteniendo 3 `<div>` hijos, sin usar `margin`.",
+    "it": "Crea un `<div class=\"container\">` con `display: flex;` e `gap: 16px;`, contenente 3 `<div>` figli, senza usare `margin`.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: flex;` et `gap: 16px;`, contenant 3 `<div>` enfants, sans utiliser `margin`.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: flex;` und `gap: 16px;`, das 3 `<div>`-Kinder enthält, ohne `margin` zu verwenden."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: flex; gap: 16px; }\n</style>\n<div class=\"container\">\n  <div>1</div>\n  <div>2</div>\n  <div>3</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).display === 'flex'",
+    "getComputedStyle(document.querySelector('.container')).columnGap === '16px'",
+    "document.querySelectorAll('.container > div').length === 3"
+  ]
+}

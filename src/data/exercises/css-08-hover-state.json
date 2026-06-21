@@ -1,0 +1,35 @@
+{
+  "id": "css-08-hover-state",
+  "trail": "css",
+  "order": 8,
+  "title": {
+    "pt": "Estado hover",
+    "en": "Hover state",
+    "es": "Estado hover",
+    "it": "Stato hover",
+    "fr": "État hover",
+    "de": "Hover-Zustand"
+  },
+  "theory": {
+    "pt": "A pseudo-classe `:hover` aplica estilos enquanto o mouse está sobre um elemento, sem precisar de nenhuma linha de JavaScript. Ela é uma das formas mais simples de dar feedback visual ao usuário — por exemplo, mudar a cor de um botão para indicar que ele é clicável.\nComo `:hover` depende de um ponteiro físico, ele não tem efeito direto em telas de toque, mas o estilo \"normal\" do elemento continua valendo perfeitamente.",
+    "en": "The `:hover` pseudo-class applies styles while the mouse is over an element, with zero JavaScript needed. It's one of the simplest ways to give visual feedback to the user — for example, changing a button's color to signal it's clickable.\nSince `:hover` relies on a physical pointer, it has no direct effect on touchscreens, but the element's \"normal\" style still applies perfectly fine.",
+    "es": "La pseudoclase `:hover` aplica estilos mientras el ratón está sobre un elemento, sin necesitar ninguna línea de JavaScript. Es una de las formas más simples de dar retroalimentación visual al usuario — por ejemplo, cambiar el color de un botón para indicar que es clicable.\nComo `:hover` depende de un puntero físico, no tiene efecto directo en pantallas táctiles, pero el estilo \"normal\" del elemento sigue aplicándose perfectamente.",
+    "it": "La pseudo-classe `:hover` applica stili mentre il mouse è sopra un elemento, senza bisogno di una sola riga di JavaScript. È uno dei modi più semplici per dare un feedback visivo all'utente — ad esempio, cambiare il colore di un bottone per indicare che è cliccabile.\nPoiché `:hover` dipende da un puntatore fisico, non ha effetto diretto sugli schermi touch, ma lo stile \"normale\" dell'elemento continua ad applicarsi perfettamente.",
+    "fr": "La pseudo-classe `:hover` applique des styles tant que la souris survole un élément, sans aucune ligne de JavaScript. C'est l'une des façons les plus simples de donner un retour visuel à l'utilisateur — par exemple, changer la couleur d'un bouton pour indiquer qu'il est cliquable.\nComme `:hover` dépend d'un pointeur physique, il n'a pas d'effet direct sur les écrans tactiles, mais le style \"normal\" de l'élément continue de s'appliquer parfaitement.",
+    "de": "Die Pseudoklasse `:hover` wendet Stile an, solange sich die Maus über einem Element befindet, ganz ohne JavaScript. Sie ist eine der einfachsten Möglichkeiten, dem Nutzer visuelles Feedback zu geben — etwa die Farbe eines Buttons zu ändern, um anzuzeigen, dass er klickbar ist.\nDa `:hover` einen physischen Zeiger voraussetzt, hat es auf Touchscreens keine direkte Wirkung, aber der \"normale\" Stil des Elements gilt weiterhin einwandfrei."
+  },
+  "instructions": {
+    "pt": "Crie um `<button>` e, em um `<style>`, defina uma regra `button:hover` que mude o `background-color` do botão.",
+    "en": "Create a `<button>` and, in a `<style>` tag, define a `button:hover` rule that changes the button's `background-color`.",
+    "es": "Crea un `<button>` y, en un `<style>`, define una regla `button:hover` que cambie el `background-color` del botón.",
+    "it": "Crea un `<button>` e, in uno `<style>`, definisci una regola `button:hover` che cambi il `background-color` del bottone.",
+    "fr": "Créez un `<button>` et, dans une balise `<style>`, définissez une règle `button:hover` qui change le `background-color` du bouton.",
+    "de": "Erstelle einen `<button>` und definiere in einem `<style>`-Tag eine Regel `button:hover`, die die `background-color` des Buttons ändert."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  button { background-color: #e2e8f0; }\n  button:hover { background-color: #f59e0b; }\n</style>\n<button>Click me</button>",
+  "tests": [
+    "document.querySelector('button') !== null",
+    "(function(){ for (var s = 0; s < document.styleSheets.length; s++) { var rules = document.styleSheets[s].cssRules; for (var i = 0; i < rules.length; i++) { var r = rules[i]; if (r.selectorText && r.selectorText.indexOf(':hover') !== -1 && r.style.backgroundColor) { return true; } } } return false; })()"
+  ]
+}

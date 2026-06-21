@@ -1,0 +1,35 @@
+{
+  "id": "css-06-colors-backgrounds",
+  "trail": "css",
+  "order": 6,
+  "title": {
+    "pt": "Cores e fundos",
+    "en": "Colors and backgrounds",
+    "es": "Colores y fondos",
+    "it": "Colori e sfondi",
+    "fr": "Couleurs et fonds",
+    "de": "Farben und Hintergründe"
+  },
+  "theory": {
+    "pt": "A legibilidade de um texto depende do contraste entre `color` (cor do texto) e `background-color` (cor de fundo). Combinações de baixo contraste, como cinza claro sobre branco, dificultam a leitura para qualquer pessoa — e tornam o conteúdo praticamente ilegível para quem tem baixa visão.\nEscolher cores não é só estética: é uma decisão de acessibilidade.",
+    "en": "Text readability depends on the contrast between `color` (text color) and `background-color`. Low-contrast combinations, like light gray on white, make reading harder for anyone — and can make content nearly unreadable for people with low vision.\nChoosing colors isn't just aesthetics: it's an accessibility decision.",
+    "es": "La legibilidad de un texto depende del contraste entre `color` (color del texto) y `background-color` (color de fondo). Las combinaciones de bajo contraste, como gris claro sobre blanco, dificultan la lectura para cualquiera — y pueden hacer el contenido casi ilegible para personas con baja visión.\nElegir colores no es solo estética: es una decisión de accesibilidad.",
+    "it": "La leggibilità di un testo dipende dal contrasto tra `color` (colore del testo) e `background-color` (colore di sfondo). Combinazioni a basso contrasto, come grigio chiaro su bianco, rendono la lettura difficile per chiunque — e possono rendere il contenuto quasi illeggibile per persone con bassa vista.\nScegliere i colori non è solo estetica: è una decisione di accessibilità.",
+    "fr": "La lisibilité d'un texte dépend du contraste entre `color` (couleur du texte) et `background-color` (couleur de fond). Les combinaisons à faible contraste, comme du gris clair sur blanc, rendent la lecture difficile pour tout le monde — et peuvent rendre le contenu quasiment illisible pour les personnes malvoyantes.\nChoisir des couleurs n'est pas qu'une question d'esthétique : c'est une décision d'accessibilité.",
+    "de": "Die Lesbarkeit von Text hängt vom Kontrast zwischen `color` (Textfarbe) und `background-color` (Hintergrundfarbe) ab. Kontrastarme Kombinationen, wie helles Grau auf Weiß, erschweren das Lesen für alle — und können Inhalte für sehbehinderte Menschen fast unlesbar machen.\nFarben zu wählen ist nicht nur Ästhetik: Es ist eine Entscheidung zur Barrierefreiheit."
+  },
+  "instructions": {
+    "pt": "Crie uma classe `.card` com `background-color: #1e293b;` e `color: #ffffff;`, e aplique-a em um `<div>`.",
+    "en": "Create a `.card` class with `background-color: #1e293b;` and `color: #ffffff;`, and apply it to a `<div>`.",
+    "es": "Crea una clase `.card` con `background-color: #1e293b;` y `color: #ffffff;`, y aplícala a un `<div>`.",
+    "it": "Crea una classe `.card` con `background-color: #1e293b;` e `color: #ffffff;`, e applicala a un `<div>`.",
+    "fr": "Créez une classe `.card` avec `background-color: #1e293b;` et `color: #ffffff;`, et appliquez-la à un `<div>`.",
+    "de": "Erstelle eine Klasse `.card` mit `background-color: #1e293b;` und `color: #ffffff;` und wende sie auf ein `<div>` an."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .card { background-color: #1e293b; color: #ffffff; }\n</style>\n<div class=\"card\">Card</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.card')).backgroundColor === 'rgb(30, 41, 59)'",
+    "getComputedStyle(document.querySelector('.card')).color === 'rgb(255, 255, 255)'"
+  ]
+}

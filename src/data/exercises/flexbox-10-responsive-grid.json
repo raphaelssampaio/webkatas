@@ -1,0 +1,36 @@
+{
+  "id": "flexbox-10-responsive-grid",
+  "trail": "flexbox",
+  "order": 10,
+  "title": {
+    "pt": "Grid responsivo",
+    "en": "Responsive grid",
+    "es": "Grid responsivo",
+    "it": "Grid responsive",
+    "fr": "Grille responsive",
+    "de": "Responsives Grid"
+  },
+  "theory": {
+    "pt": "Criar um grid que se adapta ao tamanho da tela sem media queries é possível combinando três ingredientes: `repeat()` para evitar repetir a mesma definição de coluna várias vezes, `auto-fit` para ajustar automaticamente quantas colunas cabem, e `minmax(150px, 1fr)` para garantir que cada coluna tenha no mínimo 150px mas possa crescer igualmente até ocupar o espaço disponível.\nO resultado: o número de colunas se ajusta automaticamente conforme a tela fica mais larga ou mais estreita, sem nenhuma linha de JavaScript.",
+    "en": "Building a grid that adapts to screen size without media queries is possible by combining three ingredients: `repeat()` to avoid repeating the same column definition multiple times, `auto-fit` to automatically adjust how many columns fit, and `minmax(150px, 1fr)` to guarantee each column is at least 150px wide but can grow equally to fill available space.\nThe result: the number of columns adjusts automatically as the screen gets wider or narrower, with zero JavaScript.",
+    "es": "Crear un grid que se adapta al tamaño de la pantalla sin media queries es posible combinando tres ingredientes: `repeat()` para evitar repetir la misma definición de columna varias veces, `auto-fit` para ajustar automáticamente cuántas columnas caben, y `minmax(150px, 1fr)` para garantizar que cada columna tenga al menos 150px pero pueda crecer igualmente hasta ocupar el espacio disponible.\nEl resultado: el número de columnas se ajusta automáticamente a medida que la pantalla se hace más ancha o más angosta, sin ninguna línea de JavaScript.",
+    "it": "Creare un grid che si adatta alla dimensione dello schermo senza media query è possibile combinando tre ingredienti: `repeat()` per evitare di ripetere la stessa definizione di colonna più volte, `auto-fit` per adattare automaticamente quante colonne entrano, e `minmax(150px, 1fr)` per garantire che ogni colonna sia larga almeno 150px ma possa crescere ugualmente fino a occupare lo spazio disponibile.\nIl risultato: il numero di colonne si adatta automaticamente man mano che lo schermo si allarga o si restringe, senza una sola riga di JavaScript.",
+    "fr": "Créer une grille qui s'adapte à la taille de l'écran sans media queries est possible en combinant trois ingrédients : `repeat()` pour éviter de répéter la même définition de colonne plusieurs fois, `auto-fit` pour ajuster automatiquement le nombre de colonnes qui tiennent, et `minmax(150px, 1fr)` pour garantir que chaque colonne fasse au moins 150px mais puisse grandir également jusqu'à occuper l'espace disponible.\nLe résultat : le nombre de colonnes s'ajuste automatiquement selon que l'écran s'élargit ou se rétrécit, sans aucune ligne de JavaScript.",
+    "de": "Ein Grid zu erstellen, das sich ohne Media Queries an die Bildschirmgröße anpasst, ist möglich, indem man drei Zutaten kombiniert: `repeat()`, um die gleiche Spaltendefinition nicht mehrfach zu wiederholen, `auto-fit`, um automatisch anzupassen, wie viele Spalten passen, und `minmax(150px, 1fr)`, um zu garantieren, dass jede Spalte mindestens 150px breit ist, aber gleichmäßig wachsen kann, um den verfügbaren Platz zu füllen.\nDas Ergebnis: Die Anzahl der Spalten passt sich automatisch an, wenn der Bildschirm breiter oder schmaler wird — ganz ohne JavaScript."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: grid;` e `grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));`, contendo 4 `<div>` filhos.",
+    "en": "Create a `<div class=\"container\">` with `display: grid;` and `grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));`, containing 4 child `<div>`s.",
+    "es": "Crea un `<div class=\"container\">` con `display: grid;` y `grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));`, conteniendo 4 `<div>` hijos.",
+    "it": "Crea un `<div class=\"container\">` con `display: grid;` e `grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));`, contenente 4 `<div>` figli.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: grid;` et `grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));`, contenant 4 `<div>` enfants.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: grid;` und `grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));`, das 4 `<div>`-Kinder enthält."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }\n</style>\n<div class=\"container\">\n  <div>1</div>\n  <div>2</div>\n  <div>3</div>\n  <div>4</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).display === 'grid'",
+    "document.querySelectorAll('.container > div').length === 4",
+    "(function(){ for (var s = 0; s < document.styleSheets.length; s++) { var rules = document.styleSheets[s].cssRules; for (var i = 0; i < rules.length; i++) { var r = rules[i]; if (r.selectorText && r.selectorText.indexOf('.container') !== -1 && r.style.gridTemplateColumns && r.style.gridTemplateColumns.indexOf('auto-fit') !== -1) { return true; } } } return false; })()"
+  ]
+}

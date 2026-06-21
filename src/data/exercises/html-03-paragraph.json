@@ -1,0 +1,36 @@
+{
+  "id": "html-03-paragraph",
+  "trail": "html",
+  "order": 3,
+  "title": {
+    "pt": "Parágrafos",
+    "en": "Paragraphs",
+    "es": "Párrafos",
+    "it": "Paragrafi",
+    "fr": "Paragraphes",
+    "de": "Absätze"
+  },
+  "theory": {
+    "pt": "O elemento `<p>` representa um bloco de texto corrido — um parágrafo. Diferente de uma `<div>`, que não tem significado próprio, `<p>` comunica que aquele conteúdo é texto narrativo, o que os navegadores usam para aplicar espaçamento padrão e o que tecnologias assistivas usam para anunciar \"parágrafo\" ao usuário.\nUsar a tag certa pelo significado certo é a base da acessibilidade na web.",
+    "en": "The `<p>` element represents a block of running text — a paragraph. Unlike a `<div>`, which carries no inherent meaning, `<p>` communicates that the content is narrative text, which browsers use to apply default spacing and which assistive technologies use to announce \"paragraph\" to the user.\nUsing the right tag for the right meaning is the foundation of web accessibility.",
+    "es": "El elemento `<p>` representa un bloque de texto corrido — un párrafo. A diferencia de un `<div>`, que no tiene significado propio, `<p>` comunica que ese contenido es texto narrativo, lo que los navegadores usan para aplicar espaciado por defecto y lo que las tecnologías de asistencia usan para anunciar \"párrafo\" al usuario.\nUsar la etiqueta correcta según su significado es la base de la accesibilidad web.",
+    "it": "L'elemento `<p>` rappresenta un blocco di testo continuo — un paragrafo. A differenza di un `<div>`, che non ha un significato proprio, `<p>` comunica che quel contenuto è testo narrativo, cosa che i browser usano per applicare una spaziatura predefinita e che le tecnologie assistive usano per annunciare \"paragrafo\" all'utente.\nUsare il tag giusto in base al significato giusto è la base dell'accessibilità web.",
+    "fr": "L'élément `<p>` représente un bloc de texte courant — un paragraphe. Contrairement à une `<div>`, qui n'a pas de signification propre, `<p>` indique que ce contenu est du texte narratif, ce que les navigateurs utilisent pour appliquer un espacement par défaut et que les technologies d'assistance utilisent pour annoncer \"paragraphe\" à l'utilisateur.\nUtiliser la bonne balise pour le bon sens est la base de l'accessibilité web.",
+    "de": "Das Element `<p>` stellt einen Fließtextblock dar — einen Absatz. Anders als ein `<div>`, das keine eigene Bedeutung trägt, signalisiert `<p>`, dass der Inhalt erzählender Text ist, was Browser für Standardabstände nutzen und was assistive Technologien verwenden, um \"Absatz\" anzusagen.\nDas richtige Tag für die richtige Bedeutung zu nutzen, ist die Grundlage der Web-Barrierefreiheit."
+  },
+  "instructions": {
+    "pt": "Crie um `<p>` contendo pelo menos uma frase completa (com ponto final) e mais de 10 caracteres.",
+    "en": "Create a `<p>` containing at least one complete sentence (with a period) and more than 10 characters.",
+    "es": "Crea un `<p>` que contenga al menos una frase completa (con punto final) y más de 10 caracteres.",
+    "it": "Crea un `<p>` contenente almeno una frase completa (con punto finale) e più di 10 caratteri.",
+    "fr": "Créez un `<p>` contenant au moins une phrase complète (avec un point final) et plus de 10 caractères.",
+    "de": "Erstelle ein `<p>`, das mindestens einen vollständigen Satz (mit Punkt) und mehr als 10 Zeichen enthält."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<p>This is a complete sentence about HTML.</p>",
+  "tests": [
+    "document.querySelector('p') !== null",
+    "document.querySelector('p').textContent.trim().length > 10",
+    "document.querySelector('p').textContent.indexOf('.') !== -1"
+  ]
+}

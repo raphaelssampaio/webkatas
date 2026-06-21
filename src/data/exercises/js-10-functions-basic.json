@@ -1,0 +1,36 @@
+{
+  "id": "js-10-functions-basic",
+  "trail": "javascript",
+  "order": 10,
+  "title": {
+    "pt": "Funções básicas",
+    "en": "Basic functions",
+    "es": "Funciones básicas",
+    "it": "Funzioni di base",
+    "fr": "Fonctions de base",
+    "de": "Grundlegende Funktionen"
+  },
+  "theory": {
+    "pt": "Uma função é um bloco de código reutilizável que pode receber parâmetros e devolver um valor com `return`. Em vez de repetir a mesma lógica em vários lugares, você a escreve uma vez e a chama quantas vezes precisar, passando valores diferentes.\n`return` encerra a execução da função imediatamente e entrega o valor para quem a chamou — sem ele, a função sempre retorna `undefined`, mesmo que ela \"console.logue\" algo internamente.",
+    "en": "A function is a reusable block of code that can receive parameters and hand back a value with `return`. Instead of repeating the same logic in multiple places, you write it once and call it as many times as needed, passing different values.\n`return` immediately ends the function's execution and hands the value back to the caller — without it, the function always returns `undefined`, even if it `console.log`s something internally.",
+    "es": "Una función es un bloque de código reutilizable que puede recibir parámetros y devolver un valor con `return`. En lugar de repetir la misma lógica en varios lugares, la escribes una vez y la llamas tantas veces como necesites, pasando valores diferentes.\n`return` termina la ejecución de la función inmediatamente y entrega el valor a quien la llamó — sin él, la función siempre devuelve `undefined`, aunque haga `console.log` de algo internamente.",
+    "it": "Una funzione è un blocco di codice riutilizzabile che può ricevere parametri e restituire un valore con `return`. Invece di ripetere la stessa logica in più punti, la scrivi una volta e la chiami quante volte serve, passando valori diversi.\n`return` termina immediatamente l'esecuzione della funzione e consegna il valore a chi l'ha chiamata — senza di esso, la funzione restituisce sempre `undefined`, anche se fa `console.log` di qualcosa internamente.",
+    "fr": "Une fonction est un bloc de code réutilisable qui peut recevoir des paramètres et renvoyer une valeur avec `return`. Au lieu de répéter la même logique à plusieurs endroits, vous l'écrivez une fois et l'appelez autant de fois que nécessaire, en passant des valeurs différentes.\n`return` termine immédiatement l'exécution de la fonction et renvoie la valeur à l'appelant — sans lui, la fonction renvoie toujours `undefined`, même si elle fait un `console.log` de quelque chose en interne.",
+    "de": "Eine Funktion ist ein wiederverwendbarer Codeblock, der Parameter empfangen und mit `return` einen Wert zurückgeben kann. Statt dieselbe Logik an mehreren Stellen zu wiederholen, schreibst du sie einmal und rufst sie so oft wie nötig mit unterschiedlichen Werten auf.\n`return` beendet die Funktionsausführung sofort und gibt den Wert an den Aufrufer zurück — ohne es gibt die Funktion immer `undefined` zurück, selbst wenn sie intern etwas mit `console.log` ausgibt."
+  },
+  "instructions": {
+    "pt": "Crie uma função `saudacao(nome)` que retorne a string \"Olá, \" seguida do nome e \"!\".",
+    "en": "Create a `saudacao(nome)` function that returns the string \"Olá, \" followed by the name and \"!\".",
+    "es": "Crea una función `saudacao(nome)` que devuelva la cadena \"Olá, \" seguida del nombre y \"!\".",
+    "it": "Crea una funzione `saudacao(nome)` che restituisca la stringa \"Olá, \" seguita dal nome e \"!\".",
+    "fr": "Créez une fonction `saudacao(nome)` qui renvoie la chaîne \"Olá, \" suivie du nom et de \"!\".",
+    "de": "Erstelle eine Funktion `saudacao(nome)`, die den String \"Olá, \" gefolgt vom Namen und \"!\" zurückgibt."
+  },
+  "starter": "// TODO: create the \"saudacao\" function\n",
+  "solution": "function saudacao(nome) {\n  return \"Olá, \" + nome + \"!\";\n}",
+  "tests": [
+    "typeof saudacao === 'function'",
+    "saudacao('Ana') === 'Olá, Ana!'",
+    "saudacao('Bruno') === 'Olá, Bruno!'"
+  ]
+}

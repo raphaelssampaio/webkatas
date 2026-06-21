@@ -1,0 +1,37 @@
+{
+  "id": "js-28-hoisting",
+  "trail": "javascript",
+  "order": 28,
+  "title": {
+    "pt": "Hoisting",
+    "en": "Hoisting",
+    "es": "Hoisting",
+    "it": "Hoisting",
+    "fr": "Hoisting",
+    "de": "Hoisting"
+  },
+  "theory": {
+    "pt": "Antes de executar qualquer código, o motor JavaScript faz uma passada inicial registrando declarações de `var` e de funções — esse comportamento se chama \"hoisting\" (içamento). Uma `var` é \"içada\" para o topo do escopo, mas apenas a declaração, não o valor: até a linha onde ela é de fato atribuída, seu valor é `undefined`. Já uma declaração de função (`function nome(){}`) é içada **completa**, incluindo o corpo, podendo ser chamada antes mesmo de aparecer no código.\nEntender isso evita confusão ao ver `console.log` de uma variável antes da linha onde ela parece ser declarada — o resultado é `undefined`, não um erro.",
+    "en": "Before executing any code, the JavaScript engine does an initial pass registering `var` and function declarations — this behavior is called \"hoisting\". A `var` is \"hoisted\" to the top of the scope, but only the declaration, not the value: up until the line where it's actually assigned, its value is `undefined`. A function declaration (`function nome(){}`), however, is hoisted **completely**, including the body, and can be called even before it appears in the code.\nUnderstanding this avoids confusion when seeing a `console.log` of a variable before the line where it seems to be declared — the result is `undefined`, not an error.",
+    "es": "Antes de ejecutar cualquier código, el motor de JavaScript hace una pasada inicial registrando declaraciones de `var` y de funciones — este comportamiento se llama \"hoisting\" (izado). Una `var` se \"iza\" hasta la parte superior del ámbito, pero solo la declaración, no el valor: hasta la línea donde realmente se le asigna un valor, su valor es `undefined`. En cambio, una declaración de función (`function nome(){}`) se iza **completa**, incluyendo el cuerpo, pudiendo llamarse incluso antes de aparecer en el código.\nEntender esto evita confusión al ver un `console.log` de una variable antes de la línea donde parece declararse — el resultado es `undefined`, no un error.",
+    "it": "Prima di eseguire qualsiasi codice, il motore JavaScript fa una passata iniziale registrando le dichiarazioni di `var` e di funzioni — questo comportamento si chiama \"hoisting\". Una `var` viene \"issata\" in cima allo scope, ma solo la dichiarazione, non il valore: fino alla riga in cui viene effettivamente assegnata, il suo valore è `undefined`. Una dichiarazione di funzione (`function nome(){}`), invece, viene issata **completamente**, incluso il corpo, e può essere chiamata anche prima che appaia nel codice.\nCapire questo evita confusione quando si vede un `console.log` di una variabile prima della riga in cui sembra essere dichiarata — il risultato è `undefined`, non un errore.",
+    "fr": "Avant d'exécuter du code, le moteur JavaScript fait une première passe en enregistrant les déclarations `var` et de fonctions — ce comportement s'appelle le \"hoisting\". Une `var` est \"hissée\" au sommet du scope, mais seulement la déclaration, pas la valeur : jusqu'à la ligne où elle est réellement affectée, sa valeur est `undefined`. Une déclaration de fonction (`function nome(){}`), en revanche, est hissée **complètement**, corps inclus, et peut être appelée avant même d'apparaître dans le code.\nComprendre cela évite la confusion en voyant un `console.log` d'une variable avant la ligne où elle semble être déclarée — le résultat est `undefined`, pas une erreur.",
+    "de": "Bevor JavaScript-Code ausgeführt wird, macht die Engine einen ersten Durchlauf, der `var`- und Funktionsdeklarationen registriert — dieses Verhalten heißt \"Hoisting\". Eine `var` wird an den Anfang des Geltungsbereichs \"gehoben\", aber nur die Deklaration, nicht der Wert: Bis zu der Zeile, in der sie tatsächlich zugewiesen wird, ist ihr Wert `undefined`. Eine Funktionsdeklaration (`function nome(){}`) wird hingegen **vollständig** gehoben, einschließlich des Funktionskörpers, und kann sogar aufgerufen werden, bevor sie im Code erscheint.\nDas zu verstehen vermeidet Verwirrung, wenn man ein `console.log` einer Variable vor der Zeile sieht, in der sie scheinbar deklariert wird — das Ergebnis ist `undefined`, kein Fehler."
+  },
+  "instructions": {
+    "pt": "Antes de declarar `varHoisted`, registre `tipoVarAntesDeclaracao = typeof varHoisted`. Depois, declare `var varHoisted = \"valor\";`. Antes de declarar a função `funcaoHoisted`, registre `tipoFuncaoAntesDeclaracao = typeof funcaoHoisted`. Depois, declare `function funcaoHoisted(){ return \"ok\"; }`.",
+    "en": "Before declaring `varHoisted`, record `tipoVarAntesDeclaracao = typeof varHoisted`. Then declare `var varHoisted = \"valor\";`. Before declaring the `funcaoHoisted` function, record `tipoFuncaoAntesDeclaracao = typeof funcaoHoisted`. Then declare `function funcaoHoisted(){ return \"ok\"; }`.",
+    "es": "Antes de declarar `varHoisted`, registra `tipoVarAntesDeclaracao = typeof varHoisted`. Luego, declara `var varHoisted = \"valor\";`. Antes de declarar la función `funcaoHoisted`, registra `tipoFuncaoAntesDeclaracao = typeof funcaoHoisted`. Luego, declara `function funcaoHoisted(){ return \"ok\"; }`.",
+    "it": "Prima di dichiarare `varHoisted`, registra `tipoVarAntesDeclaracao = typeof varHoisted`. Poi, dichiara `var varHoisted = \"valor\";`. Prima di dichiarare la funzione `funcaoHoisted`, registra `tipoFuncaoAntesDeclaracao = typeof funcaoHoisted`. Poi, dichiara `function funcaoHoisted(){ return \"ok\"; }`.",
+    "fr": "Avant de déclarer `varHoisted`, enregistrez `tipoVarAntesDeclaracao = typeof varHoisted`. Puis déclarez `var varHoisted = \"valor\";`. Avant de déclarer la fonction `funcaoHoisted`, enregistrez `tipoFuncaoAntesDeclaracao = typeof funcaoHoisted`. Puis déclarez `function funcaoHoisted(){ return \"ok\"; }`.",
+    "de": "Bevor du `varHoisted` deklarierst, erfasse `tipoVarAntesDeclaracao = typeof varHoisted`. Deklariere dann `var varHoisted = \"valor\";`. Bevor du die Funktion `funcaoHoisted` deklarierst, erfasse `tipoFuncaoAntesDeclaracao = typeof funcaoHoisted`. Deklariere dann `function funcaoHoisted(){ return \"ok\"; }`."
+  },
+  "starter": "// TODO: capture typeof before declaring, then declare varHoisted and funcaoHoisted\n",
+  "solution": "var tipoVarAntesDeclaracao = typeof varHoisted;\nvar varHoisted = \"valor\";\nvar tipoFuncaoAntesDeclaracao = typeof funcaoHoisted;\nfunction funcaoHoisted() {\n  return \"ok\";\n}",
+  "tests": [
+    "tipoVarAntesDeclaracao === 'undefined'",
+    "tipoFuncaoAntesDeclaracao === 'function'",
+    "varHoisted === 'valor'",
+    "funcaoHoisted() === 'ok'"
+  ]
+}

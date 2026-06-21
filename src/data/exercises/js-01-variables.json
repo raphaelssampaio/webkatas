@@ -1,0 +1,35 @@
+{
+  "id": "js-01-variables",
+  "trail": "javascript",
+  "order": 1,
+  "title": {
+    "pt": "Variáveis",
+    "en": "Variables",
+    "es": "Variables",
+    "it": "Variabili",
+    "fr": "Variables",
+    "de": "Variablen"
+  },
+  "theory": {
+    "pt": "Variáveis são nomes que apontam para valores guardados na memória. Em JavaScript, `var` declara uma variável que pode ser reatribuída e que, quando declarada dentro de um `<script>` no escopo global, fica acessível através do objeto `window`.\nIsso é o que permite que o \"verificador de testes\" deste curso confira o que sua variável contém: ele lê `window.nomeDaVariavel` de fora do seu código. Por isso, neste curso, usamos `var` em vez de `let`/`const` para o que precisa ser verificado.",
+    "en": "Variables are names that point to values stored in memory. In JavaScript, `var` declares a variable that can be reassigned and that, when declared inside a `<script>` at the global scope, becomes accessible through the `window` object.\nThat's what lets this course's \"test checker\" inspect what your variable holds: it reads `window.variableName` from outside your code. That's why this course uses `var` instead of `let`/`const` for anything that needs to be checked.",
+    "es": "Las variables son nombres que apuntan a valores guardados en memoria. En JavaScript, `var` declara una variable que puede reasignarse y que, cuando se declara dentro de un `<script>` en el ámbito global, queda accesible a través del objeto `window`.\nEso es lo que permite que el \"verificador de pruebas\" de este curso compruebe qué contiene tu variable: lee `window.nombreDeVariable` desde fuera de tu código. Por eso, en este curso usamos `var` en lugar de `let`/`const` para lo que necesita verificarse.",
+    "it": "Le variabili sono nomi che puntano a valori salvati in memoria. In JavaScript, `var` dichiara una variabile che può essere riassegnata e che, se dichiarata dentro uno `<script>` nello scope globale, diventa accessibile tramite l'oggetto `window`.\nÈ questo che permette al \"verificatore di test\" di questo corso di controllare cosa contiene la tua variabile: legge `window.nomeVariabile` dall'esterno del tuo codice. Per questo, in questo corso usiamo `var` invece di `let`/`const` per ciò che deve essere verificato.",
+    "fr": "Les variables sont des noms qui pointent vers des valeurs stockées en mémoire. En JavaScript, `var` déclare une variable qui peut être réaffectée et qui, lorsqu'elle est déclarée dans un `<script>` au scope global, devient accessible via l'objet `window`.\nC'est ce qui permet au \"vérificateur de tests\" de ce cours d'inspecter le contenu de votre variable : il lit `window.nomDeVariable` depuis l'extérieur de votre code. C'est pourquoi ce cours utilise `var` plutôt que `let`/`const` pour tout ce qui doit être vérifié.",
+    "de": "Variablen sind Namen, die auf im Speicher abgelegte Werte verweisen. In JavaScript deklariert `var` eine Variable, die neu zugewiesen werden kann und die, wenn sie innerhalb eines `<script>` im globalen Geltungsbereich deklariert wird, über das `window`-Objekt zugänglich ist.\nDas ermöglicht es dem \"Test-Checker\" dieses Kurses, zu prüfen, was deine Variable enthält: Er liest `window.variablenName` von außerhalb deines Codes. Deshalb verwendet dieser Kurs `var` statt `let`/`const` für alles, was geprüft werden muss."
+  },
+  "instructions": {
+    "pt": "Declare uma variável `nome` (string, com seu nome) e uma variável `idade` (number, com sua idade), depois faça `console.log` de ambas.",
+    "en": "Declare a `nome` variable (string, with your name) and an `idade` variable (number, with your age), then `console.log` both of them.",
+    "es": "Declara una variable `nome` (string, con tu nombre) y una variable `idade` (number, con tu edad), luego haz `console.log` de ambas.",
+    "it": "Dichiara una variabile `nome` (stringa, con il tuo nome) e una variabile `idade` (numero, con la tua età), poi fai `console.log` di entrambe.",
+    "fr": "Déclarez une variable `nome` (chaîne, avec votre nom) et une variable `idade` (nombre, avec votre âge), puis faites `console.log` des deux.",
+    "de": "Deklariere eine Variable `nome` (String, mit deinem Namen) und eine Variable `idade` (Zahl, mit deinem Alter), und gib dann beide mit `console.log` aus."
+  },
+  "starter": "// TODO: declare the \"nome\" and \"idade\" variables and log them\n",
+  "solution": "var nome = \"Ana\";\nvar idade = 28;\nconsole.log(nome);\nconsole.log(idade);",
+  "tests": [
+    "typeof nome === 'string' && nome.length > 0",
+    "typeof idade === 'number' && idade > 0"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "css-07-width-height",
+  "trail": "css",
+  "order": 7,
+  "title": {
+    "pt": "Largura e altura",
+    "en": "Width and height",
+    "es": "Ancho y alto",
+    "it": "Larghezza e altezza",
+    "fr": "Largeur et hauteur",
+    "de": "Breite und Höhe"
+  },
+  "theory": {
+    "pt": "Por padrão, um `<div>` ocupa toda a largura disponível e cresce em altura conforme o conteúdo. As propriedades `width` e `height` permitem fixar dimensões explícitas, essencial para criar elementos com tamanho previsível, como cartões, avatares ou caixas de layout.\nVale notar: definir uma altura fixa pode cortar conteúdo que não cabe — em projetos reais isso geralmente é evitado em favor de alturas mínimas (`min-height`).",
+    "en": "By default, a `<div>` takes up the full available width and grows in height based on its content. The `width` and `height` properties let you fix explicit dimensions, essential for creating predictably-sized elements like cards, avatars, or layout boxes.\nWorth noting: a fixed height can clip content that doesn't fit — in real projects this is usually avoided in favor of minimum heights (`min-height`).",
+    "es": "Por defecto, un `<div>` ocupa todo el ancho disponible y crece en altura según el contenido. Las propiedades `width` y `height` permiten fijar dimensiones explícitas, esencial para crear elementos con tamaño predecible, como tarjetas, avatares o cajas de layout.\nVale notar: definir una altura fija puede recortar contenido que no cabe — en proyectos reales esto suele evitarse en favor de alturas mínimas (`min-height`).",
+    "it": "Per impostazione predefinita, un `<div>` occupa tutta la larghezza disponibile e cresce in altezza in base al contenuto. Le proprietà `width` e `height` permettono di fissare dimensioni esplicite, essenziale per creare elementi con dimensioni prevedibili, come card, avatar o box di layout.\nDa notare: un'altezza fissa può tagliare contenuto che non ci sta — nei progetti reali questo si evita di solito a favore di altezze minime (`min-height`).",
+    "fr": "Par défaut, une `<div>` occupe toute la largeur disponible et grandit en hauteur selon le contenu. Les propriétés `width` et `height` permettent de fixer des dimensions explicites, essentiel pour créer des éléments de taille prévisible, comme des cartes, avatars ou boîtes de mise en page.\nÀ noter : une hauteur fixe peut couper du contenu qui ne rentre pas — dans de vrais projets, on évite généralement cela au profit de hauteurs minimales (`min-height`).",
+    "de": "Standardmäßig nimmt ein `<div>` die volle verfügbare Breite ein und wächst in der Höhe je nach Inhalt. Die Eigenschaften `width` und `height` erlauben es, explizite Maße festzulegen, wichtig für vorhersehbar große Elemente wie Karten, Avatare oder Layout-Boxen.\nZu beachten: Eine feste Höhe kann Inhalt abschneiden, der nicht passt — in echten Projekten wird das meist durch Mindesthöhen (`min-height`) vermieden."
+  },
+  "instructions": {
+    "pt": "Crie uma classe `.box` com `width: 200px;` e `height: 100px;`, e aplique-a em um `<div>`.",
+    "en": "Create a `.box` class with `width: 200px;` and `height: 100px;`, and apply it to a `<div>`.",
+    "es": "Crea una clase `.box` con `width: 200px;` y `height: 100px;`, y aplícala a un `<div>`.",
+    "it": "Crea una classe `.box` con `width: 200px;` e `height: 100px;`, e applicala a un `<div>`.",
+    "fr": "Créez une classe `.box` avec `width: 200px;` et `height: 100px;`, et appliquez-la à un `<div>`.",
+    "de": "Erstelle eine Klasse `.box` mit `width: 200px;` und `height: 100px;` und wende sie auf ein `<div>` an."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .box { width: 200px; height: 100px; }\n</style>\n<div class=\"box\"></div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.box')).width === '200px'",
+    "getComputedStyle(document.querySelector('.box')).height === '100px'"
+  ]
+}

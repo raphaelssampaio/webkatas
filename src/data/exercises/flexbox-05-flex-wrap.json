@@ -1,0 +1,35 @@
+{
+  "id": "flexbox-05-flex-wrap",
+  "trail": "flexbox",
+  "order": 5,
+  "title": {
+    "pt": "Flex wrap",
+    "en": "Flex wrap",
+    "es": "Flex wrap",
+    "it": "Flex wrap",
+    "fr": "Flex wrap",
+    "de": "Flex-Wrap"
+  },
+  "theory": {
+    "pt": "Por padrão, itens flex tentam caber todos em uma única linha, encolhendo se necessário (`flex-wrap: nowrap`). Isso é um problema quando há muitos itens ou pouco espaço: eles ficam espremidos. `flex-wrap: wrap` permite que os itens quebrem para a próxima linha quando não há espaço suficiente, mantendo seus tamanhos naturais.\nEssa propriedade é essencial para layouts responsivos baseados em flexbox.",
+    "en": "By default, flex items try to fit all in a single line, shrinking if needed (`flex-wrap: nowrap`). That becomes a problem when there are many items or little space: they get squeezed. `flex-wrap: wrap` lets items break onto the next line when there isn't enough room, keeping their natural sizes.\nThis property is essential for responsive flexbox-based layouts.",
+    "es": "Por defecto, los ítems flex intentan caber todos en una sola línea, encogiéndose si es necesario (`flex-wrap: nowrap`). Esto se vuelve un problema cuando hay muchos ítems o poco espacio: quedan apretados. `flex-wrap: wrap` permite que los ítems salten a la siguiente línea cuando no hay suficiente espacio, manteniendo sus tamaños naturales.\nEsta propiedad es esencial para layouts responsivos basados en flexbox.",
+    "it": "Per impostazione predefinita, gli elementi flex cercano di stare tutti su una sola riga, restringendosi se necessario (`flex-wrap: nowrap`). Questo diventa un problema quando ci sono molti elementi o poco spazio: vengono schiacciati. `flex-wrap: wrap` permette agli elementi di andare a capo sulla riga successiva quando non c'è abbastanza spazio, mantenendo le loro dimensioni naturali.\nQuesta proprietà è essenziale per layout responsive basati su flexbox.",
+    "fr": "Par défaut, les éléments flex tentent de tenir tous sur une seule ligne, en se réduisant si nécessaire (`flex-wrap: nowrap`). Cela devient un problème avec beaucoup d'éléments ou peu d'espace : ils se retrouvent comprimés. `flex-wrap: wrap` permet aux éléments de passer à la ligne suivante quand il n'y a pas assez de place, en conservant leurs tailles naturelles.\nCette propriété est essentielle pour les mises en page responsives basées sur flexbox.",
+    "de": "Standardmäßig versuchen Flex-Items, alle in einer einzigen Zeile Platz zu finden, und schrumpfen bei Bedarf (`flex-wrap: nowrap`). Das wird zum Problem bei vielen Elementen oder wenig Platz: Sie werden zusammengedrückt. `flex-wrap: wrap` erlaubt es Elementen, in die nächste Zeile umzubrechen, wenn nicht genug Platz ist, wobei ihre natürliche Größe erhalten bleibt.\nDiese Eigenschaft ist essenziell für responsive, Flexbox-basierte Layouts."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: flex;` e `flex-wrap: wrap;`, contendo 6 `<div>` filhos com `width: 150px;` cada.",
+    "en": "Create a `<div class=\"container\">` with `display: flex;` and `flex-wrap: wrap;`, containing 6 child `<div>`s with `width: 150px;` each.",
+    "es": "Crea un `<div class=\"container\">` con `display: flex;` y `flex-wrap: wrap;`, conteniendo 6 `<div>` hijos con `width: 150px;` cada uno.",
+    "it": "Crea un `<div class=\"container\">` con `display: flex;` e `flex-wrap: wrap;`, contenente 6 `<div>` figli con `width: 150px;` ciascuno.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: flex;` et `flex-wrap: wrap;`, contenant 6 `<div>` enfants de `width: 150px;` chacun.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: flex;` und `flex-wrap: wrap;`, das 6 `<div>`-Kinder mit je `width: 150px;` enthält."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: flex; flex-wrap: wrap; }\n  .container > div { width: 150px; }\n</style>\n<div class=\"container\">\n  <div>1</div>\n  <div>2</div>\n  <div>3</div>\n  <div>4</div>\n  <div>5</div>\n  <div>6</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).flexWrap === 'wrap'",
+    "document.querySelectorAll('.container > div').length === 6"
+  ]
+}

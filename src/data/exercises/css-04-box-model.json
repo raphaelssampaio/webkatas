@@ -1,0 +1,36 @@
+{
+  "id": "css-04-box-model",
+  "trail": "css",
+  "order": 4,
+  "title": {
+    "pt": "Box model",
+    "en": "Box model",
+    "es": "Box model",
+    "it": "Box model",
+    "fr": "Box model",
+    "de": "Box-Modell"
+  },
+  "theory": {
+    "pt": "Todo elemento HTML é uma caixa composta por quatro camadas, de dentro para fora: conteúdo, `padding` (espaço interno), `border` (borda) e `margin` (espaço externo, entre essa caixa e as outras). Entender essas camadas separadamente é essencial: `padding` empurra a borda para fora do conteúdo, enquanto `margin` empurra outros elementos para longe da borda.\nConfundir os dois é a causa mais comum de espaçamentos \"estranhos\" em layouts.",
+    "en": "Every HTML element is a box made of four layers, from inside out: content, `padding` (inner spacing), `border`, and `margin` (outer spacing, between this box and others). Understanding these layers separately is essential: `padding` pushes the border away from the content, while `margin` pushes other elements away from the border.\nConfusing the two is the most common cause of \"weird\" spacing in layouts.",
+    "es": "Todo elemento HTML es una caja compuesta por cuatro capas, de adentro hacia afuera: contenido, `padding` (espacio interno), `border` (borde) y `margin` (espacio externo, entre esa caja y las demás). Entender estas capas por separado es esencial: `padding` empuja el borde hacia afuera del contenido, mientras que `margin` empuja a otros elementos lejos del borde.\nConfundir ambos es la causa más común de espaciados \"raros\" en los layouts.",
+    "it": "Ogni elemento HTML è un box composto da quattro livelli, dall'interno verso l'esterno: contenuto, `padding` (spazio interno), `border` (bordo) e `margin` (spazio esterno, tra questo box e gli altri). Capire questi livelli separatamente è essenziale: `padding` spinge il bordo lontano dal contenuto, mentre `margin` spinge gli altri elementi lontano dal bordo.\nConfondere i due è la causa più comune di spaziature \"strane\" nei layout.",
+    "fr": "Chaque élément HTML est une boîte composée de quatre couches, de l'intérieur vers l'extérieur : contenu, `padding` (espace interne), `border` (bordure) et `margin` (espace externe, entre cette boîte et les autres). Comprendre ces couches séparément est essentiel : `padding` éloigne la bordure du contenu, tandis que `margin` éloigne les autres éléments de la bordure.\nConfondre les deux est la cause la plus fréquente d'espacements \"bizarres\" dans les mises en page.",
+    "de": "Jedes HTML-Element ist eine Box aus vier Schichten, von innen nach außen: Inhalt, `padding` (Innenabstand), `border` (Rahmen) und `margin` (Außenabstand, zwischen dieser Box und anderen). Diese Schichten getrennt zu verstehen ist entscheidend: `padding` schiebt den Rahmen vom Inhalt weg, während `margin` andere Elemente vom Rahmen weg schiebt.\nDie beiden zu verwechseln ist die häufigste Ursache \"seltsamer\" Abstände in Layouts."
+  },
+  "instructions": {
+    "pt": "Crie uma classe `.boxed` que defina `padding: 20px;`, `border: 2px solid black;` e `margin: 10px;`, e aplique-a em um `<div>`.",
+    "en": "Create a `.boxed` class that sets `padding: 20px;`, `border: 2px solid black;`, and `margin: 10px;`, and apply it to a `<div>`.",
+    "es": "Crea una clase `.boxed` que defina `padding: 20px;`, `border: 2px solid black;` y `margin: 10px;`, y aplícala a un `<div>`.",
+    "it": "Crea una classe `.boxed` che imposti `padding: 20px;`, `border: 2px solid black;` e `margin: 10px;`, e applicala a un `<div>`.",
+    "fr": "Créez une classe `.boxed` qui définit `padding: 20px;`, `border: 2px solid black;` et `margin: 10px;`, et appliquez-la à un `<div>`.",
+    "de": "Erstelle eine Klasse `.boxed`, die `padding: 20px;`, `border: 2px solid black;` und `margin: 10px;` setzt, und wende sie auf ein `<div>` an."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .boxed { padding: 20px; border: 2px solid black; margin: 10px; }\n</style>\n<div class=\"boxed\">Box</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.boxed')).paddingTop === '20px'",
+    "getComputedStyle(document.querySelector('.boxed')).borderTopWidth === '2px'",
+    "getComputedStyle(document.querySelector('.boxed')).marginTop === '10px'"
+  ]
+}

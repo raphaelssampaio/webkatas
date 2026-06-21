@@ -1,0 +1,35 @@
+{
+  "id": "js-04-if-else",
+  "trail": "javascript",
+  "order": 4,
+  "title": {
+    "pt": "Condicional if/else",
+    "en": "If/else conditional",
+    "es": "Condicional if/else",
+    "it": "Condizionale if/else",
+    "fr": "Conditionnelle if/else",
+    "de": "If/else-Bedingung"
+  },
+  "theory": {
+    "pt": "O `if/else` permite que o programa tome decisões: executa um bloco de código se uma condição for verdadeira, e outro (opcional) se for falsa. A condição é qualquer expressão que resulte em `true` ou `false` — como uma comparação (`numero > 10`).\nO valor \"verdadeiro\" ou \"falso\" disso é chamado de booleano, e é a base de toda lógica condicional em programação, não só em JavaScript.",
+    "en": "`if/else` lets a program make decisions: it runs one block of code if a condition is true, and another (optional) block if it's false. The condition is any expression that evaluates to `true` or `false` — like a comparison (`numero > 10`).\nThat \"true or false\" outcome is called a boolean, and it's the foundation of all conditional logic in programming, not just JavaScript.",
+    "es": "El `if/else` permite que el programa tome decisiones: ejecuta un bloque de código si una condición es verdadera, y otro (opcional) si es falsa. La condición es cualquier expresión que resulte en `true` o `false` — como una comparación (`numero > 10`).\nEse resultado \"verdadero o falso\" se llama booleano, y es la base de toda la lógica condicional en programación, no solo en JavaScript.",
+    "it": "L'`if/else` permette al programma di prendere decisioni: esegue un blocco di codice se una condizione è vera, e un altro (opzionale) se è falsa. La condizione è qualsiasi espressione che restituisca `true` o `false` — come un confronto (`numero > 10`).\nQuel risultato \"vero o falso\" si chiama booleano, ed è la base di tutta la logica condizionale nella programmazione, non solo in JavaScript.",
+    "fr": "Le `if/else` permet à un programme de prendre des décisions : il exécute un bloc de code si une condition est vraie, et un autre (optionnel) si elle est fausse. La condition est toute expression qui s'évalue en `true` ou `false` — comme une comparaison (`numero > 10`).\nCe résultat \"vrai ou faux\" s'appelle un booléen, et c'est la base de toute logique conditionnelle en programmation, pas seulement en JavaScript.",
+    "de": "`if/else` erlaubt einem Programm, Entscheidungen zu treffen: Es führt einen Codeblock aus, wenn eine Bedingung wahr ist, und einen anderen (optional), wenn sie falsch ist. Die Bedingung ist jeder Ausdruck, der zu `true` oder `false` ausgewertet wird — wie ein Vergleich (`numero > 10`).\nDieses \"wahr oder falsch\"-Ergebnis nennt man Boolean, und es ist die Grundlage jeder bedingten Logik in der Programmierung, nicht nur in JavaScript."
+  },
+  "instructions": {
+    "pt": "A variável `numero` já está declarada. Use `if/else` para definir `resultado` como \"maior que 10\" se `numero > 10`, ou \"menor ou igual a 10\" caso contrário.",
+    "en": "The `numero` variable is already declared. Use `if/else` to set `resultado` to \"maior que 10\" if `numero > 10`, or \"menor ou igual a 10\" otherwise.",
+    "es": "La variable `numero` ya está declarada. Usa `if/else` para definir `resultado` como \"maior que 10\" si `numero > 10`, o \"menor ou igual a 10\" en caso contrario.",
+    "it": "La variabile `numero` è già dichiarata. Usa `if/else` per impostare `resultado` su \"maior que 10\" se `numero > 10`, altrimenti su \"menor ou igual a 10\".",
+    "fr": "La variable `numero` est déjà déclarée. Utilisez `if/else` pour définir `resultado` à \"maior que 10\" si `numero > 10`, sinon à \"menor ou igual a 10\".",
+    "de": "Die Variable `numero` ist bereits deklariert. Nutze `if/else`, um `resultado` auf \"maior que 10\" zu setzen, wenn `numero > 10`, sonst auf \"menor ou igual a 10\"."
+  },
+  "starter": "var numero = 15;\n// TODO: declare \"resultado\" using if/else\n",
+  "solution": "var numero = 15;\nvar resultado;\nif (numero > 10) {\n  resultado = \"maior que 10\";\n} else {\n  resultado = \"menor ou igual a 10\";\n}",
+  "tests": [
+    "typeof resultado === 'string'",
+    "(numero > 10) ? resultado === 'maior que 10' : resultado === 'menor ou igual a 10'"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "js-08-arrays-basic",
+  "trail": "javascript",
+  "order": 8,
+  "title": {
+    "pt": "Arrays básicos",
+    "en": "Basic arrays",
+    "es": "Arrays básicos",
+    "it": "Array di base",
+    "fr": "Tableaux de base",
+    "de": "Grundlegende Arrays"
+  },
+  "theory": {
+    "pt": "Um array guarda uma lista ordenada de valores, acessados por índice numérico começando em 0 — o primeiro elemento é `array[0]`, não `array[1]`. O último elemento pode ser acessado com `array[array.length - 1]`, já que `length` é a quantidade de itens, não o índice máximo.\nEsse \"deslocamento de um\" entre quantidade e índice é uma fonte clássica de bugs (erros \"off-by-one\") para quem está começando.",
+    "en": "An array stores an ordered list of values, accessed by numeric index starting at 0 — the first element is `array[0]`, not `array[1]`. The last element can be accessed with `array[array.length - 1]`, since `length` is the count of items, not the maximum index.\nThat \"off by one\" relationship between count and index is a classic source of bugs for beginners.",
+    "es": "Un array guarda una lista ordenada de valores, accesibles por índice numérico empezando en 0 — el primer elemento es `array[0]`, no `array[1]`. El último elemento se puede acceder con `array[array.length - 1]`, ya que `length` es la cantidad de elementos, no el índice máximo.\nEse \"desplazamiento de uno\" entre cantidad e índice es una fuente clásica de errores (\"off-by-one\") para quienes empiezan.",
+    "it": "Un array memorizza una lista ordinata di valori, accessibili tramite indice numerico a partire da 0 — il primo elemento è `array[0]`, non `array[1]`. L'ultimo elemento è accessibile con `array[array.length - 1]`, poiché `length` è il numero di elementi, non l'indice massimo.\nQuesto \"scostamento di uno\" tra quantità e indice è una fonte classica di bug (\"off-by-one\") per chi inizia.",
+    "fr": "Un tableau stocke une liste ordonnée de valeurs, accessibles par index numérique commençant à 0 — le premier élément est `array[0]`, pas `array[1]`. Le dernier élément peut être accédé avec `array[array.length - 1]`, puisque `length` est le nombre d'éléments, pas l'index maximal.\nCe \"décalage de un\" entre quantité et index est une source classique de bugs (\"off-by-one\") pour les débutants.",
+    "de": "Ein Array speichert eine geordnete Liste von Werten, zugänglich über einen numerischen Index, der bei 0 beginnt — das erste Element ist `array[0]`, nicht `array[1]`. Das letzte Element erreicht man mit `array[array.length - 1]`, da `length` die Anzahl der Elemente ist, nicht der höchste Index.\nDiese \"Verschiebung um eins\" zwischen Anzahl und Index ist eine klassische Fehlerquelle (\"Off-by-One\") für Einsteiger."
+  },
+  "instructions": {
+    "pt": "Crie um array `frutas` com 5 frutas. Declare `primeira` com o primeiro elemento e `ultima` com o último.",
+    "en": "Create a `frutas` array with 5 fruits. Declare `primeira` with the first element and `ultima` with the last.",
+    "es": "Crea un array `frutas` con 5 frutas. Declara `primeira` con el primer elemento y `ultima` con el último.",
+    "it": "Crea un array `frutas` con 5 frutti. Dichiara `primeira` con il primo elemento e `ultima` con l'ultimo.",
+    "fr": "Créez un tableau `frutas` avec 5 fruits. Déclarez `primeira` avec le premier élément et `ultima` avec le dernier.",
+    "de": "Erstelle ein Array `frutas` mit 5 Früchten. Deklariere `primeira` mit dem ersten Element und `ultima` mit dem letzten."
+  },
+  "starter": "// TODO: create \"frutas\" array with 5 items, then \"primeira\" and \"ultima\"\n",
+  "solution": "var frutas = [\"Maçã\", \"Banana\", \"Uva\", \"Pera\", \"Manga\"];\nvar primeira = frutas[0];\nvar ultima = frutas[frutas.length - 1];\nconsole.log(primeira);\nconsole.log(ultima);",
+  "tests": [
+    "Array.isArray(frutas) && frutas.length === 5",
+    "primeira === frutas[0]",
+    "ultima === frutas[frutas.length - 1]"
+  ]
+}

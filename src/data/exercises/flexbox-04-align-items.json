@@ -1,0 +1,36 @@
+{
+  "id": "flexbox-04-align-items",
+  "trail": "flexbox",
+  "order": 4,
+  "title": {
+    "pt": "Align items",
+    "en": "Align items",
+    "es": "Align items",
+    "it": "Align items",
+    "fr": "Align items",
+    "de": "Align items"
+  },
+  "theory": {
+    "pt": "Enquanto `justify-content` alinha itens no eixo principal, `align-items` os alinha no eixo cruzado (perpendicular). Em uma `row`, isso significa alinhamento vertical: `align-items: center` centraliza os itens verticalmente dentro do container, independente da altura de cada um.\nEsse par de propriedades — uma para cada eixo — é a base de praticamente qualquer alinhamento que você vai querer fazer com flexbox.",
+    "en": "While `justify-content` aligns items on the main axis, `align-items` aligns them on the cross axis (perpendicular). In a `row`, that means vertical alignment: `align-items: center` centers items vertically within the container, regardless of each one's height.\nThis pair of properties — one for each axis — is the foundation of nearly any alignment you'll want to do with flexbox.",
+    "es": "Mientras `justify-content` alinea ítems en el eje principal, `align-items` los alinea en el eje cruzado (perpendicular). En una `row`, esto significa alineación vertical: `align-items: center` centra los ítems verticalmente dentro del contenedor, sin importar la altura de cada uno.\nEste par de propiedades — una para cada eje — es la base de prácticamente cualquier alineación que querrás hacer con flexbox.",
+    "it": "Mentre `justify-content` allinea gli elementi sull'asse principale, `align-items` li allinea sull'asse trasversale (perpendicolare). In una `row`, questo significa allineamento verticale: `align-items: center` centra gli elementi verticalmente all'interno del contenitore, indipendentemente dall'altezza di ciascuno.\nQuesta coppia di proprietà — una per ogni asse — è la base di praticamente qualsiasi allineamento vorrai fare con flexbox.",
+    "fr": "Tandis que `justify-content` aligne les éléments sur l'axe principal, `align-items` les aligne sur l'axe transversal (perpendiculaire). Dans une `row`, cela signifie un alignement vertical : `align-items: center` centre les éléments verticalement dans le conteneur, quelle que soit la hauteur de chacun.\nCe duo de propriétés — une par axe — est la base de presque tout alignement que vous voudrez faire avec flexbox.",
+    "de": "Während `justify-content` Elemente auf der Hauptachse ausrichtet, richtet `align-items` sie auf der Querachse (senkrecht) aus. In einer `row` bedeutet das vertikale Ausrichtung: `align-items: center` zentriert Elemente vertikal im Container, unabhängig von der Höhe jedes einzelnen.\nDieses Eigenschaftspaar — eines pro Achse — ist die Grundlage für praktisch jede Ausrichtung, die du mit Flexbox vornehmen möchtest."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: flex;`, `align-items: center;` e `height: 150px;`, contendo 3 `<div>` filhos.",
+    "en": "Create a `<div class=\"container\">` with `display: flex;`, `align-items: center;`, and `height: 150px;`, containing 3 child `<div>`s.",
+    "es": "Crea un `<div class=\"container\">` con `display: flex;`, `align-items: center;` y `height: 150px;`, conteniendo 3 `<div>` hijos.",
+    "it": "Crea un `<div class=\"container\">` con `display: flex;`, `align-items: center;` e `height: 150px;`, contenente 3 `<div>` figli.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: flex;`, `align-items: center;` et `height: 150px;`, contenant 3 `<div>` enfants.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: flex;`, `align-items: center;` und `height: 150px;`, das 3 `<div>`-Kinder enthält."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: flex; align-items: center; height: 150px; }\n</style>\n<div class=\"container\">\n  <div>1</div>\n  <div>2</div>\n  <div>3</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).display === 'flex'",
+    "getComputedStyle(document.querySelector('.container')).alignItems === 'center'",
+    "document.querySelectorAll('.container > div').length === 3"
+  ]
+}

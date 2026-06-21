@@ -1,0 +1,36 @@
+{
+  "id": "flexbox-02-flex-direction",
+  "trail": "flexbox",
+  "order": 2,
+  "title": {
+    "pt": "Direção flex",
+    "en": "Flex direction",
+    "es": "Dirección flex",
+    "it": "Direzione flex",
+    "fr": "Direction flex",
+    "de": "Flex-Richtung"
+  },
+  "theory": {
+    "pt": "Por padrão, `display: flex` organiza os itens em linha (`flex-direction: row`). A propriedade `flex-direction: column` inverte o eixo principal para vertical, fazendo os itens se apilharem de cima para baixo.\nIsso é fundamental: todas as outras propriedades flex (como `justify-content` e `align-items`) se referem ao \"eixo principal\" e ao \"eixo cruzado\" — e qual é qual depende inteiramente de `flex-direction`.",
+    "en": "By default, `display: flex` arranges items in a row (`flex-direction: row`). The `flex-direction: column` property flips the main axis to vertical, making items stack from top to bottom.\nThis is fundamental: every other flex property (like `justify-content` and `align-items`) refers to the \"main axis\" and the \"cross axis\" — and which is which depends entirely on `flex-direction`.",
+    "es": "Por defecto, `display: flex` organiza los ítems en fila (`flex-direction: row`). La propiedad `flex-direction: column` invierte el eje principal a vertical, haciendo que los ítems se apilen de arriba hacia abajo.\nEsto es fundamental: todas las demás propiedades flex (como `justify-content` y `align-items`) se refieren al \"eje principal\" y al \"eje cruzado\" — y cuál es cuál depende completamente de `flex-direction`.",
+    "it": "Per impostazione predefinita, `display: flex` organizza gli elementi in riga (`flex-direction: row`). La proprietà `flex-direction: column` inverte l'asse principale in verticale, facendo impilare gli elementi dall'alto verso il basso.\nQuesto è fondamentale: tutte le altre proprietà flex (come `justify-content` e `align-items`) si riferiscono all'\"asse principale\" e all'\"asse trasversale\" — e quale sia quale dipende interamente da `flex-direction`.",
+    "fr": "Par défaut, `display: flex` organise les éléments en ligne (`flex-direction: row`). La propriété `flex-direction: column` bascule l'axe principal en vertical, faisant s'empiler les éléments de haut en bas.\nC'est fondamental : toutes les autres propriétés flex (comme `justify-content` et `align-items`) se réfèrent à l'\"axe principal\" et à l'\"axe transversal\" — et lequel est lequel dépend entièrement de `flex-direction`.",
+    "de": "Standardmäßig ordnet `display: flex` Elemente in einer Reihe an (`flex-direction: row`). Die Eigenschaft `flex-direction: column` dreht die Hauptachse auf vertikal, sodass sich Elemente von oben nach unten stapeln.\nDas ist grundlegend: Jede andere Flex-Eigenschaft (wie `justify-content` und `align-items`) bezieht sich auf die \"Hauptachse\" und die \"Querachse\" — und welche das ist, hängt vollständig von `flex-direction` ab."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: flex;` e `flex-direction: column;`, contendo 3 `<div>` filhos.",
+    "en": "Create a `<div class=\"container\">` with `display: flex;` and `flex-direction: column;`, containing 3 child `<div>`s.",
+    "es": "Crea un `<div class=\"container\">` con `display: flex;` y `flex-direction: column;`, conteniendo 3 `<div>` hijos.",
+    "it": "Crea un `<div class=\"container\">` con `display: flex;` e `flex-direction: column;`, contenente 3 `<div>` figli.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: flex;` et `flex-direction: column;`, contenant 3 `<div>` enfants.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: flex;` und `flex-direction: column;`, das 3 `<div>`-Kinder enthält."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: flex; flex-direction: column; }\n</style>\n<div class=\"container\">\n  <div>1</div>\n  <div>2</div>\n  <div>3</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).display === 'flex'",
+    "getComputedStyle(document.querySelector('.container')).flexDirection === 'column'",
+    "document.querySelectorAll('.container > div').length === 3"
+  ]
+}

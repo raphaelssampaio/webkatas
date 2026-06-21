@@ -1,0 +1,36 @@
+{
+  "id": "js-27-this-keyword",
+  "trail": "javascript",
+  "order": 27,
+  "title": {
+    "pt": "A palavra-chave this",
+    "en": "The this keyword",
+    "es": "La palabra clave this",
+    "it": "La parola chiave this",
+    "fr": "Le mot-clé this",
+    "de": "Das Schlüsselwort this"
+  },
+  "theory": {
+    "pt": "O valor de `this` em JavaScript não é fixo — ele depende de **como** a função foi chamada, não de onde ela foi definida. Quando uma função é chamada como método de um objeto (`objeto.metodo()`), `this` aponta para esse objeto. Mas se você guardar essa mesma função em outra variável e chamá-la sem o objeto (`var solta = objeto.metodo; solta()`), `this` deixa de apontar para o objeto original.\nEsse comportamento surpreende muita gente e é uma das causas mais comuns de bugs envolvendo `this` \"perdido\" — por exemplo, ao passar um método como callback.",
+    "en": "The value of `this` in JavaScript isn't fixed — it depends on **how** the function was called, not where it was defined. When a function is called as an object's method (`objeto.metodo()`), `this` points to that object. But if you store that same function in another variable and call it without the object (`var solta = objeto.metodo; solta()`), `this` no longer points to the original object.\nThis behavior surprises a lot of people and is one of the most common causes of bugs involving \"lost\" `this` — for example, when passing a method as a callback.",
+    "es": "El valor de `this` en JavaScript no es fijo — depende de **cómo** se llamó a la función, no de dónde se definió. Cuando una función se llama como método de un objeto (`objeto.metodo()`), `this` apunta a ese objeto. Pero si guardas esa misma función en otra variable y la llamas sin el objeto (`var solta = objeto.metodo; solta()`), `this` deja de apuntar al objeto original.\nEste comportamiento sorprende a mucha gente y es una de las causas más comunes de errores relacionados con un `this` \"perdido\" — por ejemplo, al pasar un método como callback.",
+    "it": "Il valore di `this` in JavaScript non è fisso — dipende da **come** la funzione è stata chiamata, non da dove è stata definita. Quando una funzione viene chiamata come metodo di un oggetto (`objeto.metodo()`), `this` punta a quell'oggetto. Ma se salvi quella stessa funzione in un'altra variabile e la chiami senza l'oggetto (`var solta = objeto.metodo; solta()`), `this` non punta più all'oggetto originale.\nQuesto comportamento sorprende molte persone ed è una delle cause più comuni di bug che coinvolgono un `this` \"perso\" — ad esempio, quando si passa un metodo come callback.",
+    "fr": "La valeur de `this` en JavaScript n'est pas fixe — elle dépend de **comment** la fonction a été appelée, pas d'où elle a été définie. Quand une fonction est appelée comme méthode d'un objet (`objeto.metodo()`), `this` pointe vers cet objet. Mais si vous stockez cette même fonction dans une autre variable et l'appelez sans l'objet (`var solta = objeto.metodo; solta()`), `this` ne pointe plus vers l'objet d'origine.\nCe comportement surprend beaucoup de gens et est l'une des causes les plus courantes de bugs liés à un `this` \"perdu\" — par exemple, lors du passage d'une méthode en callback.",
+    "de": "Der Wert von `this` in JavaScript ist nicht festgelegt — er hängt davon ab, **wie** die Funktion aufgerufen wurde, nicht wo sie definiert wurde. Wenn eine Funktion als Methode eines Objekts aufgerufen wird (`objeto.metodo()`), zeigt `this` auf dieses Objekt. Speichert man dieselbe Funktion jedoch in einer anderen Variable und ruft sie ohne das Objekt auf (`var solta = objeto.metodo; solta()`), zeigt `this` nicht mehr auf das ursprüngliche Objekt.\nDieses Verhalten überrascht viele und ist eine der häufigsten Ursachen für Bugs mit \"verlorenem\" `this` — etwa beim Übergeben einer Methode als Callback."
+  },
+  "instructions": {
+    "pt": "O objeto `objeto = { nome: \"Ana\", mostrarNome: function(){ return this.nome; } }` já está declarado. Declare `nomeViaMetodo` chamando `objeto.mostrarNome()`. Depois, guarde a função em `solta` (sem chamar `objeto.`) e declare `resultadoSolta` chamando `solta()` — observe que o resultado será diferente.",
+    "en": "The `objeto = { nome: \"Ana\", mostrarNome: function(){ return this.nome; } }` object is already declared. Declare `nomeViaMetodo` by calling `objeto.mostrarNome()`. Then store the function in `solta` (without calling it via `objeto.`) and declare `resultadoSolta` by calling `solta()` — notice the result will differ.",
+    "es": "El objeto `objeto = { nome: \"Ana\", mostrarNome: function(){ return this.nome; } }` ya está declarado. Declara `nomeViaMetodo` llamando a `objeto.mostrarNome()`. Luego, guarda la función en `solta` (sin llamarla vía `objeto.`) y declara `resultadoSolta` llamando a `solta()` — observa que el resultado será diferente.",
+    "it": "L'oggetto `objeto = { nome: \"Ana\", mostrarNome: function(){ return this.nome; } }` è già dichiarato. Dichiara `nomeViaMetodo` chiamando `objeto.mostrarNome()`. Poi, salva la funzione in `solta` (senza chiamarla tramite `objeto.`) e dichiara `resultadoSolta` chiamando `solta()` — osserva che il risultato sarà diverso.",
+    "fr": "L'objet `objeto = { nome: \"Ana\", mostrarNome: function(){ return this.nome; } }` est déjà déclaré. Déclarez `nomeViaMetodo` en appelant `objeto.mostrarNome()`. Puis, stockez la fonction dans `solta` (sans l'appeler via `objeto.`) et déclarez `resultadoSolta` en appelant `solta()` — observez que le résultat sera différent.",
+    "de": "Das Objekt `objeto = { nome: \"Ana\", mostrarNome: function(){ return this.nome; } }` ist bereits deklariert. Deklariere `nomeViaMetodo`, indem du `objeto.mostrarNome()` aufrufst. Speichere dann die Funktion in `solta` (ohne sie über `objeto.` aufzurufen) und deklariere `resultadoSolta`, indem du `solta()` aufrufst — beachte, dass das Ergebnis anders sein wird."
+  },
+  "starter": "var objeto = {\n  nome: \"Ana\",\n  mostrarNome: function() {\n    return this.nome;\n  }\n};\n// TODO: declare \"nomeViaMetodo\", \"solta\" and \"resultadoSolta\"\n",
+  "solution": "var objeto = {\n  nome: \"Ana\",\n  mostrarNome: function() {\n    return this.nome;\n  }\n};\nvar nomeViaMetodo = objeto.mostrarNome();\nvar solta = objeto.mostrarNome;\nvar resultadoSolta = solta();",
+  "tests": [
+    "nomeViaMetodo === 'Ana'",
+    "typeof solta === 'function'",
+    "resultadoSolta !== 'Ana'"
+  ]
+}

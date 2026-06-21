@@ -1,0 +1,36 @@
+{
+  "id": "flexbox-07-grid-basic",
+  "trail": "flexbox",
+  "order": 7,
+  "title": {
+    "pt": "Grid básico",
+    "en": "Basic grid",
+    "es": "Grid básico",
+    "it": "Grid base",
+    "fr": "Grille de base",
+    "de": "Grundlegendes Grid"
+  },
+  "theory": {
+    "pt": "Enquanto flexbox organiza itens em uma única direção (linha ou coluna), CSS Grid organiza em duas dimensões ao mesmo tempo — linhas e colunas. `display: grid` ativa esse modelo, e `grid-template-columns` define quantas colunas existem e qual a largura de cada uma.\nA unidade `fr` (fração) é especialmente útil aqui: `1fr 1fr 1fr` cria três colunas de larguras iguais, dividindo o espaço disponível proporcionalmente.",
+    "en": "While flexbox organizes items in a single direction (row or column), CSS Grid organizes in two dimensions at once — rows and columns. `display: grid` enables that model, and `grid-template-columns` defines how many columns exist and how wide each one is.\nThe `fr` unit (fraction) is especially useful here: `1fr 1fr 1fr` creates three equal-width columns, dividing the available space proportionally.",
+    "es": "Mientras flexbox organiza ítems en una sola dirección (fila o columna), CSS Grid organiza en dos dimensiones a la vez — filas y columnas. `display: grid` activa ese modelo, y `grid-template-columns` define cuántas columnas existen y el ancho de cada una.\nLa unidad `fr` (fracción) es especialmente útil aquí: `1fr 1fr 1fr` crea tres columnas de igual ancho, dividiendo el espacio disponible proporcionalmente.",
+    "it": "Mentre flexbox organizza gli elementi in una sola direzione (riga o colonna), CSS Grid organizza in due dimensioni contemporaneamente — righe e colonne. `display: grid` attiva questo modello, e `grid-template-columns` definisce quante colonne esistono e quanto è larga ciascuna.\nL'unità `fr` (frazione) è particolarmente utile qui: `1fr 1fr 1fr` crea tre colonne di larghezza uguale, dividendo lo spazio disponibile proporzionalmente.",
+    "fr": "Tandis que flexbox organise les éléments dans une seule direction (ligne ou colonne), CSS Grid organise sur deux dimensions à la fois — lignes et colonnes. `display: grid` active ce modèle, et `grid-template-columns` définit combien de colonnes existent et la largeur de chacune.\nL'unité `fr` (fraction) est particulièrement utile ici : `1fr 1fr 1fr` crée trois colonnes de largeur égale, divisant l'espace disponible proportionnellement.",
+    "de": "Während Flexbox Elemente in einer einzigen Richtung organisiert (Zeile oder Spalte), organisiert CSS Grid in zwei Dimensionen gleichzeitig — Zeilen und Spalten. `display: grid` aktiviert dieses Modell, und `grid-template-columns` legt fest, wie viele Spalten existieren und wie breit jede ist.\nDie Einheit `fr` (Fraktion) ist hier besonders nützlich: `1fr 1fr 1fr` erzeugt drei gleich breite Spalten, die den verfügbaren Platz proportional aufteilen."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: grid;` e `grid-template-columns: 1fr 1fr 1fr;`, contendo 3 `<div>` filhos.",
+    "en": "Create a `<div class=\"container\">` with `display: grid;` and `grid-template-columns: 1fr 1fr 1fr;`, containing 3 child `<div>`s.",
+    "es": "Crea un `<div class=\"container\">` con `display: grid;` y `grid-template-columns: 1fr 1fr 1fr;`, conteniendo 3 `<div>` hijos.",
+    "it": "Crea un `<div class=\"container\">` con `display: grid;` e `grid-template-columns: 1fr 1fr 1fr;`, contenente 3 `<div>` figli.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: grid;` et `grid-template-columns: 1fr 1fr 1fr;`, contenant 3 `<div>` enfants.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: grid;` und `grid-template-columns: 1fr 1fr 1fr;`, das 3 `<div>`-Kinder enthält."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: grid; grid-template-columns: 1fr 1fr 1fr; }\n</style>\n<div class=\"container\">\n  <div>1</div>\n  <div>2</div>\n  <div>3</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).display === 'grid'",
+    "getComputedStyle(document.querySelector('.container')).gridTemplateColumns.trim().split(' ').length === 3",
+    "document.querySelectorAll('.container > div').length === 3"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "js-19-closures-basic",
+  "trail": "javascript",
+  "order": 19,
+  "title": {
+    "pt": "Closures básicas",
+    "en": "Basic closures",
+    "es": "Closures básicas",
+    "it": "Closure di base",
+    "fr": "Closures de base",
+    "de": "Grundlegende Closures"
+  },
+  "theory": {
+    "pt": "Uma closure acontece quando uma função \"lembra\" das variáveis do escopo onde foi criada, mesmo depois que esse escopo já terminou de executar. Quando uma função retorna outra função, a função interna continua tendo acesso aos parâmetros e variáveis da função externa.\nIsso permite criar \"fábricas de funções\": uma função que recebe um valor e devolve outra função especializada nesse valor, sem precisar de variáveis globais para guardar esse valor.",
+    "en": "A closure happens when a function \"remembers\" the variables from the scope where it was created, even after that scope has finished executing. When a function returns another function, the inner function keeps access to the outer function's parameters and variables.\nThis lets you build \"function factories\": a function that receives a value and hands back another function specialized around that value, without needing global variables to hold it.",
+    "es": "Una closure ocurre cuando una función \"recuerda\" las variables del ámbito donde fue creada, incluso después de que ese ámbito haya terminado de ejecutarse. Cuando una función devuelve otra función, la función interna sigue teniendo acceso a los parámetros y variables de la función externa.\nEsto permite crear \"fábricas de funciones\": una función que recibe un valor y devuelve otra función especializada en ese valor, sin necesitar variables globales para guardarlo.",
+    "it": "Una closure si verifica quando una funzione \"ricorda\" le variabili dello scope in cui è stata creata, anche dopo che quello scope ha terminato l'esecuzione. Quando una funzione restituisce un'altra funzione, la funzione interna continua ad avere accesso ai parametri e alle variabili della funzione esterna.\nQuesto permette di creare \"fabbriche di funzioni\": una funzione che riceve un valore e restituisce un'altra funzione specializzata su quel valore, senza bisogno di variabili globali per conservarlo.",
+    "fr": "Une closure se produit quand une fonction \"se souvient\" des variables du scope où elle a été créée, même après que ce scope a terminé son exécution. Quand une fonction renvoie une autre fonction, la fonction interne conserve l'accès aux paramètres et variables de la fonction externe.\nCela permet de créer des \"fabriques de fonctions\" : une fonction qui reçoit une valeur et renvoie une autre fonction spécialisée sur cette valeur, sans avoir besoin de variables globales pour la conserver.",
+    "de": "Eine Closure entsteht, wenn eine Funktion sich an die Variablen des Geltungsbereichs \"erinnert\", in dem sie erstellt wurde, selbst nachdem dieser Geltungsbereich seine Ausführung beendet hat. Wenn eine Funktion eine andere Funktion zurückgibt, behält die innere Funktion Zugriff auf die Parameter und Variablen der äußeren Funktion.\nDas ermöglicht \"Funktionsfabriken\": eine Funktion, die einen Wert erhält und eine andere, auf diesen Wert spezialisierte Funktion zurückgibt, ohne globale Variablen dafür zu benötigen."
+  },
+  "instructions": {
+    "pt": "Crie uma função `criarMultiplicador(fator)` que retorne uma função que multiplica seu argumento por `fator`. Depois, crie `dobro = criarMultiplicador(2)` e `triplo = criarMultiplicador(3)`.",
+    "en": "Create a `criarMultiplicador(fator)` function that returns a function multiplying its argument by `fator`. Then create `dobro = criarMultiplicador(2)` and `triplo = criarMultiplicador(3)`.",
+    "es": "Crea una función `criarMultiplicador(fator)` que devuelva una función que multiplique su argumento por `fator`. Luego, crea `dobro = criarMultiplicador(2)` y `triplo = criarMultiplicador(3)`.",
+    "it": "Crea una funzione `criarMultiplicador(fator)` che restituisca una funzione che moltiplica il suo argomento per `fator`. Poi crea `dobro = criarMultiplicador(2)` e `triplo = criarMultiplicador(3)`.",
+    "fr": "Créez une fonction `criarMultiplicador(fator)` qui renvoie une fonction multipliant son argument par `fator`. Puis créez `dobro = criarMultiplicador(2)` et `triplo = criarMultiplicador(3)`.",
+    "de": "Erstelle eine Funktion `criarMultiplicador(fator)`, die eine Funktion zurückgibt, die ihr Argument mit `fator` multipliziert. Erstelle dann `dobro = criarMultiplicador(2)` und `triplo = criarMultiplicador(3)`."
+  },
+  "starter": "// TODO: create \"criarMultiplicador\", \"dobro\" and \"triplo\"\n",
+  "solution": "function criarMultiplicador(fator) {\n  return function(numero) {\n    return numero * fator;\n  };\n}\nvar dobro = criarMultiplicador(2);\nvar triplo = criarMultiplicador(3);",
+  "tests": [
+    "typeof criarMultiplicador === 'function'",
+    "typeof dobro === 'function' && dobro(5) === 10",
+    "typeof triplo === 'function' && triplo(5) === 15"
+  ]
+}

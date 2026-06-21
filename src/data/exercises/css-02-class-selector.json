@@ -1,0 +1,35 @@
+{
+  "id": "css-02-class-selector",
+  "trail": "css",
+  "order": 2,
+  "title": {
+    "pt": "Seletor de classe",
+    "en": "Class selector",
+    "es": "Selector de clase",
+    "it": "Selettore di classe",
+    "fr": "Sélecteur de classe",
+    "de": "Klassenselektor"
+  },
+  "theory": {
+    "pt": "Uma classe CSS (definida com `.nome { ... }`) permite reutilizar o mesmo conjunto de estilos em vários elementos diferentes, ao contrário do estilo inline. Você define a regra uma vez dentro de uma `<style>` e aplica via `class=\"nome\"` em quantos elementos quiser.\nEssa reutilização é a razão pela qual classes são a forma mais comum de estilizar em projetos reais.",
+    "en": "A CSS class (defined with `.name { ... }`) lets you reuse the same set of styles across many different elements, unlike inline style. You define the rule once inside a `<style>` tag and apply it via `class=\"name\"` on as many elements as you want.\nThat reusability is why classes are the most common way to style in real projects.",
+    "es": "Una clase CSS (definida con `.nombre { ... }`) permite reutilizar el mismo conjunto de estilos en varios elementos distintos, a diferencia del estilo en línea. Defines la regla una vez dentro de una `<style>` y la aplicas vía `class=\"nombre\"` en tantos elementos como quieras.\nEsa reutilización es la razón por la que las clases son la forma más común de aplicar estilos en proyectos reales.",
+    "it": "Una classe CSS (definita con `.nome { ... }`) permette di riutilizzare lo stesso insieme di stili su più elementi diversi, a differenza dello stile inline. Definisci la regola una volta dentro un `<style>` e la applichi con `class=\"nome\"` su quanti elementi vuoi.\nQuesta riutilizzabilità è il motivo per cui le classi sono il modo più comune di applicare stili nei progetti reali.",
+    "fr": "Une classe CSS (définie avec `.nom { ... }`) permet de réutiliser le même ensemble de styles sur plusieurs éléments différents, contrairement au style en ligne. Vous définissez la règle une fois dans une balise `<style>` et l'appliquez via `class=\"nom\"` sur autant d'éléments que vous voulez.\nCette réutilisabilité explique pourquoi les classes sont la méthode la plus courante pour styliser dans de vrais projets.",
+    "de": "Eine CSS-Klasse (definiert mit `.name { ... }`) erlaubt es, denselben Satz von Stilen auf viele verschiedene Elemente anzuwenden, anders als Inline-Styles. Du definierst die Regel einmal in einem `<style>`-Tag und wendest sie über `class=\"name\"` auf so viele Elemente an, wie du möchtest.\nDiese Wiederverwendbarkeit ist der Grund, warum Klassen die gängigste Art sind, in echten Projekten zu stylen."
+  },
+  "instructions": {
+    "pt": "Dentro de uma `<style>`, crie uma classe `.highlight` com `color: blue;` e aplique-a em um `<p>`.",
+    "en": "Inside a `<style>` tag, create a `.highlight` class with `color: blue;` and apply it to a `<p>`.",
+    "es": "Dentro de un `<style>`, crea una clase `.highlight` con `color: blue;` y aplícala a un `<p>`.",
+    "it": "All'interno di uno `<style>`, crea una classe `.highlight` con `color: blue;` e applicala a un `<p>`.",
+    "fr": "Dans une balise `<style>`, créez une classe `.highlight` avec `color: blue;` et appliquez-la à un `<p>`.",
+    "de": "Erstelle innerhalb eines `<style>`-Tags eine Klasse `.highlight` mit `color: blue;` und wende sie auf ein `<p>` an."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .highlight { color: blue; }\n</style>\n<p class=\"highlight\">Highlighted text</p>",
+  "tests": [
+    "document.querySelector('.highlight') !== null",
+    "getComputedStyle(document.querySelector('.highlight')).color === 'rgb(0, 0, 255)'"
+  ]
+}

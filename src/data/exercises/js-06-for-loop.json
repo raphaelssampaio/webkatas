@@ -1,0 +1,36 @@
+{
+  "id": "js-06-for-loop",
+  "trail": "javascript",
+  "order": 6,
+  "title": {
+    "pt": "Laço for",
+    "en": "For loop",
+    "es": "Bucle for",
+    "it": "Ciclo for",
+    "fr": "Boucle for",
+    "de": "For-Schleife"
+  },
+  "theory": {
+    "pt": "O laço `for` repete um bloco de código um número definido de vezes, controlado por três partes: inicialização (`var i = 1`), condição de continuação (`i <= 10`) e incremento (`i++`). Ele é a ferramenta certa quando você sabe, de antemão, quantas vezes (ou até onde) precisa repetir algo — diferente do `while`, mais adequado quando essa contagem não é conhecida previamente.",
+    "en": "The `for` loop repeats a block of code a defined number of times, controlled by three parts: initialization (`var i = 1`), continuation condition (`i <= 10`), and increment (`i++`). It's the right tool when you know in advance how many times (or up to where) you need to repeat something — unlike `while`, which fits better when that count isn't known beforehand.",
+    "es": "El bucle `for` repite un bloque de código un número definido de veces, controlado por tres partes: inicialización (`var i = 1`), condición de continuación (`i <= 10`) e incremento (`i++`). Es la herramienta correcta cuando sabes de antemano cuántas veces (o hasta dónde) necesitas repetir algo — a diferencia del `while`, más adecuado cuando ese conteo no se conoce previamente.",
+    "it": "Il ciclo `for` ripete un blocco di codice un numero definito di volte, controllato da tre parti: inizializzazione (`var i = 1`), condizione di continuazione (`i <= 10`) e incremento (`i++`). È lo strumento giusto quando sai in anticipo quante volte (o fino a dove) devi ripetere qualcosa — a differenza del `while`, più adatto quando quel conteggio non è noto in anticipo.",
+    "fr": "La boucle `for` répète un bloc de code un nombre défini de fois, contrôlé par trois parties : initialisation (`var i = 1`), condition de continuation (`i <= 10`) et incrémentation (`i++`). C'est l'outil approprié quand vous savez à l'avance combien de fois (ou jusqu'où) répéter quelque chose — contrairement à `while`, plus adapté quand ce nombre n'est pas connu à l'avance.",
+    "de": "Die `for`-Schleife wiederholt einen Codeblock eine festgelegte Anzahl von Malen, gesteuert durch drei Teile: Initialisierung (`var i = 1`), Fortsetzungsbedingung (`i <= 10`) und Inkrement (`i++`). Sie ist das richtige Werkzeug, wenn du vorher weißt, wie oft (oder bis wohin) du etwas wiederholen musst — anders als `while`, das besser passt, wenn diese Anzahl vorher nicht bekannt ist."
+  },
+  "instructions": {
+    "pt": "Use um laço `for` para preencher um array `numeros` com os números de 1 a 10, em ordem.",
+    "en": "Use a `for` loop to fill a `numeros` array with the numbers 1 through 10, in order.",
+    "es": "Usa un bucle `for` para llenar un array `numeros` con los números del 1 al 10, en orden.",
+    "it": "Usa un ciclo `for` per riempire un array `numeros` con i numeri da 1 a 10, in ordine.",
+    "fr": "Utilisez une boucle `for` pour remplir un tableau `numeros` avec les nombres de 1 à 10, dans l'ordre.",
+    "de": "Nutze eine `for`-Schleife, um ein Array `numeros` mit den Zahlen 1 bis 10 in Reihenfolge zu befüllen."
+  },
+  "starter": "// TODO: use a for loop to fill the \"numeros\" array from 1 to 10\nvar numeros = [];\n",
+  "solution": "var numeros = [];\nfor (var i = 1; i <= 10; i++) {\n  numeros.push(i);\n  console.log(i);\n}",
+  "tests": [
+    "Array.isArray(numeros) && numeros.length === 10",
+    "numeros[0] === 1",
+    "numeros[9] === 10"
+  ]
+}

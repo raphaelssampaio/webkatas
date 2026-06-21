@@ -1,0 +1,37 @@
+{
+  "id": "js-30-object-create",
+  "trail": "javascript",
+  "order": 30,
+  "title": {
+    "pt": "Object.create",
+    "en": "Object.create",
+    "es": "Object.create",
+    "it": "Object.create",
+    "fr": "Object.create",
+    "de": "Object.create"
+  },
+  "theory": {
+    "pt": "`Object.create(prototipo)` cria um novo objeto vazio cujo prototype é o objeto passado como argumento, sem precisar de uma função construtora. O novo objeto \"herda\" todos os métodos do objeto base através da cadeia de prototype — mas não os copia: eles continuam vivendo apenas no objeto original, e o novo objeto não os possui como propriedade própria.\nIsso explica por que `objetoNovo.hasOwnProperty(\"metodoHerdado\")` retorna `false`: o método existe e funciona perfeitamente quando chamado, mas não pertence diretamente ao objeto — pertence ao seu prototype.",
+    "en": "`Object.create(prototype)` creates a new empty object whose prototype is the object passed as argument, without needing a constructor function. The new object \"inherits\" all of the base object's methods through the prototype chain — but doesn't copy them: they keep living only on the original object, and the new object doesn't own them as its own property.\nThis explains why `objetoNovo.hasOwnProperty(\"metodoHerdado\")` returns `false`: the method exists and works perfectly when called, but doesn't belong directly to the object — it belongs to its prototype.",
+    "es": "`Object.create(prototipo)` crea un nuevo objeto vacío cuyo prototype es el objeto pasado como argumento, sin necesitar una función constructora. El nuevo objeto \"hereda\" todos los métodos del objeto base a través de la cadena de prototype — pero no los copia: siguen viviendo solo en el objeto original, y el nuevo objeto no los posee como propiedad propia.\nEsto explica por qué `objetoNovo.hasOwnProperty(\"metodoHerdado\")` devuelve `false`: el método existe y funciona perfectamente al llamarlo, pero no pertenece directamente al objeto — pertenece a su prototype.",
+    "it": "`Object.create(prototipo)` crea un nuovo oggetto vuoto il cui prototype è l'oggetto passato come argomento, senza bisogno di una funzione costruttore. Il nuovo oggetto \"eredita\" tutti i metodi dell'oggetto base tramite la catena di prototype — ma non li copia: continuano a vivere solo nell'oggetto originale, e il nuovo oggetto non li possiede come proprietà propria.\nQuesto spiega perché `objetoNovo.hasOwnProperty(\"metodoHerdado\")` restituisce `false`: il metodo esiste e funziona perfettamente quando chiamato, ma non appartiene direttamente all'oggetto — appartiene al suo prototype.",
+    "fr": "`Object.create(prototype)` crée un nouvel objet vide dont le prototype est l'objet passé en argument, sans avoir besoin d'une fonction constructeur. Le nouvel objet \"hérite\" de toutes les méthodes de l'objet de base via la chaîne de prototype — mais ne les copie pas : elles continuent de vivre uniquement sur l'objet original, et le nouvel objet ne les possède pas comme propriété propre.\nCela explique pourquoi `objetoNovo.hasOwnProperty(\"metodoHerdado\")` renvoie `false` : la méthode existe et fonctionne parfaitement lors de l'appel, mais n'appartient pas directement à l'objet — elle appartient à son prototype.",
+    "de": "`Object.create(prototyp)` erstellt ein neues leeres Objekt, dessen Prototype das als Argument übergebene Objekt ist, ohne dass eine Konstruktorfunktion nötig ist. Das neue Objekt \"erbt\" alle Methoden des Basisobjekts über die Prototype-Kette — kopiert sie aber nicht: Sie existieren weiterhin nur im ursprünglichen Objekt, und das neue Objekt besitzt sie nicht als eigene Eigenschaft.\nDas erklärt, warum `objetoNovo.hasOwnProperty(\"metodoHerdado\")` `false` zurückgibt: Die Methode existiert und funktioniert beim Aufruf einwandfrei, gehört aber nicht direkt zum Objekt — sie gehört zu dessen Prototype."
+  },
+  "instructions": {
+    "pt": "O objeto `veiculo = { mover: function(){ return this.tipo + \" está se movendo.\"; } }` já está declarado. Crie `carro = Object.create(veiculo)` e defina `carro.tipo = \"Carro\";`.",
+    "en": "The `veiculo = { mover: function(){ return this.tipo + \" está se movendo.\"; } }` object is already declared. Create `carro = Object.create(veiculo)` and set `carro.tipo = \"Carro\";`.",
+    "es": "El objeto `veiculo = { mover: function(){ return this.tipo + \" está se movendo.\"; } }` ya está declarado. Crea `carro = Object.create(veiculo)` y define `carro.tipo = \"Carro\";`.",
+    "it": "L'oggetto `veiculo = { mover: function(){ return this.tipo + \" está se movendo.\"; } }` è già dichiarato. Crea `carro = Object.create(veiculo)` e imposta `carro.tipo = \"Carro\";`.",
+    "fr": "L'objet `veiculo = { mover: function(){ return this.tipo + \" está se movendo.\"; } }` est déjà déclaré. Créez `carro = Object.create(veiculo)` et définissez `carro.tipo = \"Carro\";`.",
+    "de": "Das Objekt `veiculo = { mover: function(){ return this.tipo + \" está se movendo.\"; } }` ist bereits deklariert. Erstelle `carro = Object.create(veiculo)` und setze `carro.tipo = \"Carro\";`."
+  },
+  "starter": "var veiculo = {\n  mover: function() {\n    return this.tipo + \" está se movendo.\";\n  }\n};\n// TODO: create \"carro\" using Object.create and set its \"tipo\"\n",
+  "solution": "var veiculo = {\n  mover: function() {\n    return this.tipo + \" está se movendo.\";\n  }\n};\nvar carro = Object.create(veiculo);\ncarro.tipo = \"Carro\";",
+  "tests": [
+    "typeof veiculo.mover === 'function'",
+    "Object.getPrototypeOf(carro) === veiculo",
+    "carro.mover() === 'Carro está se movendo.'",
+    "carro.hasOwnProperty('mover') === false"
+  ]
+}

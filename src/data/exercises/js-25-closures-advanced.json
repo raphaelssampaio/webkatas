@@ -1,0 +1,38 @@
+{
+  "id": "js-25-closures-advanced",
+  "trail": "javascript",
+  "order": 25,
+  "title": {
+    "pt": "Closures avançadas",
+    "en": "Advanced closures",
+    "es": "Closures avanzadas",
+    "it": "Closure avanzate",
+    "fr": "Closures avancées",
+    "de": "Fortgeschrittene Closures"
+  },
+  "theory": {
+    "pt": "Closures permitem criar estado **privado**: uma variável que existe apenas dentro do escopo de uma função, mas que pode ser lida e modificada por outras funções retornadas junto, sem nunca ficar acessível de fora. Isso é a base de um \"contador encapsulado\" — `contador` não pode ser alterado diretamente de fora, apenas através das funções `incrementar`, `decrementar` e `getContador` que você expõe.\nEsse padrão evita que código externo corrompa acidentalmente o estado interno, simulando o conceito de \"propriedade privada\" que outras linguagens oferecem nativamente.",
+    "en": "Closures let you create **private** state: a variable that exists only inside a function's scope, but can be read and modified by other functions returned alongside it, while never being accessible from outside. This is the basis of an \"encapsulated counter\" — `contador` can't be changed directly from outside, only through the `incrementar`, `decrementar`, and `getContador` functions you expose.\nThis pattern prevents external code from accidentally corrupting the internal state, simulating the \"private property\" concept that other languages offer natively.",
+    "es": "Las closures permiten crear estado **privado**: una variable que existe solo dentro del ámbito de una función, pero que puede ser leída y modificada por otras funciones devueltas junto a ella, sin nunca quedar accesible desde fuera. Esto es la base de un \"contador encapsulado\" — `contador` no puede cambiarse directamente desde fuera, solo a través de las funciones `incrementar`, `decrementar` y `getContador` que expones.\nEste patrón evita que código externo corrompa accidentalmente el estado interno, simulando el concepto de \"propiedad privada\" que otros lenguajes ofrecen de forma nativa.",
+    "it": "Le closure permettono di creare stato **privato**: una variabile che esiste solo all'interno dello scope di una funzione, ma che può essere letta e modificata da altre funzioni restituite insieme a essa, senza mai essere accessibile dall'esterno. Questa è la base di un \"contatore incapsulato\" — `contador` non può essere modificato direttamente dall'esterno, solo tramite le funzioni `incrementar`, `decrementar` e `getContador` che esponi.\nQuesto pattern evita che codice esterno corrompa accidentalmente lo stato interno, simulando il concetto di \"proprietà privata\" che altri linguaggi offrono nativamente.",
+    "fr": "Les closures permettent de créer un état **privé** : une variable qui n'existe qu'à l'intérieur du scope d'une fonction, mais qui peut être lue et modifiée par d'autres fonctions renvoyées avec elle, sans jamais être accessible depuis l'extérieur. C'est la base d'un \"compteur encapsulé\" — `contador` ne peut pas être modifié directement depuis l'extérieur, uniquement via les fonctions `incrementar`, `decrementar` et `getContador` que vous exposez.\nCe motif empêche du code externe de corrompre accidentellement l'état interne, simulant le concept de \"propriété privée\" que d'autres langages offrent nativement.",
+    "de": "Closures erlauben es, **privaten** Zustand zu erzeugen: eine Variable, die nur innerhalb des Geltungsbereichs einer Funktion existiert, aber von anderen, gemeinsam zurückgegebenen Funktionen gelesen und verändert werden kann, ohne je von außen zugänglich zu sein. Das ist die Grundlage eines \"verkapselten Zählers\" — `contador` kann nicht direkt von außen geändert werden, nur über die Funktionen `incrementar`, `decrementar` und `getContador`, die du bereitstellst.\nDieses Muster verhindert, dass externer Code versehentlich den internen Zustand beschädigt, und simuliert das Konzept \"privater Eigenschaften\", das andere Sprachen nativ bieten."
+  },
+  "instructions": {
+    "pt": "Crie uma função `criarContador()` que retorne um objeto com os métodos `incrementar`, `decrementar` e `getContador`, todos operando sobre uma variável `contador` privada iniciada em 0. Crie `meuContador = criarContador()`.",
+    "en": "Create a `criarContador()` function that returns an object with `incrementar`, `decrementar`, and `getContador` methods, all operating on a private `contador` variable starting at 0. Create `meuContador = criarContador()`.",
+    "es": "Crea una función `criarContador()` que devuelva un objeto con los métodos `incrementar`, `decrementar` y `getContador`, todos operando sobre una variable `contador` privada iniciada en 0. Crea `meuContador = criarContador()`.",
+    "it": "Crea una funzione `criarContador()` che restituisca un oggetto con i metodi `incrementar`, `decrementar` e `getContador`, tutti operanti su una variabile `contador` privata inizializzata a 0. Crea `meuContador = criarContador()`.",
+    "fr": "Créez une fonction `criarContador()` qui renvoie un objet avec les méthodes `incrementar`, `decrementar` et `getContador`, toutes opérant sur une variable `contador` privée initialisée à 0. Créez `meuContador = criarContador()`.",
+    "de": "Erstelle eine Funktion `criarContador()`, die ein Objekt mit den Methoden `incrementar`, `decrementar` und `getContador` zurückgibt, die alle auf einer privaten Variable `contador` arbeiten, die bei 0 beginnt. Erstelle `meuContador = criarContador()`."
+  },
+  "starter": "// TODO: create \"criarContador\" and \"meuContador\"\n",
+  "solution": "function criarContador() {\n  var contador = 0;\n  return {\n    incrementar: function() { contador++; return contador; },\n    decrementar: function() { contador--; return contador; },\n    getContador: function() { return contador; }\n  };\n}\nvar meuContador = criarContador();",
+  "tests": [
+    "typeof criarContador === 'function'",
+    "(function(){ var c = criarContador(); return c.getContador() === 0; })()",
+    "(function(){ var c = criarContador(); c.incrementar(); c.incrementar(); c.incrementar(); return c.getContador() === 3; })()",
+    "(function(){ var c = criarContador(); c.incrementar(); c.decrementar(); return c.getContador() === 0; })()",
+    "typeof meuContador === 'object' && typeof meuContador.incrementar === 'function'"
+  ]
+}

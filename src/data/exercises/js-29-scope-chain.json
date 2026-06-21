@@ -1,0 +1,35 @@
+{
+  "id": "js-29-scope-chain",
+  "trail": "javascript",
+  "order": 29,
+  "title": {
+    "pt": "Cadeia de escopo",
+    "en": "Scope chain",
+    "es": "Cadena de ámbito",
+    "it": "Catena di scope",
+    "fr": "Chaîne de scope",
+    "de": "Scope-Kette"
+  },
+  "theory": {
+    "pt": "Quando uma função está dentro de outra, ela tem acesso às variáveis da função externa, que por sua vez tem acesso às variáveis de uma função ainda mais externa — formando uma \"cadeia de escopo\". Ao procurar uma variável, o motor JavaScript primeiro olha no escopo local, depois sobe um nível, depois mais outro, até chegar ao escopo global.\nEsse mecanismo é o que torna closures possíveis: a função mais interna pode \"ver\" variáveis de todas as funções que a envolvem, não apenas da imediatamente anterior.",
+    "en": "When a function is nested inside another, it has access to the outer function's variables, which in turn has access to an even outer function's variables — forming a \"scope chain\". When looking up a variable, the JavaScript engine first checks the local scope, then goes up one level, then another, until reaching the global scope.\nThis mechanism is what makes closures possible: the innermost function can \"see\" variables from every function that wraps it, not just the immediately surrounding one.",
+    "es": "Cuando una función está dentro de otra, tiene acceso a las variables de la función externa, que a su vez tiene acceso a las variables de una función aún más externa — formando una \"cadena de ámbito\". Al buscar una variable, el motor de JavaScript primero mira en el ámbito local, luego sube un nivel, luego otro, hasta llegar al ámbito global.\nEste mecanismo es lo que hace posibles las closures: la función más interna puede \"ver\" variables de todas las funciones que la envuelven, no solo de la inmediatamente anterior.",
+    "it": "Quando una funzione è annidata dentro un'altra, ha accesso alle variabili della funzione esterna, che a sua volta ha accesso alle variabili di una funzione ancora più esterna — formando una \"catena di scope\". Quando cerca una variabile, il motore JavaScript guarda prima nello scope locale, poi sale di un livello, poi un altro, fino ad arrivare allo scope globale.\nQuesto meccanismo è ciò che rende possibili le closure: la funzione più interna può \"vedere\" le variabili di tutte le funzioni che la racchiudono, non solo di quella immediatamente precedente.",
+    "fr": "Lorsqu'une fonction est imbriquée dans une autre, elle a accès aux variables de la fonction externe, qui elle-même a accès aux variables d'une fonction encore plus externe — formant une \"chaîne de scope\". Lors de la recherche d'une variable, le moteur JavaScript regarde d'abord le scope local, puis remonte d'un niveau, puis encore un autre, jusqu'à atteindre le scope global.\nCe mécanisme est ce qui rend les closures possibles : la fonction la plus interne peut \"voir\" les variables de toutes les fonctions qui l'entourent, pas seulement celle immédiatement précédente.",
+    "de": "Wenn eine Funktion in einer anderen verschachtelt ist, hat sie Zugriff auf die Variablen der äußeren Funktion, die wiederum Zugriff auf die Variablen einer noch äußeren Funktion hat — das bildet eine \"Scope-Kette\". Bei der Suche nach einer Variable schaut die JavaScript-Engine zuerst im lokalen Geltungsbereich, dann eine Ebene höher, dann eine weitere, bis sie den globalen Geltungsbereich erreicht.\nDieser Mechanismus macht Closures überhaupt erst möglich: Die innerste Funktion kann Variablen aus allen sie umgebenden Funktionen \"sehen\", nicht nur aus der unmittelbar umgebenden."
+  },
+  "instructions": {
+    "pt": "Crie uma função `externa()` com uma variável `a = \"externa\"`, contendo uma função `meio()` com `b = \"meio\"`, contendo uma função `interna()` com `c = \"interna\"` que retorna `a + \"-\" + b + \"-\" + c`. `externa()` deve chamar `meio()`, que deve chamar `interna()` e retornar seu resultado. Declare `resultadoEscopo = externa()`.",
+    "en": "Create an `externa()` function with a variable `a = \"externa\"`, containing a `meio()` function with `b = \"meio\"`, containing an `interna()` function with `c = \"interna\"` that returns `a + \"-\" + b + \"-\" + c`. `externa()` must call `meio()`, which must call `interna()` and return its result. Declare `resultadoEscopo = externa()`.",
+    "es": "Crea una función `externa()` con una variable `a = \"externa\"`, conteniendo una función `meio()` con `b = \"meio\"`, conteniendo una función `interna()` con `c = \"interna\"` que devuelve `a + \"-\" + b + \"-\" + c`. `externa()` debe llamar a `meio()`, que debe llamar a `interna()` y devolver su resultado. Declara `resultadoEscopo = externa()`.",
+    "it": "Crea una funzione `externa()` con una variabile `a = \"externa\"`, contenente una funzione `meio()` con `b = \"meio\"`, contenente una funzione `interna()` con `c = \"interna\"` che restituisce `a + \"-\" + b + \"-\" + c`. `externa()` deve chiamare `meio()`, che deve chiamare `interna()` e restituire il suo risultato. Dichiara `resultadoEscopo = externa()`.",
+    "fr": "Créez une fonction `externa()` avec une variable `a = \"externa\"`, contenant une fonction `meio()` avec `b = \"meio\"`, contenant une fonction `interna()` avec `c = \"interna\"` qui renvoie `a + \"-\" + b + \"-\" + c`. `externa()` doit appeler `meio()`, qui doit appeler `interna()` et renvoyer son résultat. Déclarez `resultadoEscopo = externa()`.",
+    "de": "Erstelle eine Funktion `externa()` mit einer Variable `a = \"externa\"`, die eine Funktion `meio()` mit `b = \"meio\"` enthält, die eine Funktion `interna()` mit `c = \"interna\"` enthält, die `a + \"-\" + b + \"-\" + c` zurückgibt. `externa()` muss `meio()` aufrufen, das `interna()` aufrufen und dessen Ergebnis zurückgeben muss. Deklariere `resultadoEscopo = externa()`."
+  },
+  "starter": "// TODO: create nested \"externa\", \"meio\" and \"interna\" functions, then \"resultadoEscopo\"\n",
+  "solution": "function externa() {\n  var a = \"externa\";\n  function meio() {\n    var b = \"meio\";\n    function interna() {\n      var c = \"interna\";\n      return a + \"-\" + b + \"-\" + c;\n    }\n    return interna();\n  }\n  return meio();\n}\nvar resultadoEscopo = externa();",
+  "tests": [
+    "typeof externa === 'function'",
+    "resultadoEscopo === 'externa-meio-interna'"
+  ]
+}

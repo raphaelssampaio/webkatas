@@ -1,0 +1,35 @@
+{
+  "id": "js-14-arrays-of-objects",
+  "trail": "javascript",
+  "order": 14,
+  "title": {
+    "pt": "Arrays de objetos",
+    "en": "Arrays of objects",
+    "es": "Arrays de objetos",
+    "it": "Array di oggetti",
+    "fr": "Tableaux d'objets",
+    "de": "Arrays von Objekten"
+  },
+  "theory": {
+    "pt": "Arrays e objetos se combinam o tempo todo: uma lista de usuários, produtos ou pedidos é quase sempre representada como um array de objetos, onde cada item carrega várias propriedades nomeadas. Para percorrer essa lista, um `for` comum funciona bem: `pessoas[i].nome` acessa a propriedade `nome` do objeto no índice `i`.\nEssa combinação é tão comum que dominar arrays de objetos é praticamente um pré-requisito para trabalhar com dados reais em qualquer aplicação.",
+    "en": "Arrays and objects combine constantly: a list of users, products, or orders is almost always represented as an array of objects, where each item carries several named properties. To loop through that list, a regular `for` works well: `pessoas[i].nome` accesses the `nome` property of the object at index `i`.\nThis combination is so common that mastering arrays of objects is practically a prerequisite for working with real data in any application.",
+    "es": "Los arrays y objetos se combinan todo el tiempo: una lista de usuarios, productos o pedidos casi siempre se representa como un array de objetos, donde cada elemento tiene varias propiedades nombradas. Para recorrer esa lista, un `for` normal funciona bien: `pessoas[i].nome` accede a la propiedad `nome` del objeto en el índice `i`.\nEsta combinación es tan común que dominar arrays de objetos es prácticamente un requisito para trabajar con datos reales en cualquier aplicación.",
+    "it": "Array e oggetti si combinano costantemente: una lista di utenti, prodotti o ordini è quasi sempre rappresentata come un array di oggetti, dove ogni elemento porta diverse proprietà con nome. Per scorrere quella lista, un normale `for` funziona bene: `pessoas[i].nome` accede alla proprietà `nome` dell'oggetto all'indice `i`.\nQuesta combinazione è così comune che padroneggiare gli array di oggetti è praticamente un prerequisito per lavorare con dati reali in qualsiasi applicazione.",
+    "fr": "Les tableaux et objets se combinent constamment : une liste d'utilisateurs, de produits ou de commandes est presque toujours représentée comme un tableau d'objets, où chaque élément porte plusieurs propriétés nommées. Pour parcourir cette liste, un `for` classique fonctionne bien : `pessoas[i].nome` accède à la propriété `nome` de l'objet à l'index `i`.\nCette combinaison est si courante que maîtriser les tableaux d'objets est pratiquement un prérequis pour travailler avec des données réelles dans toute application.",
+    "de": "Arrays und Objekte werden ständig kombiniert: Eine Liste von Nutzern, Produkten oder Bestellungen wird fast immer als Array von Objekten dargestellt, wobei jedes Element mehrere benannte Eigenschaften trägt. Um diese Liste zu durchlaufen, funktioniert ein normales `for` gut: `pessoas[i].nome` greift auf die Eigenschaft `nome` des Objekts am Index `i` zu.\nDiese Kombination ist so verbreitet, dass das Beherrschen von Arrays aus Objekten praktisch eine Voraussetzung ist, um in jeder Anwendung mit echten Daten zu arbeiten."
+  },
+  "instructions": {
+    "pt": "Crie um array `pessoas` com 3 objetos, cada um com `nome` (string) e `idade` (number). Use um laço `for` para fazer `console.log` do nome de cada pessoa.",
+    "en": "Create a `pessoas` array with 3 objects, each with `nome` (string) and `idade` (number). Use a `for` loop to `console.log` each person's name.",
+    "es": "Crea un array `pessoas` con 3 objetos, cada uno con `nome` (string) e `idade` (number). Usa un bucle `for` para hacer `console.log` del nombre de cada persona.",
+    "it": "Crea un array `pessoas` con 3 oggetti, ciascuno con `nome` (stringa) e `idade` (numero). Usa un ciclo `for` per fare `console.log` del nome di ogni persona.",
+    "fr": "Créez un tableau `pessoas` avec 3 objets, chacun avec `nome` (chaîne) et `idade` (nombre). Utilisez une boucle `for` pour faire `console.log` du nom de chaque personne.",
+    "de": "Erstelle ein Array `pessoas` mit 3 Objekten, jedes mit `nome` (String) und `idade` (Zahl). Nutze eine `for`-Schleife, um den Namen jeder Person mit `console.log` auszugeben."
+  },
+  "starter": "// TODO: create the \"pessoas\" array with 3 objects and log each name\n",
+  "solution": "var pessoas = [\n  { nome: \"Ana\", idade: 25 },\n  { nome: \"Bruno\", idade: 30 },\n  { nome: \"Carla\", idade: 22 }\n];\nfor (var i = 0; i < pessoas.length; i++) {\n  console.log(pessoas[i].nome);\n}",
+  "tests": [
+    "Array.isArray(pessoas) && pessoas.length === 3",
+    "(function(){ for (var i = 0; i < pessoas.length; i++) { if (typeof pessoas[i].nome !== 'string' || typeof pessoas[i].idade !== 'number') { return false; } } return true; })()"
+  ]
+}

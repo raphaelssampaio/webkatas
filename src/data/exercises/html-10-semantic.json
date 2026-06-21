@@ -1,0 +1,36 @@
+{
+  "id": "html-10-semantic",
+  "trail": "html",
+  "order": 10,
+  "title": {
+    "pt": "Tags semânticas",
+    "en": "Semantic tags",
+    "es": "Etiquetas semánticas",
+    "it": "Tag semantici",
+    "fr": "Balises sémantiques",
+    "de": "Semantische Tags"
+  },
+  "theory": {
+    "pt": "O HTML5 introduziu tags como `<header>`, `<main>` e `<footer>` para descrever as regiões de uma página em vez de usar apenas `<div>` genéricas. Isso cria um \"esqueleto\" semântico: leitores de tela oferecem atalhos para saltar direto para o conteúdo principal (`<main>`), e motores de busca entendem melhor o que é navegação, conteúdo e rodapé.\n`<main>` deve ser único na página e conter o conteúdo central, diferente do que se repete em todas as páginas (como cabeçalho e rodapé).",
+    "en": "HTML5 introduced tags like `<header>`, `<main>`, and `<footer>` to describe a page's regions instead of relying only on generic `<div>`s. This creates a semantic \"skeleton\": screen readers offer shortcuts to jump straight to the main content (`<main>`), and search engines better understand what is navigation, content, and footer.\n`<main>` should be unique on the page and hold the central content, distinct from what repeats across every page (like header and footer).",
+    "es": "HTML5 introdujo etiquetas como `<header>`, `<main>` y `<footer>` para describir las regiones de una página en lugar de depender solo de `<div>` genéricos. Esto crea un \"esqueleto\" semántico: los lectores de pantalla ofrecen accesos directos para saltar al contenido principal (`<main>`), y los motores de búsqueda entienden mejor qué es navegación, contenido y pie de página.\n`<main>` debe ser único en la página y contener el contenido central, distinto de lo que se repite en todas las páginas (como encabezado y pie).",
+    "it": "HTML5 ha introdotto tag come `<header>`, `<main>` e `<footer>` per descrivere le regioni di una pagina invece di usare solo `<div>` generici. Questo crea uno \"scheletro\" semantico: gli screen reader offrono scorciatoie per saltare direttamente al contenuto principale (`<main>`), e i motori di ricerca capiscono meglio cosa è navigazione, contenuto e footer.\n`<main>` deve essere unico nella pagina e contenere il contenuto centrale, diverso da ciò che si ripete in ogni pagina (come header e footer).",
+    "fr": "HTML5 a introduit des balises comme `<header>`, `<main>` et `<footer>` pour décrire les régions d'une page plutôt que de s'appuyer uniquement sur des `<div>` génériques. Cela crée un \"squelette\" sémantique : les lecteurs d'écran offrent des raccourcis pour aller directement au contenu principal (`<main>`), et les moteurs de recherche comprennent mieux ce qui est navigation, contenu et pied de page.\n`<main>` doit être unique sur la page et contenir le contenu central, distinct de ce qui se répète sur chaque page (comme l'en-tête et le pied de page).",
+    "de": "HTML5 führte Tags wie `<header>`, `<main>` und `<footer>` ein, um die Bereiche einer Seite zu beschreiben, statt nur generische `<div>`s zu verwenden. Das schafft ein semantisches \"Gerüst\": Screenreader bieten Abkürzungen, um direkt zum Hauptinhalt (`<main>`) zu springen, und Suchmaschinen verstehen besser, was Navigation, Inhalt und Footer ist.\n`<main>` sollte auf der Seite einzigartig sein und den zentralen Inhalt enthalten, im Unterschied zu dem, was sich auf jeder Seite wiederholt (wie Header und Footer)."
+  },
+  "instructions": {
+    "pt": "Estruture a página usando `<header>`, `<main>` e `<footer>`, cada um com algum conteúdo dentro.",
+    "en": "Structure the page using `<header>`, `<main>`, and `<footer>`, each with some content inside.",
+    "es": "Estructura la página usando `<header>`, `<main>` y `<footer>`, cada uno con algún contenido dentro.",
+    "it": "Struttura la pagina usando `<header>`, `<main>` e `<footer>`, ciascuno con del contenuto al suo interno.",
+    "fr": "Structurez la page avec `<header>`, `<main>` et `<footer>`, chacun contenant du contenu.",
+    "de": "Strukturiere die Seite mit `<header>`, `<main>` und `<footer>`, jeweils mit etwas Inhalt darin."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<header><h1>Site</h1></header>\n<main><p>Main content</p></main>\n<footer><p>Copyright</p></footer>",
+  "tests": [
+    "document.querySelector('header') !== null && document.querySelector('header').textContent.trim().length > 0",
+    "document.querySelector('main') !== null && document.querySelector('main').textContent.trim().length > 0",
+    "document.querySelector('footer') !== null && document.querySelector('footer').textContent.trim().length > 0"
+  ]
+}

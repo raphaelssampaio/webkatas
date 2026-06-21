@@ -1,0 +1,36 @@
+{
+  "id": "html-09-form",
+  "trail": "html",
+  "order": 9,
+  "title": {
+    "pt": "Formulários",
+    "en": "Forms",
+    "es": "Formularios",
+    "it": "Form",
+    "fr": "Formulaires",
+    "de": "Formulare"
+  },
+  "theory": {
+    "pt": "Formulários (`<form>`) coletam entrada do usuário. Um `<input type=\"text\">` cria um campo de texto, e um botão com `type=\"submit\"` (ou um `<button>` dentro do form) envia os dados.\nO atributo `name` em um input é o que identifica aquele valor quando o formulário é enviado ao servidor — sem ele, o dado simplesmente não é transmitido, mesmo que o usuário o tenha digitado.",
+    "en": "Forms (`<form>`) collect user input. An `<input type=\"text\">` creates a text field, and a button with `type=\"submit\"` (or a `<button>` inside the form) submits the data.\nThe `name` attribute on an input identifies that value when the form is sent to the server — without it, the data simply isn't transmitted, even if the user typed it in.",
+    "es": "Los formularios (`<form>`) recopilan la entrada del usuario. Un `<input type=\"text\">` crea un campo de texto, y un botón con `type=\"submit\"` (o un `<button>` dentro del form) envía los datos.\nEl atributo `name` en un input identifica ese valor cuando el formulario se envía al servidor — sin él, el dato simplemente no se transmite, aunque el usuario lo haya escrito.",
+    "it": "I form (`<form>`) raccolgono l'input dell'utente. Un `<input type=\"text\">` crea un campo di testo, e un bottone con `type=\"submit\"` (o un `<button>` dentro il form) invia i dati.\nL'attributo `name` su un input identifica quel valore quando il form viene inviato al server — senza di esso, il dato semplicemente non viene trasmesso, anche se l'utente lo ha digitato.",
+    "fr": "Les formulaires (`<form>`) recueillent les saisies de l'utilisateur. Un `<input type=\"text\">` crée un champ de texte, et un bouton avec `type=\"submit\"` (ou un `<button>` dans le form) envoie les données.\nL'attribut `name` sur un input identifie cette valeur lors de l'envoi du formulaire au serveur — sans lui, la donnée n'est simplement pas transmise, même si l'utilisateur l'a saisie.",
+    "de": "Formulare (`<form>`) erfassen Benutzereingaben. Ein `<input type=\"text\">` erzeugt ein Textfeld, und ein Button mit `type=\"submit\"` (oder ein `<button>` im Formular) sendet die Daten.\nDas `name`-Attribut eines Inputs identifiziert diesen Wert beim Senden des Formulars an den Server — ohne es wird der Wert schlicht nicht übertragen, selbst wenn der Nutzer ihn eingegeben hat."
+  },
+  "instructions": {
+    "pt": "Crie um `<form>` contendo um `<input type=\"text\">` e um botão de envio (`<button type=\"submit\">` ou `<input type=\"submit\">`).",
+    "en": "Create a `<form>` containing an `<input type=\"text\">` and a submit button (`<button type=\"submit\">` or `<input type=\"submit\">`).",
+    "es": "Crea un `<form>` que contenga un `<input type=\"text\">` y un botón de envío (`<button type=\"submit\">` o `<input type=\"submit\">`).",
+    "it": "Crea un `<form>` contenente un `<input type=\"text\">` e un bottone di invio (`<button type=\"submit\">` o `<input type=\"submit\">`).",
+    "fr": "Créez un `<form>` contenant un `<input type=\"text\">` et un bouton d'envoi (`<button type=\"submit\">` ou `<input type=\"submit\">`).",
+    "de": "Erstelle ein `<form>` mit einem `<input type=\"text\">` und einem Absende-Button (`<button type=\"submit\">` oder `<input type=\"submit\">`)."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<form>\n  <input type=\"text\" name=\"username\">\n  <button type=\"submit\">Send</button>\n</form>",
+  "tests": [
+    "document.querySelector('form') !== null",
+    "document.querySelector('form input[type=\"text\"]') !== null",
+    "document.querySelector('form button[type=\"submit\"], form input[type=\"submit\"]') !== null"
+  ]
+}

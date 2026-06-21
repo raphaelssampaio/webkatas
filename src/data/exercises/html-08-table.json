@@ -1,0 +1,37 @@
+{
+  "id": "html-08-table",
+  "trail": "html",
+  "order": 8,
+  "title": {
+    "pt": "Tabelas",
+    "en": "Tables",
+    "es": "Tablas",
+    "it": "Tabelle",
+    "fr": "Tableaux",
+    "de": "Tabellen"
+  },
+  "theory": {
+    "pt": "Tabelas (`<table>`) organizam dados tabulares — linhas e colunas, como uma planilha. O elemento `<th>` marca uma célula de cabeçalho (negrito e centralizado por padrão, mas o importante é o significado: \"isto identifica uma coluna ou linha\"), enquanto `<td>` marca uma célula de dado comum.\nUsar `<div>`s para simular uma tabela visualmente é um erro frequente: tabelas reais permitem que leitores de tela anunciem a qual cabeçalho cada célula pertence.",
+    "en": "Tables (`<table>`) organize tabular data — rows and columns, like a spreadsheet. The `<th>` element marks a header cell (bold and centered by default, but the meaning matters more: \"this identifies a column or row\"), while `<td>` marks a regular data cell.\nUsing `<div>`s to visually fake a table is a common mistake: real tables let screen readers announce which header each cell belongs to.",
+    "es": "Las tablas (`<table>`) organizan datos tabulares — filas y columnas, como una hoja de cálculo. El elemento `<th>` marca una celda de encabezado (en negrita y centrada por defecto, pero lo importante es el significado: \"esto identifica una columna o fila\"), mientras que `<td>` marca una celda de dato común.\nUsar `<div>`s para simular visualmente una tabla es un error frecuente: las tablas reales permiten que los lectores de pantalla anuncien a qué encabezado pertenece cada celda.",
+    "it": "Le tabelle (`<table>`) organizzano dati tabulari — righe e colonne, come un foglio di calcolo. L'elemento `<th>` indica una cella di intestazione (in grassetto e centrata di default, ma ciò che conta è il significato: \"questo identifica una colonna o riga\"), mentre `<td>` indica una cella dati normale.\nUsare `<div>` per simulare visivamente una tabella è un errore comune: le tabelle vere permettono agli screen reader di annunciare a quale intestazione appartiene ogni cella.",
+    "fr": "Les tableaux (`<table>`) organisent des données tabulaires — lignes et colonnes, comme une feuille de calcul. L'élément `<th>` marque une cellule d'en-tête (en gras et centrée par défaut, mais ce qui compte c'est le sens : \"ceci identifie une colonne ou une ligne\"), tandis que `<td>` marque une cellule de donnée classique.\nUtiliser des `<div>` pour simuler visuellement un tableau est une erreur fréquente : de vrais tableaux permettent aux lecteurs d'écran d'annoncer à quel en-tête appartient chaque cellule.",
+    "de": "Tabellen (`<table>`) organisieren tabellarische Daten — Zeilen und Spalten, wie eine Tabellenkalkulation. Das Element `<th>` markiert eine Kopfzelle (standardmäßig fett und zentriert, aber entscheidend ist die Bedeutung: \"dies identifiziert eine Spalte oder Zeile\"), während `<td>` eine normale Datenzelle markiert.\n`<div>`s zu verwenden, um visuell eine Tabelle nachzubilden, ist ein häufiger Fehler: echte Tabellen erlauben Screenreadern anzusagen, zu welcher Überschrift jede Zelle gehört."
+  },
+  "instructions": {
+    "pt": "Crie uma `<table>` com uma linha de cabeçalho usando `<th>` e duas linhas de dados usando `<td>`.",
+    "en": "Create a `<table>` with one header row using `<th>` and two data rows using `<td>`.",
+    "es": "Crea una `<table>` con una fila de encabezado usando `<th>` y dos filas de datos usando `<td>`.",
+    "it": "Crea una `<table>` con una riga di intestazione con `<th>` e due righe di dati con `<td>`.",
+    "fr": "Créez un `<table>` avec une ligne d'en-tête utilisant `<th>` et deux lignes de données utilisant `<td>`.",
+    "de": "Erstelle eine `<table>` mit einer Kopfzeile mit `<th>` und zwei Datenzeilen mit `<td>`."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<table>\n  <tr><th>Name</th><th>Age</th></tr>\n  <tr><td>Ana</td><td>28</td></tr>\n  <tr><td>Bruno</td><td>32</td></tr>\n</table>",
+  "tests": [
+    "document.querySelector('table') !== null",
+    "document.querySelectorAll('table tr').length === 3",
+    "document.querySelectorAll('table th').length >= 1",
+    "document.querySelectorAll('table td').length === 4"
+  ]
+}

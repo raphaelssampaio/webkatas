@@ -1,0 +1,36 @@
+{
+  "id": "js-09-array-methods",
+  "trail": "javascript",
+  "order": 9,
+  "title": {
+    "pt": "Métodos de array",
+    "en": "Array methods",
+    "es": "Métodos de array",
+    "it": "Metodi degli array",
+    "fr": "Méthodes de tableau",
+    "de": "Array-Methoden"
+  },
+  "theory": {
+    "pt": "`push` e `pop` adicionam/removem elementos do **final** de um array; `unshift` e `shift` fazem o mesmo no **início**. A diferença de desempenho importa: `push`/`pop` são rápidos porque não precisam reorganizar os outros elementos, enquanto `unshift`/`shift` são mais lentos em arrays grandes, já que todos os outros índices precisam ser deslocados.\nNeste exercício, a ordem das operações importa para o resultado final — preste atenção à sequência exata pedida.",
+    "en": "`push` and `pop` add/remove elements from the **end** of an array; `unshift` and `shift` do the same at the **start**. The performance difference matters: `push`/`pop` are fast because they don't need to reorganize the other elements, while `unshift`/`shift` are slower on large arrays, since every other index must shift.\nIn this exercise, the order of operations matters for the final result — pay attention to the exact sequence requested.",
+    "es": "`push` y `pop` añaden/eliminan elementos del **final** de un array; `unshift` y `shift` hacen lo mismo al **inicio**. La diferencia de rendimiento importa: `push`/`pop` son rápidos porque no necesitan reorganizar los demás elementos, mientras que `unshift`/`shift` son más lentos en arrays grandes, ya que todos los demás índices deben desplazarse.\nEn este ejercicio, el orden de las operaciones importa para el resultado final — presta atención a la secuencia exacta pedida.",
+    "it": "`push` e `pop` aggiungono/rimuovono elementi dalla **fine** di un array; `unshift` e `shift` fanno lo stesso all'**inizio**. La differenza di performance conta: `push`/`pop` sono rapidi perché non devono riorganizzare gli altri elementi, mentre `unshift`/`shift` sono più lenti su array grandi, poiché tutti gli altri indici devono spostarsi.\nIn questo esercizio, l'ordine delle operazioni conta per il risultato finale — presta attenzione alla sequenza esatta richiesta.",
+    "fr": "`push` et `pop` ajoutent/retirent des éléments à la **fin** d'un tableau ; `unshift` et `shift` font de même au **début**. La différence de performance compte : `push`/`pop` sont rapides car ils n'ont pas besoin de réorganiser les autres éléments, tandis que `unshift`/`shift` sont plus lents sur de grands tableaux, car tous les autres index doivent se décaler.\nDans cet exercice, l'ordre des opérations compte pour le résultat final — faites attention à la séquence exacte demandée.",
+    "de": "`push` und `pop` fügen Elemente am **Ende** eines Arrays hinzu/entfernen sie; `unshift` und `shift` machen dasselbe am **Anfang**. Der Leistungsunterschied ist wichtig: `push`/`pop` sind schnell, weil sie die anderen Elemente nicht neu anordnen müssen, während `unshift`/`shift` bei großen Arrays langsamer sind, da sich alle anderen Indizes verschieben müssen.\nIn dieser Übung ist die Reihenfolge der Operationen für das Endergebnis entscheidend — achte genau auf die geforderte Abfolge."
+  },
+  "instructions": {
+    "pt": "Partindo de `var numeros = [1, 2, 3];`, nesta ordem: adicione 4 com `push`, depois remova o primeiro elemento com `shift`, depois adicione 0 no início com `unshift`, depois remova o último elemento com `pop`. Registre o estado do array com `console.log` após cada passo.",
+    "en": "Starting from `var numeros = [1, 2, 3];`, in this order: add 4 with `push`, then remove the first element with `shift`, then add 0 at the start with `unshift`, then remove the last element with `pop`. Log the array's state with `console.log` after each step.",
+    "es": "Partiendo de `var numeros = [1, 2, 3];`, en este orden: añade 4 con `push`, luego elimina el primer elemento con `shift`, luego añade 0 al inicio con `unshift`, luego elimina el último elemento con `pop`. Registra el estado del array con `console.log` después de cada paso.",
+    "it": "Partendo da `var numeros = [1, 2, 3];`, in questo ordine: aggiungi 4 con `push`, poi rimuovi il primo elemento con `shift`, poi aggiungi 0 all'inizio con `unshift`, poi rimuovi l'ultimo elemento con `pop`. Registra lo stato dell'array con `console.log` dopo ogni passo.",
+    "fr": "En partant de `var numeros = [1, 2, 3];`, dans cet ordre : ajoutez 4 avec `push`, puis retirez le premier élément avec `shift`, puis ajoutez 0 au début avec `unshift`, puis retirez le dernier élément avec `pop`. Enregistrez l'état du tableau avec `console.log` après chaque étape.",
+    "de": "Beginne mit `var numeros = [1, 2, 3];` und führe in dieser Reihenfolge aus: füge 4 mit `push` hinzu, entferne dann das erste Element mit `shift`, füge dann 0 am Anfang mit `unshift` hinzu, entferne dann das letzte Element mit `pop`. Protokolliere den Array-Zustand nach jedem Schritt mit `console.log`."
+  },
+  "starter": "var numeros = [1, 2, 3];\n// TODO: push 4, shift, unshift 0, pop — in this order\n",
+  "solution": "var numeros = [1, 2, 3];\nnumeros.push(4);\nconsole.log(numeros);\nnumeros.shift();\nconsole.log(numeros);\nnumeros.unshift(0);\nconsole.log(numeros);\nnumeros.pop();\nconsole.log(numeros);",
+  "tests": [
+    "Array.isArray(numeros)",
+    "numeros.length === 3",
+    "numeros[0] === 0 && numeros[1] === 2 && numeros[2] === 3"
+  ]
+}

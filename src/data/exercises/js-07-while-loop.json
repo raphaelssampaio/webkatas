@@ -1,0 +1,36 @@
+{
+  "id": "js-07-while-loop",
+  "trail": "javascript",
+  "order": 7,
+  "title": {
+    "pt": "Laço while",
+    "en": "While loop",
+    "es": "Bucle while",
+    "it": "Ciclo while",
+    "fr": "Boucle while",
+    "de": "While-Schleife"
+  },
+  "theory": {
+    "pt": "O laço `while` repete um bloco de código enquanto uma condição for verdadeira, sem uma estrutura fixa de inicialização/incremento como o `for`. Isso o torna mais flexível, mas também mais arriscado: se você esquecer de atualizar a variável usada na condição dentro do laço, ele nunca termina — um \"loop infinito\" que trava a aba do navegador.\nPor isso, toda vez que escrever um `while`, garanta que algo dentro dele eventualmente torne a condição falsa.",
+    "en": "The `while` loop repeats a block of code while a condition is true, without a fixed initialization/increment structure like `for`. That makes it more flexible, but also riskier: if you forget to update the variable used in the condition inside the loop, it never ends — an \"infinite loop\" that freezes the browser tab.\nThat's why, whenever you write a `while`, make sure something inside it eventually makes the condition false.",
+    "es": "El bucle `while` repite un bloque de código mientras una condición sea verdadera, sin una estructura fija de inicialización/incremento como el `for`. Esto lo hace más flexible, pero también más riesgoso: si olvidas actualizar la variable usada en la condición dentro del bucle, nunca termina — un \"bucle infinito\" que congela la pestaña del navegador.\nPor eso, cada vez que escribas un `while`, asegúrate de que algo dentro de él eventualmente haga falsa la condición.",
+    "it": "Il ciclo `while` ripete un blocco di codice mentre una condizione è vera, senza una struttura fissa di inizializzazione/incremento come il `for`. Questo lo rende più flessibile, ma anche più rischioso: se ti dimentichi di aggiornare la variabile usata nella condizione all'interno del ciclo, non termina mai — un \"ciclo infinito\" che blocca la scheda del browser.\nPer questo, ogni volta che scrivi un `while`, assicurati che qualcosa al suo interno renda alla fine falsa la condizione.",
+    "fr": "La boucle `while` répète un bloc de code tant qu'une condition est vraie, sans structure fixe d'initialisation/incrémentation comme `for`. Cela la rend plus flexible, mais aussi plus risquée : si vous oubliez de mettre à jour la variable utilisée dans la condition à l'intérieur de la boucle, elle ne se termine jamais — une \"boucle infinie\" qui bloque l'onglet du navigateur.\nC'est pourquoi, chaque fois que vous écrivez un `while`, assurez-vous que quelque chose à l'intérieur rend éventuellement la condition fausse.",
+    "de": "Die `while`-Schleife wiederholt einen Codeblock, solange eine Bedingung wahr ist, ohne eine feste Initialisierungs-/Inkrement-Struktur wie `for`. Das macht sie flexibler, aber auch riskanter: Wenn du vergisst, die in der Bedingung verwendete Variable innerhalb der Schleife zu aktualisieren, endet sie nie — eine \"Endlosschleife\", die den Browser-Tab einfrieren lässt.\nDeshalb solltest du bei jedem `while` sicherstellen, dass etwas darin die Bedingung irgendwann falsch macht."
+  },
+  "instructions": {
+    "pt": "Use um laço `while` para preencher um array `numeros` com os números de 10 até 1, em ordem decrescente.",
+    "en": "Use a `while` loop to fill a `numeros` array with the numbers from 10 down to 1, in descending order.",
+    "es": "Usa un bucle `while` para llenar un array `numeros` con los números del 10 al 1, en orden descendente.",
+    "it": "Usa un ciclo `while` per riempire un array `numeros` con i numeri da 10 a 1, in ordine decrescente.",
+    "fr": "Utilisez une boucle `while` pour remplir un tableau `numeros` avec les nombres de 10 à 1, par ordre décroissant.",
+    "de": "Nutze eine `while`-Schleife, um ein Array `numeros` mit den Zahlen von 10 bis 1 in absteigender Reihenfolge zu befüllen."
+  },
+  "starter": "// TODO: use a while loop to fill \"numeros\" from 10 down to 1\nvar numeros = [];\n",
+  "solution": "var numeros = [];\nvar i = 10;\nwhile (i >= 1) {\n  numeros.push(i);\n  console.log(i);\n  i--;\n}",
+  "tests": [
+    "Array.isArray(numeros) && numeros.length === 10",
+    "numeros[0] === 10",
+    "numeros[9] === 1"
+  ]
+}

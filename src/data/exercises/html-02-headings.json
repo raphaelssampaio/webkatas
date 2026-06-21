@@ -1,0 +1,37 @@
+{
+  "id": "html-02-headings",
+  "trail": "html",
+  "order": 2,
+  "title": {
+    "pt": "Hierarquia de títulos",
+    "en": "Heading hierarchy",
+    "es": "Jerarquía de títulos",
+    "it": "Gerarchia dei titoli",
+    "fr": "Hiérarchie des titres",
+    "de": "Überschriftenhierarchie"
+  },
+  "theory": {
+    "pt": "O HTML oferece seis níveis de título, de `<h1>` a `<h6>`, que formam um esboço (outline) do documento — como um sumário. Pular níveis (ir de `<h1>` direto para `<h3>`) quebra essa hierarquia e confunde quem usa leitores de tela para navegar pela página pulando entre títulos.\nA escolha do nível certo é sobre importância relativa do conteúdo, nunca sobre tamanho de fonte: isso é responsabilidade do CSS.",
+    "en": "HTML provides six heading levels, from `<h1>` to `<h6>`, which form an outline of the document — like a table of contents. Skipping levels (jumping from `<h1>` straight to `<h3>`) breaks that hierarchy and confuses people using screen readers to navigate by jumping between headings.\nChoosing the right level is about the relative importance of content, never about font size: that is CSS's job.",
+    "es": "HTML ofrece seis niveles de título, de `<h1>` a `<h6>`, que forman un esquema del documento — como un índice. Saltar niveles (pasar de `<h1>` directo a `<h3>`) rompe esa jerarquía y confunde a quienes usan lectores de pantalla para navegar saltando entre títulos.\nElegir el nivel correcto trata sobre la importancia relativa del contenido, nunca sobre el tamaño de la fuente: eso es responsabilidad del CSS.",
+    "it": "L'HTML offre sei livelli di titolo, da `<h1>` a `<h6>`, che formano una struttura (outline) del documento — come un indice. Saltare livelli (passare da `<h1>` direttamente a `<h3>`) rompe questa gerarchia e confonde chi usa screen reader per navigare saltando tra i titoli.\nScegliere il livello giusto riguarda l'importanza relativa del contenuto, non la dimensione del testo: quella è responsabilità del CSS.",
+    "fr": "Le HTML propose six niveaux de titre, de `<h1>` à `<h6>`, qui forment un plan du document — comme une table des matières. Sauter des niveaux (passer de `<h1>` directement à `<h3>`) brise cette hiérarchie et perturbe les personnes utilisant un lecteur d'écran pour naviguer en sautant entre les titres.\nChoisir le bon niveau dépend de l'importance relative du contenu, jamais de la taille de police : c'est le rôle du CSS.",
+    "de": "HTML bietet sechs Überschriftenebenen, von `<h1>` bis `<h6>`, die eine Gliederung des Dokuments bilden — wie ein Inhaltsverzeichnis. Ebenen zu überspringen (von `<h1>` direkt zu `<h3>`) bricht diese Hierarchie und verwirrt Nutzer von Screenreadern, die zwischen Überschriften springen.\nDie richtige Ebene hängt von der relativen Wichtigkeit des Inhalts ab, nie von der Schriftgröße: Das ist Aufgabe von CSS."
+  },
+  "instructions": {
+    "pt": "Crie, em ordem, um `<h1>`, um `<h2>` e um `<h3>`, cada um com seu próprio texto.",
+    "en": "Create, in order, an `<h1>`, an `<h2>`, and an `<h3>`, each with its own text.",
+    "es": "Crea, en orden, un `<h1>`, un `<h2>` y un `<h3>`, cada uno con su propio texto.",
+    "it": "Crea, in ordine, un `<h1>`, un `<h2>` e un `<h3>`, ciascuno con il proprio testo.",
+    "fr": "Créez, dans l'ordre, un `<h1>`, un `<h2>` et un `<h3>`, chacun avec son propre texte.",
+    "de": "Erstelle in dieser Reihenfolge ein `<h1>`, ein `<h2>` und ein `<h3>`, jeweils mit eigenem Text."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<h1>Main title</h1>\n<h2>Subtitle</h2>\n<h3>Section</h3>",
+  "tests": [
+    "document.querySelector('h1') !== null && document.querySelector('h1').textContent.trim().length > 0",
+    "document.querySelector('h2') !== null && document.querySelector('h2').textContent.trim().length > 0",
+    "document.querySelector('h3') !== null && document.querySelector('h3').textContent.trim().length > 0",
+    "Array.from(document.body.querySelectorAll('h1,h2,h3')).map(function(e){return e.tagName;}).join(',') === 'H1,H2,H3'"
+  ]
+}

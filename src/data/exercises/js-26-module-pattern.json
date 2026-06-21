@@ -1,0 +1,37 @@
+{
+  "id": "js-26-module-pattern",
+  "trail": "javascript",
+  "order": 26,
+  "title": {
+    "pt": "Padrão module",
+    "en": "Module pattern",
+    "es": "Patrón module",
+    "it": "Pattern module",
+    "fr": "Motif module",
+    "de": "Modul-Muster"
+  },
+  "theory": {
+    "pt": "O \"module pattern\" combina dois conceitos já conhecidos — IIFE e closures — para criar um único objeto com estado privado e uma API pública controlada. Uma IIFE executa imediatamente e retorna um objeto com apenas os métodos que devem ser públicos; qualquer variável declarada dentro da IIFE, mas não devolvida, permanece privada para sempre.\nEsse padrão foi (e ainda é) muito usado para organizar código em \"módulos\" antes da sintaxe `import`/`export` existir nativamente em JavaScript.",
+    "en": "The \"module pattern\" combines two already-known concepts — IIFE and closures — to create a single object with private state and a controlled public API. An IIFE runs immediately and returns an object with only the methods that should be public; any variable declared inside the IIFE but not returned stays private forever.\nThis pattern was (and still is) widely used to organize code into \"modules\" before `import`/`export` syntax existed natively in JavaScript.",
+    "es": "El \"patrón module\" combina dos conceptos ya conocidos — IIFE y closures — para crear un único objeto con estado privado y una API pública controlada. Una IIFE se ejecuta inmediatamente y devuelve un objeto con solo los métodos que deben ser públicos; cualquier variable declarada dentro de la IIFE pero no devuelta permanece privada para siempre.\nEste patrón fue (y sigue siendo) muy usado para organizar código en \"módulos\" antes de que la sintaxis `import`/`export` existiera nativamente en JavaScript.",
+    "it": "Il \"pattern module\" combina due concetti già noti — IIFE e closure — per creare un unico oggetto con stato privato e un'API pubblica controllata. Una IIFE viene eseguita immediatamente e restituisce un oggetto con solo i metodi che devono essere pubblici; qualsiasi variabile dichiarata dentro la IIFE ma non restituita rimane privata per sempre.\nQuesto pattern è stato (ed è ancora) molto usato per organizzare il codice in \"moduli\" prima che la sintassi `import`/`export` esistesse nativamente in JavaScript.",
+    "fr": "Le \"motif module\" combine deux concepts déjà connus — IIFE et closures — pour créer un seul objet avec un état privé et une API publique contrôlée. Une IIFE s'exécute immédiatement et renvoie un objet avec uniquement les méthodes qui doivent être publiques ; toute variable déclarée dans l'IIFE mais non renvoyée reste privée pour toujours.\nCe motif était (et est encore) très utilisé pour organiser le code en \"modules\" avant que la syntaxe `import`/`export` n'existe nativement en JavaScript.",
+    "de": "Das \"Modul-Muster\" kombiniert zwei bereits bekannte Konzepte — IIFE und Closures — um ein einziges Objekt mit privatem Zustand und einer kontrollierten öffentlichen API zu erzeugen. Eine IIFE wird sofort ausgeführt und gibt ein Objekt mit nur den Methoden zurück, die öffentlich sein sollen; jede innerhalb der IIFE deklarierte, aber nicht zurückgegebene Variable bleibt für immer privat.\nDieses Muster wurde (und wird) häufig verwendet, um Code in \"Module\" zu organisieren, bevor es die `import`/`export`-Syntax nativ in JavaScript gab."
+  },
+  "instructions": {
+    "pt": "Crie `ContaBancaria` usando o module pattern (uma IIFE que retorna um objeto), com `saldo` privado iniciado em 0 e métodos públicos `depositar(valor)`, `sacar(valor)` e `getSaldo()`.",
+    "en": "Create `ContaBancaria` using the module pattern (an IIFE that returns an object), with a private `saldo` starting at 0 and public methods `depositar(valor)`, `sacar(valor)`, and `getSaldo()`.",
+    "es": "Crea `ContaBancaria` usando el patrón module (una IIFE que devuelve un objeto), con `saldo` privado iniciado en 0 y métodos públicos `depositar(valor)`, `sacar(valor)` y `getSaldo()`.",
+    "it": "Crea `ContaBancaria` usando il pattern module (una IIFE che restituisce un oggetto), con `saldo` privato inizializzato a 0 e metodi pubblici `depositar(valor)`, `sacar(valor)` e `getSaldo()`.",
+    "fr": "Créez `ContaBancaria` en utilisant le motif module (une IIFE qui renvoie un objet), avec un `saldo` privé initialisé à 0 et des méthodes publiques `depositar(valor)`, `sacar(valor)` et `getSaldo()`.",
+    "de": "Erstelle `ContaBancaria` mit dem Modul-Muster (eine IIFE, die ein Objekt zurückgibt), mit einem privaten `saldo`, der bei 0 beginnt, und öffentlichen Methoden `depositar(valor)`, `sacar(valor)` und `getSaldo()`."
+  },
+  "starter": "// TODO: create \"ContaBancaria\" using the module pattern\n",
+  "solution": "var ContaBancaria = (function() {\n  var saldo = 0;\n  return {\n    depositar: function(valor) {\n      saldo += valor;\n      return saldo;\n    },\n    sacar: function(valor) {\n      if (valor <= saldo) {\n        saldo -= valor;\n      }\n      return saldo;\n    },\n    getSaldo: function() {\n      return saldo;\n    }\n  };\n})();",
+  "tests": [
+    "typeof ContaBancaria === 'object'",
+    "typeof saldo === 'undefined'",
+    "(function(){ ContaBancaria.depositar(100); return ContaBancaria.getSaldo() === 100; })()",
+    "(function(){ ContaBancaria.sacar(40); return ContaBancaria.getSaldo() === 60; })()"
+  ]
+}

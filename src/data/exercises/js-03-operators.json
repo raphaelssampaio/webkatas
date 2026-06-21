@@ -1,0 +1,38 @@
+{
+  "id": "js-03-operators",
+  "trail": "javascript",
+  "order": 3,
+  "title": {
+    "pt": "Operadores aritméticos",
+    "en": "Arithmetic operators",
+    "es": "Operadores aritméticos",
+    "it": "Operatori aritmetici",
+    "fr": "Opérateurs arithmétiques",
+    "de": "Arithmetische Operatoren"
+  },
+  "theory": {
+    "pt": "Os operadores aritméticos básicos em JavaScript são `+` (soma), `-` (subtração), `*` (multiplicação) e `/` (divisão). Vale notar um detalhe importante: `/` sempre retorna um número decimal quando a divisão não é exata (não existe divisão inteira automática como em outras linguagens), e `+` entre strings concatena em vez de somar — então `\"2\" + 2` resulta em `\"22\"`, não `4`.\nManter a noção clara de quando um valor é `number` versus `string` evita bugs sutis nesses cálculos.",
+    "en": "The basic arithmetic operators in JavaScript are `+` (addition), `-` (subtraction), `*` (multiplication), and `/` (division). One important detail: `/` always returns a decimal number when the division isn't exact (there's no automatic integer division like in some other languages), and `+` between strings concatenates instead of adding — so `\"2\" + 2` results in `\"22\"`, not `4`.\nKeeping a clear sense of when a value is a `number` versus a `string` avoids subtle bugs in these calculations.",
+    "es": "Los operadores aritméticos básicos en JavaScript son `+` (suma), `-` (resta), `*` (multiplicación) y `/` (división). Vale notar un detalle importante: `/` siempre devuelve un número decimal cuando la división no es exacta (no existe división entera automática como en otros lenguajes), y `+` entre strings concatena en lugar de sumar — así que `\"2\" + 2` da como resultado `\"22\"`, no `4`.\nMantener claro cuándo un valor es `number` versus `string` evita errores sutiles en estos cálculos.",
+    "it": "Gli operatori aritmetici di base in JavaScript sono `+` (somma), `-` (sottrazione), `*` (moltiplicazione) e `/` (divisione). È importante notare un dettaglio: `/` restituisce sempre un numero decimale quando la divisione non è esatta (non esiste divisione intera automatica come in altri linguaggi), e `+` tra stringhe concatena invece di somrare — quindi `\"2\" + 2` produce `\"22\"`, non `4`.\nMantenere chiaro quando un valore è `number` rispetto a `string` evita bug sottili in questi calcoli.",
+    "fr": "Les opérateurs arithmétiques de base en JavaScript sont `+` (addition), `-` (soustraction), `*` (multiplication) et `/` (division). Un détail important : `/` retourne toujours un nombre décimal quand la division n'est pas exacte (il n'y a pas de division entière automatique comme dans d'autres langages), et `+` entre chaînes concatène au lieu d'additionner — donc `\"2\" + 2` donne `\"22\"`, pas `4`.\nGarder une notion claire de quand une valeur est un `number` plutôt qu'une `string` évite des bugs subtils dans ces calculs.",
+    "de": "Die grundlegenden arithmetischen Operatoren in JavaScript sind `+` (Addition), `-` (Subtraktion), `*` (Multiplikation) und `/` (Division). Ein wichtiges Detail: `/` gibt immer eine Dezimalzahl zurück, wenn die Division nicht aufgeht (es gibt keine automatische Ganzzahldivision wie in manchen anderen Sprachen), und `+` zwischen Strings verbindet sie, statt zu addieren — also ergibt `\"2\" + 2` `\"22\"`, nicht `4`.\nKlar im Kopf zu haben, wann ein Wert `number` statt `string` ist, vermeidet subtile Bugs in solchen Berechnungen."
+  },
+  "instructions": {
+    "pt": "Declare `a` e `b` como números, e calcule `soma`, `subtracao`, `multiplicacao` e `divisao` entre eles.",
+    "en": "Declare `a` and `b` as numbers, and calculate `soma`, `subtracao`, `multiplicacao`, and `divisao` between them.",
+    "es": "Declara `a` y `b` como números, y calcula `soma`, `subtracao`, `multiplicacao` y `divisao` entre ellos.",
+    "it": "Dichiara `a` e `b` come numeri, e calcola `soma`, `subtracao`, `multiplicacao` e `divisao` tra di essi.",
+    "fr": "Déclarez `a` et `b` comme des nombres, et calculez `soma`, `subtracao`, `multiplicacao` et `divisao` entre eux.",
+    "de": "Deklariere `a` und `b` als Zahlen und berechne `soma`, `subtracao`, `multiplicacao` und `divisao` zwischen ihnen."
+  },
+  "starter": "// TODO: declare a, b and the four operation results\n",
+  "solution": "var a = 10;\nvar b = 5;\nvar soma = a + b;\nvar subtracao = a - b;\nvar multiplicacao = a * b;\nvar divisao = a / b;",
+  "tests": [
+    "typeof a === 'number' && typeof b === 'number'",
+    "soma === a + b",
+    "subtracao === a - b",
+    "multiplicacao === a * b",
+    "divisao === a / b"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "js-05-switch",
+  "trail": "javascript",
+  "order": 5,
+  "title": {
+    "pt": "Switch",
+    "en": "Switch",
+    "es": "Switch",
+    "it": "Switch",
+    "fr": "Switch",
+    "de": "Switch"
+  },
+  "theory": {
+    "pt": "Quando há muitas condições baseadas no mesmo valor, encadear vários `if/else if` fica difícil de ler. O `switch` resolve isso comparando uma expressão contra vários `case` possíveis. É essencial lembrar do `break` no final de cada `case`: sem ele, a execução \"cai\" para o próximo `case` (comportamento chamado \"fall-through\"), executando código indesejado.",
+    "en": "When there are many conditions based on the same value, chaining multiple `if/else if` becomes hard to read. `switch` solves this by comparing an expression against several possible `case`s. It's essential to remember `break` at the end of each `case`: without it, execution \"falls through\" to the next `case` (a behavior called \"fall-through\"), running unintended code.",
+    "es": "Cuando hay muchas condiciones basadas en el mismo valor, encadenar varios `if/else if` se vuelve difícil de leer. El `switch` resuelve esto comparando una expresión contra varios `case` posibles. Es esencial recordar el `break` al final de cada `case`: sin él, la ejecución \"cae\" al siguiente `case` (comportamiento llamado \"fall-through\"), ejecutando código no deseado.",
+    "it": "Quando ci sono molte condizioni basate sullo stesso valore, concatenare più `if/else if` diventa difficile da leggere. Lo `switch` risolve questo confrontando un'espressione con diversi `case` possibili. È essenziale ricordare il `break` alla fine di ogni `case`: senza di esso, l'esecuzione \"scivola\" nel `case` successivo (comportamento chiamato \"fall-through\"), eseguendo codice indesiderato.",
+    "fr": "Lorsqu'il y a de nombreuses conditions basées sur la même valeur, chaîner plusieurs `if/else if` devient difficile à lire. Le `switch` résout cela en comparant une expression à plusieurs `case` possibles. Il est essentiel de se souvenir du `break` à la fin de chaque `case` : sans lui, l'exécution \"tombe\" dans le `case` suivant (comportement appelé \"fall-through\"), exécutant du code non désiré.",
+    "de": "Wenn es viele Bedingungen gibt, die auf demselben Wert basieren, wird das Verketten mehrerer `if/else if` schwer lesbar. `switch` löst das, indem es einen Ausdruck mit mehreren möglichen `case`s vergleicht. Wichtig ist, das `break` am Ende jedes `case` nicht zu vergessen: ohne es \"fällt\" die Ausführung in den nächsten `case` (Verhalten namens \"Fall-through\") und führt unbeabsichtigten Code aus."
+  },
+  "instructions": {
+    "pt": "A variável `dia` (1 a 7) já está declarada. Use `switch` para definir `nomeDia` como o nome do dia da semana correspondente: 1=Domingo, 2=Segunda-feira, 3=Terça-feira, 4=Quarta-feira, 5=Quinta-feira, 6=Sexta-feira, 7=Sábado.",
+    "en": "The `dia` variable (1 to 7) is already declared. Use `switch` to set `nomeDia` to the matching weekday name: 1=Domingo, 2=Segunda-feira, 3=Terça-feira, 4=Quarta-feira, 5=Quinta-feira, 6=Sexta-feira, 7=Sábado.",
+    "es": "La variable `dia` (1 a 7) ya está declarada. Usa `switch` para definir `nomeDia` como el nombre del día de la semana correspondiente: 1=Domingo, 2=Segunda-feira, 3=Terça-feira, 4=Quarta-feira, 5=Quinta-feira, 6=Sexta-feira, 7=Sábado.",
+    "it": "La variabile `dia` (1-7) è già dichiarata. Usa `switch` per impostare `nomeDia` sul nome del giorno della settimana corrispondente: 1=Domingo, 2=Segunda-feira, 3=Terça-feira, 4=Quarta-feira, 5=Quinta-feira, 6=Sexta-feira, 7=Sábado.",
+    "fr": "La variable `dia` (1 à 7) est déjà déclarée. Utilisez `switch` pour définir `nomeDia` sur le nom du jour de la semaine correspondant : 1=Domingo, 2=Segunda-feira, 3=Terça-feira, 4=Quarta-feira, 5=Quinta-feira, 6=Sexta-feira, 7=Sábado.",
+    "de": "Die Variable `dia` (1 bis 7) ist bereits deklariert. Nutze `switch`, um `nomeDia` auf den entsprechenden Wochentagsnamen zu setzen: 1=Domingo, 2=Segunda-feira, 3=Terça-feira, 4=Quarta-feira, 5=Quinta-feira, 6=Sexta-feira, 7=Sábado."
+  },
+  "starter": "var dia = 4;\n// TODO: declare \"nomeDia\" using switch\n",
+  "solution": "var dia = 4;\nvar nomeDia;\nswitch (dia) {\n  case 1: nomeDia = \"Domingo\"; break;\n  case 2: nomeDia = \"Segunda-feira\"; break;\n  case 3: nomeDia = \"Terça-feira\"; break;\n  case 4: nomeDia = \"Quarta-feira\"; break;\n  case 5: nomeDia = \"Quinta-feira\"; break;\n  case 6: nomeDia = \"Sexta-feira\"; break;\n  case 7: nomeDia = \"Sábado\"; break;\n}",
+  "tests": [
+    "typeof nomeDia === 'string'",
+    "nomeDia === ['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'][dia - 1]"
+  ]
+}

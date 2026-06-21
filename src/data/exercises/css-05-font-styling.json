@@ -1,0 +1,35 @@
+{
+  "id": "css-05-font-styling",
+  "trail": "css",
+  "order": 5,
+  "title": {
+    "pt": "Estilização de fonte",
+    "en": "Font styling",
+    "es": "Estilización de fuente",
+    "it": "Stile del font",
+    "fr": "Style de police",
+    "de": "Schrift-Styling"
+  },
+  "theory": {
+    "pt": "`font-size` controla o tamanho do texto e `font-weight` controla sua espessura (de `normal` a `bold`, ou valores numéricos como `400`/`700`). Vale lembrar: o navegador já dá um tamanho padrão para `<h1>`-`<h6>`, mas isso é apenas um estilo herdado — você pode (e em projetos reais, frequentemente deve) sobrescrevê-lo via CSS para manter consistência visual entre páginas.",
+    "en": "`font-size` controls text size and `font-weight` controls its thickness (from `normal` to `bold`, or numeric values like `400`/`700`). Worth remembering: the browser already gives `<h1>`-`<h6>` a default size, but that's just an inherited style — you can (and in real projects often should) override it via CSS to keep visual consistency across pages.",
+    "es": "`font-size` controla el tamaño del texto y `font-weight` controla su grosor (de `normal` a `bold`, o valores numéricos como `400`/`700`). Vale recordar: el navegador ya da un tamaño por defecto a `<h1>`-`<h6>`, pero eso es solo un estilo heredado — puedes (y en proyectos reales a menudo debes) sobrescribirlo vía CSS para mantener consistencia visual entre páginas.",
+    "it": "`font-size` controlla la dimensione del testo e `font-weight` controlla il suo spessore (da `normal` a `bold`, o valori numerici come `400`/`700`). Vale la pena ricordare: il browser dà già una dimensione predefinita a `<h1>`-`<h6>`, ma è solo uno stile ereditato — puoi (e nei progetti reali spesso dovresti) sovrascriverlo via CSS per mantenere coerenza visiva tra le pagine.",
+    "fr": "`font-size` contrôle la taille du texte et `font-weight` contrôle son épaisseur (de `normal` à `bold`, ou des valeurs numériques comme `400`/`700`). À noter : le navigateur donne déjà une taille par défaut à `<h1>`-`<h6>`, mais ce n'est qu'un style hérité — vous pouvez (et dans de vrais projets, devez souvent) le surcharger via CSS pour garder une cohérence visuelle entre les pages.",
+    "de": "`font-size` steuert die Textgröße und `font-weight` die Schriftdicke (von `normal` bis `bold`, oder numerische Werte wie `400`/`700`). Wichtig zu wissen: Der Browser gibt `<h1>`-`<h6>` bereits eine Standardgröße, aber das ist nur ein geerbter Stil — du kannst (und solltest in echten Projekten oft) ihn per CSS überschreiben, um visuelle Konsistenz über Seiten hinweg zu gewährleisten."
+  },
+  "instructions": {
+    "pt": "Crie uma classe `.title` com `font-size: 24px;` e `font-weight: bold;`, e aplique-a em um título.",
+    "en": "Create a `.title` class with `font-size: 24px;` and `font-weight: bold;`, and apply it to a heading.",
+    "es": "Crea una clase `.title` con `font-size: 24px;` y `font-weight: bold;`, y aplícala a un título.",
+    "it": "Crea una classe `.title` con `font-size: 24px;` e `font-weight: bold;`, e applicala a un titolo.",
+    "fr": "Créez une classe `.title` avec `font-size: 24px;` et `font-weight: bold;`, et appliquez-la à un titre.",
+    "de": "Erstelle eine Klasse `.title` mit `font-size: 24px;` und `font-weight: bold;` und wende sie auf eine Überschrift an."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .title { font-size: 24px; font-weight: bold; }\n</style>\n<h2 class=\"title\">Heading</h2>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.title')).fontSize === '24px'",
+    "(function(){ var w = getComputedStyle(document.querySelector('.title')).fontWeight; return w === '700' || w === 'bold'; })()"
+  ]
+}

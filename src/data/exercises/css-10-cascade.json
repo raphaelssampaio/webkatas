@@ -1,0 +1,35 @@
+{
+  "id": "css-10-cascade",
+  "trail": "css",
+  "order": 10,
+  "title": {
+    "pt": "A cascata",
+    "en": "The cascade",
+    "es": "La cascada",
+    "it": "La cascata",
+    "fr": "La cascade",
+    "de": "Die Kaskade"
+  },
+  "theory": {
+    "pt": "Quando duas regras CSS afetam o mesmo elemento e conflitam entre si, o navegador decide qual vale através da especificidade: regras mais específicas vencem regras mais genéricas. Um seletor combinando duas classes (`.text.important`) é mais específico que uma única classe (`.text`), então ele vence mesmo aparecendo antes ou depois no CSS.\nEntender a cascata evita o hábito de usar `!important` para \"forçar\" estilos — quase sempre há uma forma mais específica e organizada de resolver o conflito.",
+    "en": "When two CSS rules affect the same element and conflict, the browser decides which one wins through specificity: more specific rules beat more generic ones. A selector combining two classes (`.text.important`) is more specific than a single class (`.text`), so it wins regardless of appearing before or after in the CSS.\nUnderstanding the cascade avoids the habit of reaching for `!important` to \"force\" styles — there's almost always a more specific, organized way to resolve the conflict.",
+    "es": "Cuando dos reglas CSS afectan al mismo elemento y entran en conflicto, el navegador decide cuál gana mediante la especificidad: las reglas más específicas vencen a las más genéricas. Un selector que combina dos clases (`.text.important`) es más específico que una sola clase (`.text`), así que gana sin importar si aparece antes o después en el CSS.\nEntender la cascada evita el hábito de usar `!important` para \"forzar\" estilos — casi siempre hay una forma más específica y organizada de resolver el conflicto.",
+    "it": "Quando due regole CSS riguardano lo stesso elemento ed entrano in conflitto, il browser decide quale vince tramite la specificità: le regole più specifiche vincono su quelle più generiche. Un selettore che combina due classi (`.text.important`) è più specifico di una sola classe (`.text`), quindi vince indipendentemente dal fatto che appaia prima o dopo nel CSS.\nCapire la cascata evita l'abitudine di usare `!important` per \"forzare\" gli stili — quasi sempre c'è un modo più specifico e organizzato di risolvere il conflitto.",
+    "fr": "Lorsque deux règles CSS affectent le même élément et entrent en conflit, le navigateur décide laquelle gagne grâce à la spécificité : les règles plus spécifiques l'emportent sur les plus génériques. Un sélecteur combinant deux classes (`.text.important`) est plus spécifique qu'une seule classe (`.text`), donc il gagne, qu'il apparaisse avant ou après dans le CSS.\nComprendre la cascade évite l'habitude de recourir à `!important` pour \"forcer\" les styles — il existe presque toujours une façon plus spécifique et organisée de résoudre le conflit.",
+    "de": "Wenn zwei CSS-Regeln dasselbe Element betreffen und kollidieren, entscheidet der Browser per Spezifität, welche gewinnt: spezifischere Regeln schlagen allgemeinere. Ein Selektor, der zwei Klassen kombiniert (`.text.important`), ist spezifischer als eine einzelne Klasse (`.text`), und gewinnt daher unabhängig davon, ob er im CSS vorher oder nachher steht.\nDie Kaskade zu verstehen verhindert die Gewohnheit, mit `!important` Stile zu \"erzwingen\" — fast immer gibt es eine spezifischere, saubere Lösung für den Konflikt."
+  },
+  "instructions": {
+    "pt": "Crie a classe `.text` com `color: black;` e a classe `.important` com `color: green;`, e aplique ambas (`class=\"text important\"`) no mesmo `<p>`. O texto final deve aparecer verde.",
+    "en": "Create the `.text` class with `color: black;` and the `.important` class with `color: green;`, and apply both (`class=\"text important\"`) to the same `<p>`. The final text should appear green.",
+    "es": "Crea la clase `.text` con `color: black;` y la clase `.important` con `color: green;`, y aplica ambas (`class=\"text important\"`) al mismo `<p>`. El texto final debe verse verde.",
+    "it": "Crea la classe `.text` con `color: black;` e la classe `.important` con `color: green;`, e applicale entrambe (`class=\"text important\"`) allo stesso `<p>`. Il testo finale deve apparire verde.",
+    "fr": "Créez la classe `.text` avec `color: black;` et la classe `.important` avec `color: green;`, et appliquez les deux (`class=\"text important\"`) au même `<p>`. Le texte final doit apparaître en vert.",
+    "de": "Erstelle die Klasse `.text` mit `color: black;` und die Klasse `.important` mit `color: green;` und wende beide (`class=\"text important\"`) auf dasselbe `<p>` an. Der Text sollte am Ende grün erscheinen."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .text { color: black; }\n  .text.important { color: green; }\n</style>\n<p class=\"text important\">Text</p>",
+  "tests": [
+    "(function(){ var p = document.querySelector('p'); return !!p && p.classList.contains('text') && p.classList.contains('important'); })()",
+    "getComputedStyle(document.querySelector('p')).color === 'rgb(0, 128, 0)'"
+  ]
+}

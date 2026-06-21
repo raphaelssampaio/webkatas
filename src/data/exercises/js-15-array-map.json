@@ -1,0 +1,35 @@
+{
+  "id": "js-15-array-map",
+  "trail": "javascript",
+  "order": 15,
+  "title": {
+    "pt": "Array.map",
+    "en": "Array.map",
+    "es": "Array.map",
+    "it": "Array.map",
+    "fr": "Array.map",
+    "de": "Array.map"
+  },
+  "theory": {
+    "pt": "O método `.map()` cria um **novo** array do mesmo tamanho do original, transformando cada elemento através de uma função. Diferente de um `for` que modifica o array original ou cria um manualmente, `map` expressa diretamente a intenção \"para cada item, gere um item transformado\", o que torna o código mais curto e mais fácil de ler.\nO array original nunca é alterado por `map` — esse é um princípio chamado imutabilidade, que evita efeitos colaterais inesperados em outras partes do código que ainda dependem dos dados originais.",
+    "en": "The `.map()` method creates a **new** array of the same length as the original, transforming each element through a function. Unlike a `for` loop that mutates the original array or builds one manually, `map` directly expresses the intent \"for each item, produce a transformed item,\" which makes the code shorter and easier to read.\nThe original array is never changed by `map` — a principle called immutability, which avoids unexpected side effects in other parts of the code that still depend on the original data.",
+    "es": "El método `.map()` crea un **nuevo** array del mismo tamaño que el original, transformando cada elemento mediante una función. A diferencia de un `for` que modifica el array original o crea uno manualmente, `map` expresa directamente la intención \"por cada ítem, genera un ítem transformado\", lo que hace el código más corto y fácil de leer.\nEl array original nunca es alterado por `map` — un principio llamado inmutabilidad, que evita efectos secundarios inesperados en otras partes del código que aún dependen de los datos originales.",
+    "it": "Il metodo `.map()` crea un **nuovo** array della stessa lunghezza dell'originale, trasformando ogni elemento tramite una funzione. A differenza di un `for` che modifica l'array originale o ne crea uno manualmente, `map` esprime direttamente l'intenzione \"per ogni elemento, genera un elemento trasformato\", rendendo il codice più breve e facile da leggere.\nL'array originale non viene mai alterato da `map` — un principio chiamato immutabilità, che evita effetti collaterali inattesi in altre parti del codice che dipendono ancora dai dati originali.",
+    "fr": "La méthode `.map()` crée un **nouveau** tableau de même taille que l'original, en transformant chaque élément via une fonction. Contrairement à un `for` qui modifie le tableau original ou en crée un manuellement, `map` exprime directement l'intention \"pour chaque élément, produire un élément transformé\", ce qui rend le code plus court et plus facile à lire.\nLe tableau original n'est jamais modifié par `map` — un principe appelé immutabilité, qui évite des effets secondaires inattendus dans d'autres parties du code qui dépendent encore des données d'origine.",
+    "de": "Die Methode `.map()` erzeugt ein **neues** Array gleicher Länge wie das Original, indem jedes Element durch eine Funktion transformiert wird. Anders als eine `for`-Schleife, die das Original-Array verändert oder manuell ein neues erstellt, drückt `map` direkt die Absicht aus \"für jedes Element, erzeuge ein transformiertes Element\", was den Code kürzer und leichter lesbar macht.\nDas Original-Array wird von `map` nie verändert — ein Prinzip namens Immutabilität, das unerwartete Nebeneffekte in anderen Codeteilen vermeidet, die noch von den Originaldaten abhängen."
+  },
+  "instructions": {
+    "pt": "A variável `numeros` (`[1, 2, 3, 4, 5]`) já está declarada. Use `.map()` para criar `quadrados`, um array com o quadrado de cada número.",
+    "en": "The `numeros` variable (`[1, 2, 3, 4, 5]`) is already declared. Use `.map()` to create `quadrados`, an array with the square of each number.",
+    "es": "La variable `numeros` (`[1, 2, 3, 4, 5]`) ya está declarada. Usa `.map()` para crear `quadrados`, un array con el cuadrado de cada número.",
+    "it": "La variabile `numeros` (`[1, 2, 3, 4, 5]`) è già dichiarata. Usa `.map()` per creare `quadrados`, un array con il quadrato di ogni numero.",
+    "fr": "La variable `numeros` (`[1, 2, 3, 4, 5]`) est déjà déclarée. Utilisez `.map()` pour créer `quadrados`, un tableau avec le carré de chaque nombre.",
+    "de": "Die Variable `numeros` (`[1, 2, 3, 4, 5]`) ist bereits deklariert. Nutze `.map()`, um `quadrados` zu erstellen, ein Array mit dem Quadrat jeder Zahl."
+  },
+  "starter": "var numeros = [1, 2, 3, 4, 5];\n// TODO: create \"quadrados\" using .map()\n",
+  "solution": "var numeros = [1, 2, 3, 4, 5];\nvar quadrados = numeros.map(function(n) {\n  return n * n;\n});",
+  "tests": [
+    "Array.isArray(quadrados) && quadrados.length === 5",
+    "quadrados.join(',') === '1,4,9,16,25'"
+  ]
+}

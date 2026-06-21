@@ -1,0 +1,35 @@
+{
+  "id": "flexbox-09-grid-span",
+  "trail": "flexbox",
+  "order": 9,
+  "title": {
+    "pt": "Item ocupando colunas",
+    "en": "Grid item span",
+    "es": "Ítem que abarca columnas",
+    "it": "Elemento che occupa colonne",
+    "fr": "Élément sur plusieurs colonnes",
+    "de": "Grid-Element über Spalten"
+  },
+  "theory": {
+    "pt": "Nem todo item de um grid precisa ocupar apenas uma célula. A propriedade `grid-column: span 2` diz a um item específico para ocupar duas colunas em vez de uma, criando layouts assimétricos — como um banner em destaque que é mais largo que os cards ao redor.\nIsso é uma vantagem importante do grid sobre o flexbox: controle individual de quanto espaço cada item ocupa na grade, não apenas sua ordem.",
+    "en": "Not every grid item needs to occupy just one cell. The `grid-column: span 2` property tells a specific item to span two columns instead of one, creating asymmetric layouts — like a featured banner that's wider than the cards around it.\nThis is an important advantage of grid over flexbox: individual control over how much space each item takes in the grid, not just its order.",
+    "es": "No todo ítem de un grid necesita ocupar solo una celda. La propiedad `grid-column: span 2` le indica a un ítem específico que abarque dos columnas en lugar de una, creando layouts asimétricos — como un banner destacado más ancho que las tarjetas a su alrededor.\nEsta es una ventaja importante del grid sobre flexbox: control individual sobre cuánto espacio ocupa cada ítem en la cuadrícula, no solo su orden.",
+    "it": "Non tutti gli elementi di un grid devono occupare solo una cella. La proprietà `grid-column: span 2` indica a un elemento specifico di occupare due colonne invece di una, creando layout asimmetrici — come un banner in evidenza più largo delle card circostanti.\nQuesto è un vantaggio importante del grid rispetto al flexbox: controllo individuale su quanto spazio occupa ciascun elemento nella griglia, non solo il suo ordine.",
+    "fr": "Tous les éléments d'une grille n'ont pas besoin d'occuper une seule cellule. La propriété `grid-column: span 2` indique à un élément spécifique de s'étendre sur deux colonnes au lieu d'une, créant des mises en page asymétriques — comme une bannière en vedette plus large que les cartes environnantes.\nC'est un avantage important de grid par rapport à flexbox : un contrôle individuel sur l'espace que chaque élément occupe dans la grille, pas seulement son ordre.",
+    "de": "Nicht jedes Grid-Element muss nur eine Zelle einnehmen. Die Eigenschaft `grid-column: span 2` weist ein bestimmtes Element an, zwei Spalten statt einer zu belegen, was asymmetrische Layouts ermöglicht — wie ein hervorgehobenes Banner, das breiter ist als die umgebenden Karten.\nDas ist ein wichtiger Vorteil von Grid gegenüber Flexbox: individuelle Kontrolle darüber, wie viel Platz jedes Element im Raster einnimmt, nicht nur seine Reihenfolge."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: grid;` e `grid-template-columns: 1fr 1fr 1fr;`. O primeiro `<div class=\"span-item\">` filho deve usar `grid-column: span 2;`.",
+    "en": "Create a `<div class=\"container\">` with `display: grid;` and `grid-template-columns: 1fr 1fr 1fr;`. The first child `<div class=\"span-item\">` must use `grid-column: span 2;`.",
+    "es": "Crea un `<div class=\"container\">` con `display: grid;` y `grid-template-columns: 1fr 1fr 1fr;`. El primer `<div class=\"span-item\">` hijo debe usar `grid-column: span 2;`.",
+    "it": "Crea un `<div class=\"container\">` con `display: grid;` e `grid-template-columns: 1fr 1fr 1fr;`. Il primo `<div class=\"span-item\">` figlio deve usare `grid-column: span 2;`.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: grid;` et `grid-template-columns: 1fr 1fr 1fr;`. Le premier enfant `<div class=\"span-item\">` doit utiliser `grid-column: span 2;`.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: grid;` und `grid-template-columns: 1fr 1fr 1fr;`. Das erste Kind `<div class=\"span-item\">` muss `grid-column: span 2;` verwenden."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: grid; grid-template-columns: 1fr 1fr 1fr; }\n  .span-item { grid-column: span 2; }\n</style>\n<div class=\"container\">\n  <div class=\"span-item\">Featured</div>\n  <div>2</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).display === 'grid'",
+    "getComputedStyle(document.querySelector('.span-item')).gridColumnEnd === 'span 2'"
+  ]
+}

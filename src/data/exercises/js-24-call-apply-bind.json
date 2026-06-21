@@ -1,0 +1,36 @@
+{
+  "id": "js-24-call-apply-bind",
+  "trail": "javascript",
+  "order": 24,
+  "title": {
+    "pt": "Call, apply e bind",
+    "en": "Call, apply, and bind",
+    "es": "Call, apply y bind",
+    "it": "Call, apply e bind",
+    "fr": "Call, apply et bind",
+    "de": "Call, apply und bind"
+  },
+  "theory": {
+    "pt": "O valor de `this` dentro de uma função normalmente depende de como ela foi chamada — mas `.call()`, `.apply()` e `.bind()` permitem controlar isso manualmente. `.call(contexto, arg1, arg2)` chama a função imediatamente com `this` apontando para `contexto`; `.apply(contexto, [arg1, arg2])` faz o mesmo, mas recebe os argumentos como um array; `.bind(contexto)` não chama a função, mas retorna uma **nova** função com `this` permanentemente fixado naquele contexto.\nIsso é essencial quando uma função precisa \"pertencer\" temporariamente a um objeto diferente do que a criou.",
+    "en": "The value of `this` inside a function normally depends on how it was called — but `.call()`, `.apply()`, and `.bind()` let you control that manually. `.call(context, arg1, arg2)` calls the function immediately with `this` pointing to `context`; `.apply(context, [arg1, arg2])` does the same but takes arguments as an array; `.bind(context)` doesn't call the function, but returns a **new** function with `this` permanently fixed to that context.\nThis is essential when a function needs to \"belong\" temporarily to an object other than the one that created it.",
+    "es": "El valor de `this` dentro de una función normalmente depende de cómo fue llamada — pero `.call()`, `.apply()` y `.bind()` permiten controlar esto manualmente. `.call(contexto, arg1, arg2)` llama a la función inmediatamente con `this` apuntando a `contexto`; `.apply(contexto, [arg1, arg2])` hace lo mismo pero recibe los argumentos como un array; `.bind(contexto)` no llama a la función, sino que devuelve una **nueva** función con `this` fijado permanentemente a ese contexto.\nEsto es esencial cuando una función necesita \"pertenecer\" temporalmente a un objeto distinto del que la creó.",
+    "it": "Il valore di `this` all'interno di una funzione dipende normalmente da come è stata chiamata — ma `.call()`, `.apply()` e `.bind()` permettono di controllarlo manualmente. `.call(contesto, arg1, arg2)` chiama la funzione immediatamente con `this` che punta a `contesto`; `.apply(contesto, [arg1, arg2])` fa lo stesso ma riceve gli argomenti come array; `.bind(contesto)` non chiama la funzione, ma restituisce una **nuova** funzione con `this` fissato permanentemente a quel contesto.\nQuesto è essenziale quando una funzione deve \"appartenere\" temporaneamente a un oggetto diverso da quello che l'ha creata.",
+    "fr": "La valeur de `this` dans une fonction dépend normalement de la façon dont elle a été appelée — mais `.call()`, `.apply()` et `.bind()` permettent de contrôler cela manuellement. `.call(contexte, arg1, arg2)` appelle la fonction immédiatement avec `this` pointant vers `contexte` ; `.apply(contexte, [arg1, arg2])` fait de même mais reçoit les arguments sous forme de tableau ; `.bind(contexte)` n'appelle pas la fonction, mais renvoie une **nouvelle** fonction avec `this` fixé de façon permanente à ce contexte.\nC'est essentiel quand une fonction doit \"appartenir\" temporairement à un objet différent de celui qui l'a créée.",
+    "de": "Der Wert von `this` innerhalb einer Funktion hängt normalerweise davon ab, wie sie aufgerufen wurde — aber `.call()`, `.apply()` und `.bind()` erlauben es, das manuell zu steuern. `.call(kontext, arg1, arg2)` ruft die Funktion sofort mit `this`, das auf `kontext` zeigt, auf; `.apply(kontext, [arg1, arg2])` macht dasselbe, erhält aber Argumente als Array; `.bind(kontext)` ruft die Funktion nicht auf, sondern gibt eine **neue** Funktion zurück, bei der `this` dauerhaft auf diesen Kontext festgelegt ist.\nDas ist essenziell, wenn eine Funktion vorübergehend zu einem anderen Objekt \"gehören\" muss als dem, das sie erstellt hat."
+  },
+  "instructions": {
+    "pt": "O objeto `pessoa = { nome: \"Ana\" }` e a função `apresentar(saudacaoTexto)` (retornando `saudacaoTexto + \", eu sou \" + this.nome`) já estão declarados. Crie `viaCall` usando `.call()`, `viaApply` usando `.apply()`, e `viaBind` usando `.bind()` — todos produzindo a saudação com o nome de `pessoa`.",
+    "en": "The `pessoa = { nome: \"Ana\" }` object and the `apresentar(saudacaoTexto)` function (returning `saudacaoTexto + \", eu sou \" + this.nome`) are already declared. Create `viaCall` using `.call()`, `viaApply` using `.apply()`, and `viaBind` using `.bind()` — all producing the greeting with `pessoa`'s name.",
+    "es": "El objeto `pessoa = { nome: \"Ana\" }` y la función `apresentar(saudacaoTexto)` (devolviendo `saudacaoTexto + \", eu sou \" + this.nome`) ya están declarados. Crea `viaCall` usando `.call()`, `viaApply` usando `.apply()`, y `viaBind` usando `.bind()` — todos produciendo el saludo con el nombre de `pessoa`.",
+    "it": "L'oggetto `pessoa = { nome: \"Ana\" }` e la funzione `apresentar(saudacaoTexto)` (che restituisce `saudacaoTexto + \", eu sou \" + this.nome`) sono già dichiarati. Crea `viaCall` usando `.call()`, `viaApply` usando `.apply()`, e `viaBind` usando `.bind()` — tutti producendo il saluto con il nome di `pessoa`.",
+    "fr": "L'objet `pessoa = { nome: \"Ana\" }` et la fonction `apresentar(saudacaoTexto)` (renvoyant `saudacaoTexto + \", eu sou \" + this.nome`) sont déjà déclarés. Créez `viaCall` avec `.call()`, `viaApply` avec `.apply()`, et `viaBind` avec `.bind()` — tous produisant la salutation avec le nom de `pessoa`.",
+    "de": "Das Objekt `pessoa = { nome: \"Ana\" }` und die Funktion `apresentar(saudacaoTexto)` (gibt `saudacaoTexto + \", eu sou \" + this.nome` zurück) sind bereits deklariert. Erstelle `viaCall` mit `.call()`, `viaApply` mit `.apply()` und `viaBind` mit `.bind()` — alle erzeugen die Begrüßung mit dem Namen von `pessoa`."
+  },
+  "starter": "var pessoa = { nome: \"Ana\" };\nfunction apresentar(saudacaoTexto) {\n  return saudacaoTexto + \", eu sou \" + this.nome;\n}\n// TODO: create \"viaCall\", \"viaApply\" and \"viaBind\"\n",
+  "solution": "var pessoa = { nome: \"Ana\" };\nfunction apresentar(saudacaoTexto) {\n  return saudacaoTexto + \", eu sou \" + this.nome;\n}\nvar viaCall = apresentar.call(pessoa, \"Oi\");\nvar viaApply = apresentar.apply(pessoa, [\"Olá\"]);\nvar apresentarPessoa = apresentar.bind(pessoa);\nvar viaBind = apresentarPessoa(\"E aí\");",
+  "tests": [
+    "viaCall === 'Oi, eu sou Ana'",
+    "viaApply === 'Olá, eu sou Ana'",
+    "viaBind === 'E aí, eu sou Ana'"
+  ]
+}

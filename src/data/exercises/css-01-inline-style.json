@@ -1,0 +1,35 @@
+{
+  "id": "css-01-inline-style",
+  "trail": "css",
+  "order": 1,
+  "title": {
+    "pt": "Estilo inline",
+    "en": "Inline style",
+    "es": "Estilo en línea",
+    "it": "Stile inline",
+    "fr": "Style en ligne",
+    "de": "Inline-Stil"
+  },
+  "theory": {
+    "pt": "O atributo `style` permite aplicar CSS diretamente em um elemento, sem precisar de uma folha de estilos separada. É a forma mais direta de estilizar, mas também a menos reutilizável: cada elemento precisa repetir as regras, e o estilo inline tem a maior prioridade na cascata, dificultando sobrescrevê-lo depois.\nPor isso ele é ótimo para aprender e para casos pontuais, mas raramente usado em projetos reais.",
+    "en": "The `style` attribute lets you apply CSS directly on an element, without a separate stylesheet. It's the most direct way to style something, but also the least reusable: every element must repeat the rules, and inline styles have the highest priority in the cascade, making them hard to override later.\nThat makes them great for learning and for one-off cases, but rarely used in real projects.",
+    "es": "El atributo `style` permite aplicar CSS directamente sobre un elemento, sin necesidad de una hoja de estilos separada. Es la forma más directa de aplicar estilos, pero también la menos reutilizable: cada elemento debe repetir las reglas, y el estilo en línea tiene la mayor prioridad en la cascada, lo que dificulta sobrescribirlo después.\nPor eso es genial para aprender y para casos puntuales, pero rara vez se usa en proyectos reales.",
+    "it": "L'attributo `style` permette di applicare CSS direttamente su un elemento, senza un foglio di stile separato. È il modo più diretto per applicare stili, ma anche il meno riutilizzabile: ogni elemento deve ripetere le regole, e lo stile inline ha la priorità più alta nella cascata, rendendolo difficile da sovrascrivere in seguito.\nPer questo è ottimo per imparare e per casi isolati, ma raramente usato in progetti reali.",
+    "fr": "L'attribut `style` permet d'appliquer du CSS directement sur un élément, sans feuille de style séparée. C'est la façon la plus directe de styliser, mais aussi la moins réutilisable : chaque élément doit répéter les règles, et le style en ligne a la priorité la plus haute dans la cascade, ce qui le rend difficile à surcharger ensuite.\nC'est donc parfait pour apprendre et pour des cas ponctuels, mais rarement utilisé dans de vrais projets.",
+    "de": "Das Attribut `style` erlaubt es, CSS direkt auf ein Element anzuwenden, ohne ein separates Stylesheet. Es ist die direkteste Art zu stylen, aber auch die am wenigsten wiederverwendbare: Jedes Element muss die Regeln wiederholen, und Inline-Styles haben die höchste Priorität in der Kaskade, was ein späteres Überschreiben erschwert.\nDeshalb eignet es sich gut zum Lernen und für Einzelfälle, wird aber in echten Projekten selten verwendet."
+  },
+  "instructions": {
+    "pt": "Crie um `<p>` e use o atributo `style` inline para tornar o texto vermelho.",
+    "en": "Create a `<p>` and use an inline `style` attribute to make the text red.",
+    "es": "Crea un `<p>` y usa el atributo `style` en línea para hacer el texto rojo.",
+    "it": "Crea un `<p>` e usa l'attributo `style` inline per rendere il testo rosso.",
+    "fr": "Créez un `<p>` et utilisez l'attribut `style` en ligne pour rendre le texte rouge.",
+    "de": "Erstelle ein `<p>` und nutze das Inline-`style`-Attribut, um den Text rot zu färben."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<p style=\"color: red;\">This text is red.</p>",
+  "tests": [
+    "document.querySelector('p') !== null",
+    "document.querySelector('p').style.color === 'red' || getComputedStyle(document.querySelector('p')).color === 'rgb(255, 0, 0)'"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "js-18-for-in",
+  "trail": "javascript",
+  "order": 18,
+  "title": {
+    "pt": "Laço for...in",
+    "en": "For...in loop",
+    "es": "Bucle for...in",
+    "it": "Ciclo for...in",
+    "fr": "Boucle for...in",
+    "de": "For...in-Schleife"
+  },
+  "theory": {
+    "pt": "Enquanto `for` é ideal para percorrer arrays por índice, `for...in` percorre as **chaves** de um objeto, uma a uma. Dentro do laço, você usa a chave para acessar o valor correspondente com notação de colchetes: `objeto[chave]` — note que não pode ser `objeto.chave`, já que `chave` é uma variável, não um nome literal de propriedade.\n`for...in` não garante uma ordem específica entre motores JavaScript mais antigos, então ele é mais indicado quando a ordem das propriedades não importa para sua lógica.",
+    "en": "While `for` is ideal for looping through arrays by index, `for...in` loops through an object's **keys**, one at a time. Inside the loop, you use the key to access the matching value with bracket notation: `objeto[chave]` — note it can't be `objeto.chave`, since `chave` is a variable, not a literal property name.\n`for...in` doesn't guarantee a specific order across older JavaScript engines, so it's best suited when property order doesn't matter for your logic.",
+    "es": "Mientras `for` es ideal para recorrer arrays por índice, `for...in` recorre las **claves** de un objeto, una a una. Dentro del bucle, usas la clave para acceder al valor correspondiente con notación de corchetes: `objeto[chave]` — nota que no puede ser `objeto.chave`, ya que `chave` es una variable, no un nombre literal de propiedad.\n`for...in` no garantiza un orden específico en motores JavaScript más antiguos, por lo que es más adecuado cuando el orden de las propiedades no importa para tu lógica.",
+    "it": "Mentre `for` è ideale per scorrere array per indice, `for...in` scorre le **chiavi** di un oggetto, una alla volta. All'interno del ciclo, usi la chiave per accedere al valore corrispondente con la notazione a parentesi quadre: `objeto[chave]` — nota che non può essere `objeto.chave`, poiché `chave` è una variabile, non un nome letterale di proprietà.\n`for...in` non garantisce un ordine specifico nei motori JavaScript più vecchi, quindi è più indicato quando l'ordine delle proprietà non conta per la tua logica.",
+    "fr": "Tandis que `for` est idéal pour parcourir des tableaux par index, `for...in` parcourt les **clés** d'un objet, une par une. Dans la boucle, vous utilisez la clé pour accéder à la valeur correspondante avec la notation crochets : `objeto[chave]` — notez que ça ne peut pas être `objeto.chave`, car `chave` est une variable, pas un nom littéral de propriété.\n`for...in` ne garantit pas un ordre spécifique sur les anciens moteurs JavaScript, il convient donc mieux quand l'ordre des propriétés n'a pas d'importance pour votre logique.",
+    "de": "Während `for` ideal zum Durchlaufen von Arrays per Index ist, durchläuft `for...in` die **Schlüssel** eines Objekts, einen nach dem anderen. Innerhalb der Schleife nutzt du den Schlüssel, um mit Klammernotation auf den passenden Wert zuzugreifen: `objeto[chave]` — beachte, dass es nicht `objeto.chave` sein kann, da `chave` eine Variable ist, kein wörtlicher Eigenschaftsname.\n`for...in` garantiert in älteren JavaScript-Engines keine bestimmte Reihenfolge, daher passt es am besten, wenn die Eigenschaftsreihenfolge für deine Logik keine Rolle spielt."
+  },
+  "instructions": {
+    "pt": "O objeto `pessoa` (com `nome`, `idade`, `cidade`) já está declarado. Use `for...in` para preencher os arrays `chaves` (nomes das propriedades) e `valores` (valores das propriedades).",
+    "en": "The `pessoa` object (with `nome`, `idade`, `cidade`) is already declared. Use `for...in` to fill the `chaves` array (property names) and `valores` array (property values).",
+    "es": "El objeto `pessoa` (con `nome`, `idade`, `cidade`) ya está declarado. Usa `for...in` para llenar los arrays `chaves` (nombres de propiedades) y `valores` (valores de propiedades).",
+    "it": "L'oggetto `pessoa` (con `nome`, `idade`, `cidade`) è già dichiarato. Usa `for...in` per riempire gli array `chaves` (nomi delle proprietà) e `valores` (valori delle proprietà).",
+    "fr": "L'objet `pessoa` (avec `nome`, `idade`, `cidade`) est déjà déclaré. Utilisez `for...in` pour remplir les tableaux `chaves` (noms des propriétés) et `valores` (valeurs des propriétés).",
+    "de": "Das Objekt `pessoa` (mit `nome`, `idade`, `cidade`) ist bereits deklariert. Nutze `for...in`, um die Arrays `chaves` (Eigenschaftsnamen) und `valores` (Eigenschaftswerte) zu befüllen."
+  },
+  "starter": "var pessoa = { nome: \"Ana\", idade: 25, cidade: \"São Paulo\" };\nvar chaves = [];\nvar valores = [];\n// TODO: use for...in to fill \"chaves\" and \"valores\"\n",
+  "solution": "var pessoa = { nome: \"Ana\", idade: 25, cidade: \"São Paulo\" };\nvar chaves = [];\nvar valores = [];\nfor (var chave in pessoa) {\n  chaves.push(chave);\n  valores.push(pessoa[chave]);\n}",
+  "tests": [
+    "Array.isArray(chaves) && chaves.length === 3",
+    "chaves.indexOf('nome') !== -1 && chaves.indexOf('idade') !== -1 && chaves.indexOf('cidade') !== -1",
+    "valores.indexOf(pessoa.nome) !== -1 && valores.indexOf(pessoa.idade) !== -1"
+  ]
+}

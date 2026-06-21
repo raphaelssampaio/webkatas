@@ -1,0 +1,36 @@
+{
+  "id": "js-11-functions-return",
+  "trail": "javascript",
+  "order": 11,
+  "title": {
+    "pt": "Funções com retorno",
+    "en": "Functions with return values",
+    "es": "Funciones con retorno",
+    "it": "Funzioni con valore di ritorno",
+    "fr": "Fonctions avec valeur de retour",
+    "de": "Funktionen mit Rückgabewert"
+  },
+  "theory": {
+    "pt": "Funções que calculam algo costumam ser mais úteis quando retornam o resultado em vez de apenas exibi-lo com `console.log`. Isso porque um valor retornado pode ser guardado em uma variável, passado para outra função, ou usado em mais cálculos — enquanto um valor apenas \"logado\" se perde, disponível só visualmente.\nPensar em \"o que esta função deve devolver\" antes de escrevê-la é o que separa uma função reutilizável de um script de uso único.",
+    "en": "Functions that calculate something tend to be more useful when they return the result instead of just displaying it with `console.log`. That's because a returned value can be stored in a variable, passed to another function, or used in further calculations — while a merely \"logged\" value is lost, only available visually.\nThinking about \"what should this function hand back\" before writing it is what separates a reusable function from a one-off script.",
+    "es": "Las funciones que calculan algo suelen ser más útiles cuando devuelven el resultado en lugar de solo mostrarlo con `console.log`. Esto es porque un valor devuelto puede guardarse en una variable, pasarse a otra función o usarse en más cálculos — mientras que un valor solo \"logueado\" se pierde, disponible solo visualmente.\nPensar en \"qué debe devolver esta función\" antes de escribirla es lo que distingue una función reutilizable de un script de un solo uso.",
+    "it": "Le funzioni che calcolano qualcosa sono generalmente più utili quando restituiscono il risultato invece di mostrarlo solo con `console.log`. Questo perché un valore restituito può essere salvato in una variabile, passato a un'altra funzione, o usato in ulteriori calcoli — mentre un valore solo \"loggato\" si perde, disponibile solo visivamente.\nPensare a \"cosa deve restituire questa funzione\" prima di scriverla è ciò che distingue una funzione riutilizzabile da uno script usa e getta.",
+    "fr": "Les fonctions qui calculent quelque chose sont généralement plus utiles lorsqu'elles renvoient le résultat plutôt que de simplement l'afficher avec `console.log`. En effet, une valeur renvoyée peut être stockée dans une variable, transmise à une autre fonction, ou utilisée dans d'autres calculs — alors qu'une valeur simplement \"loguée\" est perdue, disponible seulement visuellement.\nRéfléchir à \"ce que cette fonction doit renvoyer\" avant de l'écrire, c'est ce qui distingue une fonction réutilisable d'un script à usage unique.",
+    "de": "Funktionen, die etwas berechnen, sind meist nützlicher, wenn sie das Ergebnis zurückgeben, statt es nur mit `console.log` anzuzeigen. Denn ein zurückgegebener Wert kann in einer Variable gespeichert, an eine andere Funktion übergeben oder in weiteren Berechnungen verwendet werden — während ein nur \"geloggter\" Wert verloren geht und nur visuell verfügbar ist.\nSich vorher zu überlegen, \"was diese Funktion zurückgeben soll\", unterscheidet eine wiederverwendbare Funktion von einem Einwegskript."
+  },
+  "instructions": {
+    "pt": "Crie uma função `calcularArea(largura, altura)` que retorne a área de um retângulo (largura multiplicada pela altura).",
+    "en": "Create a `calcularArea(largura, altura)` function that returns the area of a rectangle (width times height).",
+    "es": "Crea una función `calcularArea(largura, altura)` que devuelva el área de un rectángulo (ancho por alto).",
+    "it": "Crea una funzione `calcularArea(largura, altura)` che restituisca l'area di un rettangolo (larghezza per altezza).",
+    "fr": "Créez une fonction `calcularArea(largura, altura)` qui renvoie l'aire d'un rectangle (largeur fois hauteur).",
+    "de": "Erstelle eine Funktion `calcularArea(largura, altura)`, die die Fläche eines Rechtecks zurückgibt (Breite mal Höhe)."
+  },
+  "starter": "// TODO: create the \"calcularArea\" function\n",
+  "solution": "function calcularArea(largura, altura) {\n  return largura * altura;\n}",
+  "tests": [
+    "typeof calcularArea === 'function'",
+    "calcularArea(4, 5) === 20",
+    "calcularArea(3, 7) === 21"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "js-02-types",
+  "trail": "javascript",
+  "order": 2,
+  "title": {
+    "pt": "Tipos primitivos",
+    "en": "Primitive types",
+    "es": "Tipos primitivos",
+    "it": "Tipi primitivi",
+    "fr": "Types primitifs",
+    "de": "Primitive Typen"
+  },
+  "theory": {
+    "pt": "JavaScript tem tipos primitivos básicos: `string` (texto), `number` (qualquer número, sem distinção entre inteiro e decimal) e `boolean` (`true` ou `false`). O operador `typeof` revela o tipo de um valor em tempo de execução — útil tanto para depurar quanto para validar dados recebidos de fontes externas, como formulários ou APIs.\nDiferente de linguagens como Java, você nunca declara o tipo explicitamente: ele é inferido a partir do valor atribuído.",
+    "en": "JavaScript has basic primitive types: `string` (text), `number` (any number, with no distinction between integer and decimal), and `boolean` (`true` or `false`). The `typeof` operator reveals a value's type at runtime — useful both for debugging and for validating data from external sources, like forms or APIs.\nUnlike languages such as Java, you never declare the type explicitly: it's inferred from the assigned value.",
+    "es": "JavaScript tiene tipos primitivos básicos: `string` (texto), `number` (cualquier número, sin distinción entre entero y decimal) y `boolean` (`true` o `false`). El operador `typeof` revela el tipo de un valor en tiempo de ejecución — útil tanto para depurar como para validar datos recibidos de fuentes externas, como formularios o APIs.\nA diferencia de lenguajes como Java, nunca declaras el tipo explícitamente: se infiere a partir del valor asignado.",
+    "it": "JavaScript ha tipi primitivi di base: `string` (testo), `number` (qualsiasi numero, senza distinzione tra intero e decimale) e `boolean` (`true` o `false`). L'operatore `typeof` rivela il tipo di un valore a runtime — utile sia per il debug che per validare dati provenienti da fonti esterne, come form o API.\nA differenza di linguaggi come Java, non si dichiara mai il tipo esplicitamente: viene inferito dal valore assegnato.",
+    "fr": "JavaScript a des types primitifs de base : `string` (texte), `number` (n'importe quel nombre, sans distinction entre entier et décimal) et `boolean` (`true` ou `false`). L'opérateur `typeof` révèle le type d'une valeur à l'exécution — utile pour déboguer et pour valider des données provenant de sources externes, comme des formulaires ou des API.\nContrairement à des langages comme Java, vous ne déclarez jamais le type explicitement : il est déduit de la valeur assignée.",
+    "de": "JavaScript hat grundlegende primitive Typen: `string` (Text), `number` (jede Zahl, ohne Unterscheidung zwischen Ganzzahl und Dezimalzahl) und `boolean` (`true` oder `false`). Der Operator `typeof` zeigt zur Laufzeit den Typ eines Werts — nützlich sowohl zum Debuggen als auch zum Validieren von Daten aus externen Quellen wie Formularen oder APIs.\nAnders als in Sprachen wie Java deklarierst du den Typ nie explizit: Er wird aus dem zugewiesenen Wert abgeleitet."
+  },
+  "instructions": {
+    "pt": "Declare uma variável `texto` (string), uma `numero` (number) e uma `ativo` (boolean), depois faça `console.log` das três.",
+    "en": "Declare a `texto` variable (string), a `numero` variable (number), and an `ativo` variable (boolean), then `console.log` all three.",
+    "es": "Declara una variable `texto` (string), una `numero` (number) y una `ativo` (boolean), luego haz `console.log` de las tres.",
+    "it": "Dichiara una variabile `texto` (stringa), una `numero` (numero) e una `ativo` (booleano), poi fai `console.log` di tutte e tre.",
+    "fr": "Déclarez une variable `texto` (chaîne), une `numero` (nombre) et une `ativo` (booléen), puis faites `console.log` des trois.",
+    "de": "Deklariere eine Variable `texto` (String), eine `numero` (Zahl) und eine `ativo` (Boolean), und gib dann alle drei mit `console.log` aus."
+  },
+  "starter": "// TODO: declare texto, numero and ativo, then log them\n",
+  "solution": "var texto = \"Hello\";\nvar numero = 10;\nvar ativo = true;\nconsole.log(texto);\nconsole.log(numero);\nconsole.log(ativo);",
+  "tests": [
+    "typeof texto === 'string'",
+    "typeof numero === 'number'",
+    "typeof ativo === 'boolean'"
+  ]
+}

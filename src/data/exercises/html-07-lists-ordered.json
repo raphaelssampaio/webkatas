@@ -1,0 +1,35 @@
+{
+  "id": "html-07-lists-ordered",
+  "trail": "html",
+  "order": 7,
+  "title": {
+    "pt": "Listas ordenadas",
+    "en": "Ordered lists",
+    "es": "Listas ordenadas",
+    "it": "Liste ordinate",
+    "fr": "Listes ordonnées",
+    "de": "Geordnete Listen"
+  },
+  "theory": {
+    "pt": "Uma lista ordenada (`<ol>`) é usada quando a sequência dos itens importa para o significado, como passos de uma receita ou um ranking. O navegador numera os itens automaticamente — você não deve digitar \"1.\", \"2.\" manualmente no texto, pois isso duplicaria a numeração e quebraria a semântica caso a ordem mude.",
+    "en": "An ordered list (`<ol>`) is used when the sequence of items matters to the meaning, like recipe steps or a ranking. The browser numbers items automatically — you should not type \"1.\", \"2.\" manually inside the text, since that would duplicate the numbering and break the semantics if the order changes.",
+    "es": "Una lista ordenada (`<ol>`) se usa cuando la secuencia de los elementos importa para el significado, como los pasos de una receta o un ranking. El navegador numera los elementos automáticamente — no debes escribir \"1.\", \"2.\" manualmente en el texto, ya que eso duplicaría la numeración y rompería la semántica si el orden cambia.",
+    "it": "Una lista ordinata (`<ol>`) si usa quando la sequenza degli elementi è importante per il significato, come i passaggi di una ricetta o una classifica. Il browser numera gli elementi automaticamente — non bisogna scrivere \"1.\", \"2.\" manualmente nel testo, perché duplicherebbe la numerazione e romperebbe la semantica se l'ordine cambia.",
+    "fr": "Une liste ordonnée (`<ol>`) est utilisée quand la séquence des éléments compte pour le sens, comme les étapes d'une recette ou un classement. Le navigateur numérote automatiquement les éléments — il ne faut pas taper \"1.\", \"2.\" manuellement dans le texte, car cela dupliquerait la numérotation et casserait la sémantique si l'ordre change.",
+    "de": "Eine geordnete Liste (`<ol>`) wird verwendet, wenn die Reihenfolge der Elemente für die Bedeutung wichtig ist, etwa Rezeptschritte oder eine Rangliste. Der Browser nummeriert die Elemente automatisch — man sollte nicht manuell \"1.\", \"2.\" in den Text schreiben, da dies die Nummerierung duplizieren und die Semantik bei Reihenfolgenänderung brechen würde."
+  },
+  "instructions": {
+    "pt": "Crie uma `<ol>` contendo exatamente 3 itens `<li>`.",
+    "en": "Create an `<ol>` containing exactly 3 `<li>` items.",
+    "es": "Crea una `<ol>` que contenga exactamente 3 elementos `<li>`.",
+    "it": "Crea una `<ol>` contenente esattamente 3 elementi `<li>`.",
+    "fr": "Créez une `<ol>` contenant exactement 3 éléments `<li>`.",
+    "de": "Erstelle eine `<ol>` mit genau 3 `<li>`-Elementen."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<ol>\n  <li>First step</li>\n  <li>Second step</li>\n  <li>Third step</li>\n</ol>",
+  "tests": [
+    "document.querySelector('ol') !== null",
+    "document.querySelectorAll('ol > li').length === 3"
+  ]
+}

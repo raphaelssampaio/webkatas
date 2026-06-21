@@ -1,0 +1,36 @@
+{
+  "id": "flexbox-08-grid-gap",
+  "trail": "flexbox",
+  "order": 8,
+  "title": {
+    "pt": "Gap no grid",
+    "en": "Grid gap",
+    "es": "Gap en grid",
+    "it": "Gap nel grid",
+    "fr": "Gap en grille",
+    "de": "Grid-Gap"
+  },
+  "theory": {
+    "pt": "Assim como no flexbox, `gap` no grid define o espaço entre linhas e colunas sem usar `margin`. A diferença é que no grid esse espaçamento se aplica nas duas dimensões simultaneamente, garantindo que tanto a separação horizontal quanto a vertical entre as células sejam consistentes.\nIsso evita ter que ajustar `margin-right` e `margin-bottom` manualmente em cada item, o que é frágil e gera espaçamento desigual nas bordas.",
+    "en": "Just like in flexbox, `gap` in grid defines the space between rows and columns without using `margin`. The difference is that in grid this spacing applies in both dimensions at once, keeping horizontal and vertical separation between cells consistent.\nThis avoids manually tweaking `margin-right` and `margin-bottom` on each item, which is fragile and creates uneven spacing at the edges.",
+    "es": "Igual que en flexbox, `gap` en grid define el espacio entre filas y columnas sin usar `margin`. La diferencia es que en grid ese espaciado se aplica en las dos dimensiones a la vez, garantizando que tanto la separación horizontal como vertical entre celdas sea consistente.\nEsto evita tener que ajustar `margin-right` y `margin-bottom` manualmente en cada ítem, lo cual es frágil y genera espaciado desigual en los bordes.",
+    "it": "Come in flexbox, `gap` nel grid definisce lo spazio tra righe e colonne senza usare `margin`. La differenza è che nel grid questa spaziatura si applica in entrambe le dimensioni contemporaneamente, garantendo che la separazione orizzontale e verticale tra le celle sia coerente.\nQuesto evita di dover regolare manualmente `margin-right` e `margin-bottom` su ogni elemento, il che è fragile e genera spaziature irregolari ai bordi.",
+    "fr": "Comme en flexbox, `gap` en grid définit l'espace entre les lignes et les colonnes sans utiliser `margin`. La différence est qu'en grid cet espacement s'applique dans les deux dimensions à la fois, garantissant une séparation horizontale et verticale cohérente entre les cellules.\nCela évite d'ajuster manuellement `margin-right` et `margin-bottom` sur chaque élément, ce qui est fragile et crée un espacement inégal sur les bords.",
+    "de": "Wie bei Flexbox definiert `gap` im Grid den Abstand zwischen Zeilen und Spalten, ohne `margin` zu verwenden. Der Unterschied ist, dass dieser Abstand im Grid in beiden Dimensionen gleichzeitig gilt und so horizontale wie vertikale Trennung zwischen Zellen konsistent hält.\nDas vermeidet manuelles Anpassen von `margin-right` und `margin-bottom` an jedem Element, was fragil ist und an den Rändern ungleichen Abstand erzeugt."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: grid;`, `grid-template-columns: 1fr 1fr;` e `gap: 16px;`, contendo 4 `<div>` filhos.",
+    "en": "Create a `<div class=\"container\">` with `display: grid;`, `grid-template-columns: 1fr 1fr;`, and `gap: 16px;`, containing 4 child `<div>`s.",
+    "es": "Crea un `<div class=\"container\">` con `display: grid;`, `grid-template-columns: 1fr 1fr;` y `gap: 16px;`, conteniendo 4 `<div>` hijos.",
+    "it": "Crea un `<div class=\"container\">` con `display: grid;`, `grid-template-columns: 1fr 1fr;` e `gap: 16px;`, contenente 4 `<div>` figli.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: grid;`, `grid-template-columns: 1fr 1fr;` et `gap: 16px;`, contenant 4 `<div>` enfants.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: grid;`, `grid-template-columns: 1fr 1fr;` und `gap: 16px;`, das 4 `<div>`-Kinder enthält."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }\n</style>\n<div class=\"container\">\n  <div>1</div>\n  <div>2</div>\n  <div>3</div>\n  <div>4</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).display === 'grid'",
+    "getComputedStyle(document.querySelector('.container')).rowGap === '16px'",
+    "getComputedStyle(document.querySelector('.container')).columnGap === '16px'"
+  ]
+}

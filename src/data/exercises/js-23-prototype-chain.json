@@ -1,0 +1,36 @@
+{
+  "id": "js-23-prototype-chain",
+  "trail": "javascript",
+  "order": 23,
+  "title": {
+    "pt": "Cadeia de prototype",
+    "en": "Prototype chain",
+    "es": "Cadena de prototype",
+    "it": "Catena di prototype",
+    "fr": "Chaîne de prototype",
+    "de": "Prototype-Kette"
+  },
+  "theory": {
+    "pt": "Herança em JavaScript funciona encadeando prototypes: se `Cachorro.prototype` for definido como `Object.create(Animal.prototype)`, instâncias de `Cachorro` passam a ter acesso aos métodos de `Animal` também, formando uma \"cadeia\" de busca — o motor JavaScript procura um método primeiro na instância, depois no prototype dela, depois no prototype do prototype, e assim por diante.\n`Animal.call(this, nome)` dentro do construtor de `Cachorro` é igualmente importante: ele executa a lógica do construtor `Animal` no contexto do novo objeto `Cachorro`, garantindo que `this.nome` seja definido corretamente.",
+    "en": "Inheritance in JavaScript works by chaining prototypes: if `Cachorro.prototype` is set to `Object.create(Animal.prototype)`, instances of `Cachorro` gain access to `Animal`'s methods too, forming a lookup \"chain\" — the JavaScript engine looks for a method first on the instance, then on its prototype, then on that prototype's prototype, and so on.\n`Animal.call(this, nome)` inside `Cachorro`'s constructor is equally important: it runs `Animal`'s constructor logic in the context of the new `Cachorro` object, ensuring `this.nome` is set correctly.",
+    "es": "La herencia en JavaScript funciona encadenando prototypes: si `Cachorro.prototype` se define como `Object.create(Animal.prototype)`, las instancias de `Cachorro` ganan acceso a los métodos de `Animal` también, formando una \"cadena\" de búsqueda — el motor de JavaScript busca un método primero en la instancia, luego en su prototype, luego en el prototype de ese prototype, y así sucesivamente.\n`Animal.call(this, nome)` dentro del constructor de `Cachorro` es igualmente importante: ejecuta la lógica del constructor `Animal` en el contexto del nuevo objeto `Cachorro`, garantizando que `this.nome` se defina correctamente.",
+    "it": "L'eredità in JavaScript funziona concatenando i prototype: se `Cachorro.prototype` viene impostato come `Object.create(Animal.prototype)`, le istanze di `Cachorro` ottengono accesso anche ai metodi di `Animal`, formando una \"catena\" di ricerca — il motore JavaScript cerca un metodo prima sull'istanza, poi sul suo prototype, poi sul prototype di quel prototype, e così via.\n`Animal.call(this, nome)` dentro il costruttore di `Cachorro` è altrettanto importante: esegue la logica del costruttore `Animal` nel contesto del nuovo oggetto `Cachorro`, garantendo che `this.nome` sia impostato correttamente.",
+    "fr": "L'héritage en JavaScript fonctionne en chaînant les prototypes : si `Cachorro.prototype` est défini comme `Object.create(Animal.prototype)`, les instances de `Cachorro` accèdent aussi aux méthodes d'`Animal`, formant une \"chaîne\" de recherche — le moteur JavaScript cherche une méthode d'abord sur l'instance, puis sur son prototype, puis sur le prototype de ce prototype, et ainsi de suite.\n`Animal.call(this, nome)` dans le constructeur de `Cachorro` est tout aussi important : il exécute la logique du constructeur `Animal` dans le contexte du nouvel objet `Cachorro`, garantissant que `this.nome` soit correctement défini.",
+    "de": "Vererbung in JavaScript funktioniert durch das Verketten von Prototypes: Wird `Cachorro.prototype` als `Object.create(Animal.prototype)` gesetzt, erhalten Instanzen von `Cachorro` auch Zugriff auf die Methoden von `Animal` und bilden eine Such-\"Kette\" — die JavaScript-Engine sucht eine Methode zuerst auf der Instanz, dann auf deren Prototype, dann auf dem Prototype dieses Prototypes, und so weiter.\n`Animal.call(this, nome)` im Konstruktor von `Cachorro` ist ebenso wichtig: Es führt die Konstruktorlogik von `Animal` im Kontext des neuen `Cachorro`-Objekts aus und stellt sicher, dass `this.nome` korrekt gesetzt wird."
+  },
+  "instructions": {
+    "pt": "Crie `Animal(nome)` com método `emitirSom` no prototype (retornando \"[nome] faz um som.\"). Crie `Cachorro(nome)` que chama `Animal.call(this, nome)`, herde de `Animal.prototype` via `Object.create`, e adicione um método `latir` (retornando \"[nome] diz: Au au!\"). Crie `rex = new Cachorro(\"Rex\")`.",
+    "en": "Create `Animal(nome)` with an `emitirSom` method on the prototype (returning \"[nome] faz um som.\"). Create `Cachorro(nome)` that calls `Animal.call(this, nome)`, inherits from `Animal.prototype` via `Object.create`, and add a `latir` method (returning \"[nome] diz: Au au!\"). Create `rex = new Cachorro(\"Rex\")`.",
+    "es": "Crea `Animal(nome)` con un método `emitirSom` en el prototype (devolviendo \"[nome] faz um som.\"). Crea `Cachorro(nome)` que llame a `Animal.call(this, nome)`, herede de `Animal.prototype` vía `Object.create`, y añade un método `latir` (devolviendo \"[nome] diz: Au au!\"). Crea `rex = new Cachorro(\"Rex\")`.",
+    "it": "Crea `Animal(nome)` con un metodo `emitirSom` sul prototype (che restituisca \"[nome] faz um som.\"). Crea `Cachorro(nome)` che chiami `Animal.call(this, nome)`, erediti da `Animal.prototype` tramite `Object.create`, e aggiungi un metodo `latir` (che restituisca \"[nome] diz: Au au!\"). Crea `rex = new Cachorro(\"Rex\")`.",
+    "fr": "Créez `Animal(nome)` avec une méthode `emitirSom` sur le prototype (renvoyant \"[nome] faz um som.\"). Créez `Cachorro(nome)` qui appelle `Animal.call(this, nome)`, hérite de `Animal.prototype` via `Object.create`, et ajoutez une méthode `latir` (renvoyant \"[nome] diz: Au au!\"). Créez `rex = new Cachorro(\"Rex\")`.",
+    "de": "Erstelle `Animal(nome)` mit einer Methode `emitirSom` auf dem Prototype (gibt \"[nome] faz um som.\" zurück). Erstelle `Cachorro(nome)`, das `Animal.call(this, nome)` aufruft, von `Animal.prototype` über `Object.create` erbt, und füge eine Methode `latir` hinzu (gibt \"[nome] diz: Au au!\" zurück). Erstelle `rex = new Cachorro(\"Rex\")`."
+  },
+  "starter": "// TODO: create \"Animal\", \"Cachorro\" (inheriting from Animal) and \"rex\"\n",
+  "solution": "function Animal(nome) {\n  this.nome = nome;\n}\nAnimal.prototype.emitirSom = function() {\n  return this.nome + \" faz um som.\";\n};\nfunction Cachorro(nome) {\n  Animal.call(this, nome);\n}\nCachorro.prototype = Object.create(Animal.prototype);\nCachorro.prototype.constructor = Cachorro;\nCachorro.prototype.latir = function() {\n  return this.nome + \" diz: Au au!\";\n};\nvar rex = new Cachorro(\"Rex\");",
+  "tests": [
+    "rex instanceof Animal && rex instanceof Cachorro",
+    "typeof rex.emitirSom === 'function' && rex.emitirSom() === 'Rex faz um som.'",
+    "typeof rex.latir === 'function' && rex.latir() === 'Rex diz: Au au!'"
+  ]
+}

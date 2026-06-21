@@ -1,0 +1,36 @@
+{
+  "id": "flexbox-03-justify-content",
+  "trail": "flexbox",
+  "order": 3,
+  "title": {
+    "pt": "Justify content",
+    "en": "Justify content",
+    "es": "Justify content",
+    "it": "Justify content",
+    "fr": "Justify content",
+    "de": "Justify content"
+  },
+  "theory": {
+    "pt": "`justify-content` controla como os itens se distribuem ao longo do eixo principal — por padrão, o eixo horizontal em uma `row`. O valor `center` agrupa todos os itens no centro, deixando espaço sobrando igualmente nas duas pontas, em vez de empurrá-los para o início (comportamento padrão, `flex-start`).\nOutros valores comuns são `space-between` (espaço igual entre os itens) e `space-around` (espaço igual em volta de cada item).",
+    "en": "`justify-content` controls how items are distributed along the main axis — by default, the horizontal axis in a `row`. The `center` value groups all items in the middle, leaving leftover space equally on both ends, instead of pushing them to the start (the default behavior, `flex-start`).\nOther common values are `space-between` (equal space between items) and `space-around` (equal space around each item).",
+    "es": "`justify-content` controla cómo se distribuyen los ítems a lo largo del eje principal — por defecto, el eje horizontal en una `row`. El valor `center` agrupa todos los ítems en el medio, dejando el espacio restante igualmente en ambos extremos, en lugar de empujarlos al inicio (comportamiento por defecto, `flex-start`).\nOtros valores comunes son `space-between` (espacio igual entre los ítems) y `space-around` (espacio igual alrededor de cada ítem).",
+    "it": "`justify-content` controlla come gli elementi si distribuiscono lungo l'asse principale — per default, l'asse orizzontale in una `row`. Il valore `center` raggruppa tutti gli elementi al centro, lasciando lo spazio rimanente equamente alle due estremità, invece di spingerli all'inizio (comportamento predefinito, `flex-start`).\nAltri valori comuni sono `space-between` (spazio uguale tra gli elementi) e `space-around` (spazio uguale attorno a ciascun elemento).",
+    "fr": "`justify-content` contrôle comment les éléments se répartissent le long de l'axe principal — par défaut, l'axe horizontal dans une `row`. La valeur `center` regroupe tous les éléments au centre, laissant l'espace restant réparti également aux deux extrémités, au lieu de les pousser au début (comportement par défaut, `flex-start`).\nD'autres valeurs courantes sont `space-between` (espace égal entre les éléments) et `space-around` (espace égal autour de chaque élément).",
+    "de": "`justify-content` steuert, wie sich Elemente entlang der Hauptachse verteilen — standardmäßig die horizontale Achse in einer `row`. Der Wert `center` gruppiert alle Elemente in der Mitte und lässt den restlichen Platz gleichmäßig an beiden Enden, statt sie zum Anfang zu schieben (Standardverhalten, `flex-start`).\nWeitere gängige Werte sind `space-between` (gleicher Abstand zwischen Elementen) und `space-around` (gleicher Abstand um jedes Element)."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: flex;` e `justify-content: center;`, contendo 3 `<div>` filhos.",
+    "en": "Create a `<div class=\"container\">` with `display: flex;` and `justify-content: center;`, containing 3 child `<div>`s.",
+    "es": "Crea un `<div class=\"container\">` con `display: flex;` y `justify-content: center;`, conteniendo 3 `<div>` hijos.",
+    "it": "Crea un `<div class=\"container\">` con `display: flex;` e `justify-content: center;`, contenente 3 `<div>` figli.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: flex;` et `justify-content: center;`, contenant 3 `<div>` enfants.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: flex;` und `justify-content: center;`, das 3 `<div>`-Kinder enthält."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: flex; justify-content: center; }\n</style>\n<div class=\"container\">\n  <div>1</div>\n  <div>2</div>\n  <div>3</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).display === 'flex'",
+    "getComputedStyle(document.querySelector('.container')).justifyContent === 'center'",
+    "document.querySelectorAll('.container > div').length === 3"
+  ]
+}

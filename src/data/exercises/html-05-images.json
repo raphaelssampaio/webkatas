@@ -1,0 +1,36 @@
+{
+  "id": "html-05-images",
+  "trail": "html",
+  "order": 5,
+  "title": {
+    "pt": "Imagens",
+    "en": "Images",
+    "es": "Imágenes",
+    "it": "Immagini",
+    "fr": "Images",
+    "de": "Bilder"
+  },
+  "theory": {
+    "pt": "O elemento `<img>` exibe uma imagem através do atributo `src`. O atributo `alt` é obrigatório para acessibilidade: ele descreve a imagem para quem usa leitores de tela e aparece como texto alternativo quando a imagem não carrega.\nUm `alt` vazio ou ausente torna a imagem invisível para esses usuários, mesmo que ela esteja visualmente lá.",
+    "en": "The `<img>` element displays an image through the `src` attribute. The `alt` attribute is required for accessibility: it describes the image for screen reader users and shows as fallback text when the image fails to load.\nAn empty or missing `alt` makes the image effectively invisible to those users, even though it's visually present.",
+    "es": "El elemento `<img>` muestra una imagen mediante el atributo `src`. El atributo `alt` es obligatorio para la accesibilidad: describe la imagen para quienes usan lectores de pantalla y aparece como texto alternativo cuando la imagen no carga.\nUn `alt` vacío o ausente hace que la imagen sea efectivamente invisible para esos usuarios, aunque esté visualmente presente.",
+    "it": "L'elemento `<img>` mostra un'immagine tramite l'attributo `src`. L'attributo `alt` è obbligatorio per l'accessibilità: descrive l'immagine per chi usa screen reader e appare come testo alternativo quando l'immagine non si carica.\nUn `alt` vuoto o assente rende l'immagine effettivamente invisibile per questi utenti, anche se è visivamente presente.",
+    "fr": "L'élément `<img>` affiche une image via l'attribut `src`. L'attribut `alt` est obligatoire pour l'accessibilité : il décrit l'image pour les utilisateurs de lecteurs d'écran et s'affiche en texte de remplacement si l'image ne se charge pas.\nUn `alt` vide ou absent rend l'image effectivement invisible pour ces utilisateurs, même si elle est visuellement présente.",
+    "de": "Das Element `<img>` zeigt über das Attribut `src` ein Bild an. Das Attribut `alt` ist für die Barrierefreiheit erforderlich: Es beschreibt das Bild für Screenreader-Nutzer und erscheint als Ersatztext, wenn das Bild nicht lädt.\nEin leeres oder fehlendes `alt` macht das Bild für diese Nutzer praktisch unsichtbar, obwohl es visuell vorhanden ist."
+  },
+  "instructions": {
+    "pt": "Crie um `<img>` com um `src` qualquer e um `alt` descritivo com pelo menos 5 caracteres.",
+    "en": "Create an `<img>` with any `src` and a descriptive `alt` of at least 5 characters.",
+    "es": "Crea un `<img>` con cualquier `src` y un `alt` descriptivo de al menos 5 caracteres.",
+    "it": "Crea un `<img>` con un `src` qualsiasi e un `alt` descrittivo di almeno 5 caratteri.",
+    "fr": "Créez un `<img>` avec un `src` quelconque et un `alt` descriptif d'au moins 5 caractères.",
+    "de": "Erstelle ein `<img>` mit beliebigem `src` und einem beschreibenden `alt` mit mindestens 5 Zeichen."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<img src=\"logo.png\" alt=\"Company logo on a white background\">",
+  "tests": [
+    "document.querySelector('img') !== null",
+    "document.querySelector('img').hasAttribute('src') && document.querySelector('img').getAttribute('src').length > 0",
+    "document.querySelector('img').getAttribute('alt') !== null && document.querySelector('img').getAttribute('alt').length >= 5"
+  ]
+}

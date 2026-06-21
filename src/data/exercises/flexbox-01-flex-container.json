@@ -1,0 +1,35 @@
+{
+  "id": "flexbox-01-flex-container",
+  "trail": "flexbox",
+  "order": 1,
+  "title": {
+    "pt": "Container flex",
+    "en": "Flex container",
+    "es": "Contenedor flex",
+    "it": "Container flex",
+    "fr": "Conteneur flex",
+    "de": "Flex-Container"
+  },
+  "theory": {
+    "pt": "Antes do Flexbox, alinhar elementos lado a lado exigia truques como `float` ou `display: inline-block`, que traziam efeitos colaterais indesejados. `display: flex` transforma um elemento em um container flexível: seus filhos diretos passam a se comportar como \"itens flex\", organizados automaticamente em uma linha (por padrão).\nEsse é o primeiro passo de qualquer layout flexbox: sem `display: flex` no pai, nenhuma das outras propriedades flex tem efeito.",
+    "en": "Before Flexbox, aligning elements side by side required tricks like `float` or `display: inline-block`, which brought unwanted side effects. `display: flex` turns an element into a flexible container: its direct children become \"flex items\", automatically arranged in a row (by default).\nThat's the first step of any flexbox layout: without `display: flex` on the parent, none of the other flex properties have any effect.",
+    "es": "Antes de Flexbox, alinear elementos lado a lado requería trucos como `float` o `display: inline-block`, que traían efectos secundarios indeseados. `display: flex` convierte un elemento en un contenedor flexible: sus hijos directos pasan a comportarse como \"ítems flex\", organizados automáticamente en una fila (por defecto).\nEse es el primer paso de cualquier layout flexbox: sin `display: flex` en el padre, ninguna otra propiedad flex tiene efecto.",
+    "it": "Prima di Flexbox, allineare elementi fianco a fianco richiedeva trucchi come `float` o `display: inline-block`, che portavano effetti collaterali indesiderati. `display: flex` trasforma un elemento in un contenitore flessibile: i suoi figli diretti diventano \"elementi flex\", organizzati automaticamente in riga (per default).\nQuesto è il primo passo di qualsiasi layout flexbox: senza `display: flex` sul genitore, nessuna delle altre proprietà flex ha effetto.",
+    "fr": "Avant Flexbox, aligner des éléments côte à côte nécessitait des astuces comme `float` ou `display: inline-block`, qui apportaient des effets secondaires indésirables. `display: flex` transforme un élément en conteneur flexible : ses enfants directs deviennent des \"éléments flex\", organisés automatiquement en ligne (par défaut).\nC'est la première étape de tout layout flexbox : sans `display: flex` sur le parent, aucune autre propriété flex n'a d'effet.",
+    "de": "Vor Flexbox erforderte das Nebeneinander-Anordnen von Elementen Tricks wie `float` oder `display: inline-block`, die unerwünschte Nebeneffekte hatten. `display: flex` verwandelt ein Element in einen flexiblen Container: seine direkten Kinder werden zu \"Flex-Items\", standardmäßig automatisch in einer Reihe angeordnet.\nDas ist der erste Schritt jedes Flexbox-Layouts: Ohne `display: flex` auf dem Elternelement hat keine andere Flex-Eigenschaft eine Wirkung."
+  },
+  "instructions": {
+    "pt": "Crie um `<div class=\"container\">` com `display: flex;` contendo exatamente 3 `<div>` filhos diretos.",
+    "en": "Create a `<div class=\"container\">` with `display: flex;` containing exactly 3 direct child `<div>`s.",
+    "es": "Crea un `<div class=\"container\">` con `display: flex;` que contenga exactamente 3 `<div>` hijos directos.",
+    "it": "Crea un `<div class=\"container\">` con `display: flex;` contenente esattamente 3 `<div>` figli diretti.",
+    "fr": "Créez un `<div class=\"container\">` avec `display: flex;` contenant exactement 3 `<div>` enfants directs.",
+    "de": "Erstelle ein `<div class=\"container\">` mit `display: flex;`, das genau 3 direkte `<div>`-Kinder enthält."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .container { display: flex; }\n</style>\n<div class=\"container\">\n  <div>1</div>\n  <div>2</div>\n  <div>3</div>\n</div>",
+  "tests": [
+    "getComputedStyle(document.querySelector('.container')).display === 'flex'",
+    "document.querySelectorAll('.container > div').length === 3"
+  ]
+}

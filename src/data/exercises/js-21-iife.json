@@ -1,0 +1,36 @@
+{
+  "id": "js-21-iife",
+  "trail": "javascript",
+  "order": 21,
+  "title": {
+    "pt": "IIFE",
+    "en": "IIFE",
+    "es": "IIFE",
+    "it": "IIFE",
+    "fr": "IIFE",
+    "de": "IIFE"
+  },
+  "theory": {
+    "pt": "Uma IIFE (Immediately Invoked Function Expression) é uma função que é definida e chamada imediatamente, na mesma linha: `(function(){ ... })();`. Antes de `let`/`const` existirem, essa era a principal forma de criar um escopo isolado em JavaScript — qualquer `var` declarada dentro da IIFE não \"vaza\" para o escopo global, evitando colisões de nomes entre diferentes scripts na mesma página.\nMesmo hoje, esse padrão aparece em bibliotecas e em código que precisa rodar uma única vez sem poluir o espaço global.",
+    "en": "An IIFE (Immediately Invoked Function Expression) is a function that is defined and called immediately, on the same line: `(function(){ ... })();`. Before `let`/`const` existed, this was the main way to create an isolated scope in JavaScript — any `var` declared inside the IIFE doesn't \"leak\" into the global scope, avoiding name collisions between different scripts on the same page.\nEven today, this pattern shows up in libraries and in code that needs to run exactly once without polluting the global space.",
+    "es": "Una IIFE (Immediately Invoked Function Expression) es una función que se define y se llama inmediatamente, en la misma línea: `(function(){ ... })();`. Antes de que existieran `let`/`const`, esta era la principal forma de crear un ámbito aislado en JavaScript — cualquier `var` declarada dentro de la IIFE no \"se filtra\" al ámbito global, evitando colisiones de nombres entre diferentes scripts en la misma página.\nIncluso hoy, este patrón aparece en bibliotecas y en código que necesita ejecutarse una sola vez sin contaminar el espacio global.",
+    "it": "Una IIFE (Immediately Invoked Function Expression) è una funzione che viene definita e chiamata immediatamente, sulla stessa riga: `(function(){ ... })();`. Prima che esistessero `let`/`const`, questo era il modo principale per creare uno scope isolato in JavaScript — qualsiasi `var` dichiarata dentro la IIFE non \"fuoriesce\" nello scope globale, evitando collisioni di nomi tra diversi script nella stessa pagina.\nAnche oggi, questo pattern compare in librerie e in codice che deve eseguire una sola volta senza inquinare lo spazio globale.",
+    "fr": "Une IIFE (Immediately Invoked Function Expression) est une fonction définie et appelée immédiatement, sur la même ligne : `(function(){ ... })();`. Avant l'existence de `let`/`const`, c'était le principal moyen de créer un scope isolé en JavaScript — toute `var` déclarée dans l'IIFE ne \"fuit\" pas vers le scope global, évitant les collisions de noms entre différents scripts sur la même page.\nMême aujourd'hui, ce motif apparaît dans des bibliothèques et du code devant s'exécuter une seule fois sans polluer l'espace global.",
+    "de": "Eine IIFE (Immediately Invoked Function Expression) ist eine Funktion, die sofort definiert und in derselben Zeile aufgerufen wird: `(function(){ ... })();`. Bevor `let`/`const` existierten, war dies die wichtigste Möglichkeit, in JavaScript einen isolierten Geltungsbereich zu schaffen — jede innerhalb der IIFE deklarierte `var` \"sickert\" nicht in den globalen Geltungsbereich und vermeidet so Namenskollisionen zwischen verschiedenen Skripten auf derselben Seite.\nAuch heute findet sich dieses Muster in Bibliotheken und in Code, der genau einmal laufen muss, ohne den globalen Raum zu verschmutzen."
+  },
+  "instructions": {
+    "pt": "Escreva uma IIFE que declare duas variáveis locais, calcule a soma delas e exponha apenas o resultado final através de `window.resultadoIife`, sem deixar as variáveis intermediárias acessíveis fora da função.",
+    "en": "Write an IIFE that declares two local variables, calculates their sum, and exposes only the final result through `window.resultadoIife`, without leaving the intermediate variables accessible outside the function.",
+    "es": "Escribe una IIFE que declare dos variables locales, calcule su suma y exponga solo el resultado final a través de `window.resultadoIife`, sin dejar las variables intermedias accesibles fuera de la función.",
+    "it": "Scrivi una IIFE che dichiari due variabili locali, calcoli la loro somma ed esponga solo il risultato finale tramite `window.resultadoIife`, senza lasciare le variabili intermedie accessibili fuori dalla funzione.",
+    "fr": "Écrivez une IIFE qui déclare deux variables locales, calcule leur somme et n'exposez que le résultat final via `window.resultadoIife`, sans laisser les variables intermédiaires accessibles hors de la fonction.",
+    "de": "Schreibe eine IIFE, die zwei lokale Variablen deklariert, deren Summe berechnet und nur das Endergebnis über `window.resultadoIife` verfügbar macht, ohne die Zwischenvariablen außerhalb der Funktion zugänglich zu lassen."
+  },
+  "starter": "// TODO: write an IIFE that exposes only window.resultadoIife\n",
+  "solution": "(function() {\n  var a = 5;\n  var b = 10;\n  var resultado = a + b;\n  window.resultadoIife = resultado;\n})();",
+  "tests": [
+    "typeof a === 'undefined'",
+    "typeof resultadoIife === 'number'",
+    "resultadoIife === 15"
+  ]
+}

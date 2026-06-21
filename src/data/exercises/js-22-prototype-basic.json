@@ -1,0 +1,37 @@
+{
+  "id": "js-22-prototype-basic",
+  "trail": "javascript",
+  "order": 22,
+  "title": {
+    "pt": "Prototype básico",
+    "en": "Basic prototype",
+    "es": "Prototype básico",
+    "it": "Prototype di base",
+    "fr": "Prototype de base",
+    "de": "Grundlegender Prototype"
+  },
+  "theory": {
+    "pt": "Antes de `class` existir em JavaScript, objetos eram criados com funções construtoras (chamadas com `new`) e métodos compartilhados eram colocados no `prototype` da função, não dentro do construtor. Isso importa por eficiência de memória: se você definir um método dentro do construtor, cada instância criada com `new` recebe sua própria cópia da função; se você o define no `prototype`, todas as instâncias compartilham a mesma função na memória.\n`this`, dentro do construtor, se refere ao novo objeto sendo criado.",
+    "en": "Before `class` existed in JavaScript, objects were built with constructor functions (called with `new`), and shared methods were placed on the function's `prototype`, not inside the constructor. This matters for memory efficiency: if you define a method inside the constructor, every instance created with `new` gets its own copy of the function; if you define it on the `prototype`, all instances share the same function in memory.\n`this`, inside the constructor, refers to the new object being created.",
+    "es": "Antes de que `class` existiera en JavaScript, los objetos se creaban con funciones constructoras (llamadas con `new`), y los métodos compartidos se colocaban en el `prototype` de la función, no dentro del constructor. Esto importa por eficiencia de memoria: si defines un método dentro del constructor, cada instancia creada con `new` recibe su propia copia de la función; si lo defines en el `prototype`, todas las instancias comparten la misma función en memoria.\n`this`, dentro del constructor, se refiere al nuevo objeto que se está creando.",
+    "it": "Prima che `class` esistesse in JavaScript, gli oggetti venivano creati con funzioni costruttore (chiamate con `new`), e i metodi condivisi venivano posti sul `prototype` della funzione, non dentro il costruttore. Questo conta per l'efficienza della memoria: se definisci un metodo dentro il costruttore, ogni istanza creata con `new` riceve una propria copia della funzione; se lo definisci sul `prototype`, tutte le istanze condividono la stessa funzione in memoria.\n`this`, dentro il costruttore, si riferisce al nuovo oggetto che viene creato.",
+    "fr": "Avant l'existence de `class` en JavaScript, les objets étaient créés avec des fonctions constructeurs (appelées avec `new`), et les méthodes partagées étaient placées sur le `prototype` de la fonction, pas dans le constructeur. Cela compte pour l'efficacité mémoire : si vous définissez une méthode dans le constructeur, chaque instance créée avec `new` reçoit sa propre copie de la fonction ; si vous la définissez sur le `prototype`, toutes les instances partagent la même fonction en mémoire.\n`this`, dans le constructeur, fait référence au nouvel objet en cours de création.",
+    "de": "Bevor es `class` in JavaScript gab, wurden Objekte mit Konstruktorfunktionen erstellt (mit `new` aufgerufen), und gemeinsam genutzte Methoden wurden auf dem `prototype` der Funktion platziert, nicht im Konstruktor. Das ist wichtig für die Speichereffizienz: Definierst du eine Methode im Konstruktor, erhält jede mit `new` erstellte Instanz ihre eigene Kopie der Funktion; definierst du sie auf dem `prototype`, teilen sich alle Instanzen dieselbe Funktion im Speicher.\n`this` bezieht sich im Konstruktor auf das neu erstellte Objekt."
+  },
+  "instructions": {
+    "pt": "Crie uma função construtora `Pessoa(nome, idade)` que define `this.nome` e `this.idade`. Adicione um método `saudar` no `Pessoa.prototype` que retorne \"Olá, eu sou [nome] e tenho [idade] anos.\". Crie `pessoa1 = new Pessoa(\"Ana\", 25)`.",
+    "en": "Create a `Pessoa(nome, idade)` constructor function that sets `this.nome` and `this.idade`. Add a `saudar` method on `Pessoa.prototype` that returns \"Olá, eu sou [nome] e tenho [idade] anos.\". Create `pessoa1 = new Pessoa(\"Ana\", 25)`.",
+    "es": "Crea una función constructora `Pessoa(nome, idade)` que defina `this.nome` y `this.idade`. Añade un método `saudar` en `Pessoa.prototype` que devuelva \"Olá, eu sou [nome] e tenho [idade] anos.\". Crea `pessoa1 = new Pessoa(\"Ana\", 25)`.",
+    "it": "Crea una funzione costruttore `Pessoa(nome, idade)` che imposti `this.nome` e `this.idade`. Aggiungi un metodo `saudar` su `Pessoa.prototype` che restituisca \"Olá, eu sou [nome] e tenho [idade] anos.\". Crea `pessoa1 = new Pessoa(\"Ana\", 25)`.",
+    "fr": "Créez une fonction constructeur `Pessoa(nome, idade)` qui définit `this.nome` et `this.idade`. Ajoutez une méthode `saudar` sur `Pessoa.prototype` qui renvoie \"Olá, eu sou [nome] e tenho [idade] anos.\". Créez `pessoa1 = new Pessoa(\"Ana\", 25)`.",
+    "de": "Erstelle eine Konstruktorfunktion `Pessoa(nome, idade)`, die `this.nome` und `this.idade` setzt. Füge eine Methode `saudar` auf `Pessoa.prototype` hinzu, die \"Olá, eu sou [nome] e tenho [idade] anos.\" zurückgibt. Erstelle `pessoa1 = new Pessoa(\"Ana\", 25)`."
+  },
+  "starter": "// TODO: create \"Pessoa\", its prototype method \"saudar\", and \"pessoa1\"\n",
+  "solution": "function Pessoa(nome, idade) {\n  this.nome = nome;\n  this.idade = idade;\n}\nPessoa.prototype.saudar = function() {\n  return \"Olá, eu sou \" + this.nome + \" e tenho \" + this.idade + \" anos.\";\n};\nvar pessoa1 = new Pessoa(\"Ana\", 25);",
+  "tests": [
+    "typeof Pessoa === 'function'",
+    "typeof Pessoa.prototype.saudar === 'function'",
+    "pessoa1 instanceof Pessoa",
+    "pessoa1.saudar() === 'Olá, eu sou Ana e tenho 25 anos.'"
+  ]
+}

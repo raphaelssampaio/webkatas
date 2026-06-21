@@ -1,0 +1,35 @@
+{
+  "id": "js-17-array-reduce",
+  "trail": "javascript",
+  "order": 17,
+  "title": {
+    "pt": "Array.reduce",
+    "en": "Array.reduce",
+    "es": "Array.reduce",
+    "it": "Array.reduce",
+    "fr": "Array.reduce",
+    "de": "Array.reduce"
+  },
+  "theory": {
+    "pt": "`.reduce()` percorre um array e \"acumula\" um único valor a partir de todos os elementos — soma, produto, concatenação, ou qualquer outra combinação. A função recebe dois parâmetros: o acumulador (o valor acumulado até agora) e o item atual; o segundo argumento de `reduce` é o valor inicial do acumulador.\nÉ o método mais geral de todos os três (`map`, `filter`, `reduce`): qualquer coisa que `map` ou `filter` fazem também pode ser feita com `reduce`, mas o inverso não é verdade.",
+    "en": "`.reduce()` walks through an array and \"accumulates\" a single value from all the elements — sum, product, concatenation, or any other combination. The function receives two parameters: the accumulator (the value accumulated so far) and the current item; the second argument to `reduce` is the accumulator's initial value.\nIt's the most general of the three methods (`map`, `filter`, `reduce`): anything `map` or `filter` can do, `reduce` can also do, but not the other way around.",
+    "es": "`.reduce()` recorre un array y \"acumula\" un único valor a partir de todos los elementos — suma, producto, concatenación, o cualquier otra combinación. La función recibe dos parámetros: el acumulador (el valor acumulado hasta ahora) y el ítem actual; el segundo argumento de `reduce` es el valor inicial del acumulador.\nEs el método más general de los tres (`map`, `filter`, `reduce`): cualquier cosa que `map` o `filter` hagan también puede hacerse con `reduce`, pero lo inverso no es cierto.",
+    "it": "`.reduce()` scorre un array e \"accumula\" un singolo valore da tutti gli elementi — somma, prodotto, concatenazione, o qualsiasi altra combinazione. La funzione riceve due parametri: l'accumulatore (il valore accumulato finora) e l'elemento corrente; il secondo argomento di `reduce` è il valore iniziale dell'accumulatore.\nÈ il metodo più generale dei tre (`map`, `filter`, `reduce`): qualsiasi cosa `map` o `filter` facciano può essere fatta anche con `reduce`, ma non il contrario.",
+    "fr": "`.reduce()` parcourt un tableau et \"accumule\" une seule valeur à partir de tous les éléments — somme, produit, concatenation, ou toute autre combinaison. La fonction reçoit deux paramètres : l'accumulateur (la valeur accumulée jusqu'ici) et l'élément courant ; le deuxième argument de `reduce` est la valeur initiale de l'accumulateur.\nC'est la méthode la plus générale des trois (`map`, `filter`, `reduce`) : tout ce que `map` ou `filter` peuvent faire, `reduce` peut aussi le faire, mais l'inverse n'est pas vrai.",
+    "de": "`.reduce()` durchläuft ein Array und \"akkumuliert\" einen einzigen Wert aus allen Elementen — Summe, Produkt, Verkettung oder jede andere Kombination. Die Funktion erhält zwei Parameter: den Akkumulator (den bisher angesammelten Wert) und das aktuelle Element; das zweite Argument von `reduce` ist der Startwert des Akkumulators.\nEs ist die allgemeinste der drei Methoden (`map`, `filter`, `reduce`): alles, was `map` oder `filter` können, kann auch `reduce`, aber nicht umgekehrt."
+  },
+  "instructions": {
+    "pt": "A variável `numeros` (`[1, 2, 3, 4, 5]`) já está declarada. Use `.reduce()` para calcular `soma`, a soma de todos os números.",
+    "en": "The `numeros` variable (`[1, 2, 3, 4, 5]`) is already declared. Use `.reduce()` to calculate `soma`, the sum of all the numbers.",
+    "es": "La variable `numeros` (`[1, 2, 3, 4, 5]`) ya está declarada. Usa `.reduce()` para calcular `soma`, la suma de todos los números.",
+    "it": "La variabile `numeros` (`[1, 2, 3, 4, 5]`) è già dichiarata. Usa `.reduce()` per calcolare `soma`, la somma di tutti i numeri.",
+    "fr": "La variable `numeros` (`[1, 2, 3, 4, 5]`) est déjà déclarée. Utilisez `.reduce()` pour calculer `soma`, la somme de tous les nombres.",
+    "de": "Die Variable `numeros` (`[1, 2, 3, 4, 5]`) ist bereits deklariert. Nutze `.reduce()`, um `soma`, die Summe aller Zahlen, zu berechnen."
+  },
+  "starter": "var numeros = [1, 2, 3, 4, 5];\n// TODO: create \"soma\" using .reduce()\n",
+  "solution": "var numeros = [1, 2, 3, 4, 5];\nvar soma = numeros.reduce(function(acumulador, n) {\n  return acumulador + n;\n}, 0);",
+  "tests": [
+    "typeof soma === 'number'",
+    "soma === 15"
+  ]
+}

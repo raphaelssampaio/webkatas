@@ -1,0 +1,35 @@
+{
+  "id": "js-16-array-filter",
+  "trail": "javascript",
+  "order": 16,
+  "title": {
+    "pt": "Array.filter",
+    "en": "Array.filter",
+    "es": "Array.filter",
+    "it": "Array.filter",
+    "fr": "Array.filter",
+    "de": "Array.filter"
+  },
+  "theory": {
+    "pt": "O método `.filter()` cria um **novo** array contendo apenas os elementos para os quais a função de teste retorna `true`. É a forma idiomática de \"selecionar um subconjunto\" de uma lista — por exemplo, apenas produtos em estoque, ou apenas usuários ativos — sem precisar de um `for` com `if` e um array auxiliar criado manualmente.\nAssim como `map`, `filter` nunca modifica o array original.",
+    "en": "The `.filter()` method creates a **new** array containing only the elements for which the test function returns `true`. It's the idiomatic way to \"select a subset\" of a list — for example, only in-stock products, or only active users — without needing a `for` loop with an `if` and a manually built helper array.\nLike `map`, `filter` never modifies the original array.",
+    "es": "El método `.filter()` crea un **nuevo** array que contiene solo los elementos para los cuales la función de prueba devuelve `true`. Es la forma idiomática de \"seleccionar un subconjunto\" de una lista — por ejemplo, solo productos en stock, o solo usuarios activos — sin necesitar un `for` con `if` y un array auxiliar creado manualmente.\nIgual que `map`, `filter` nunca modifica el array original.",
+    "it": "Il metodo `.filter()` crea un **nuovo** array contenente solo gli elementi per cui la funzione di test restituisce `true`. È il modo idiomatico per \"selezionare un sottoinsieme\" di una lista — ad esempio, solo prodotti in stock, o solo utenti attivi — senza bisogno di un `for` con `if` e un array ausiliario creato manualmente.\nCome `map`, `filter` non modifica mai l'array originale.",
+    "fr": "La méthode `.filter()` crée un **nouveau** tableau ne contenant que les éléments pour lesquels la fonction de test renvoie `true`. C'est la façon idiomatique de \"sélectionner un sous-ensemble\" d'une liste — par exemple, seulement les produits en stock, ou seulement les utilisateurs actifs — sans avoir besoin d'un `for` avec un `if` et un tableau auxiliaire créé manuellement.\nComme `map`, `filter` ne modifie jamais le tableau original.",
+    "de": "Die Methode `.filter()` erzeugt ein **neues** Array, das nur die Elemente enthält, für die die Testfunktion `true` zurückgibt. Es ist die idiomatische Art, eine \"Teilmenge\" einer Liste auszuwählen — etwa nur Produkte auf Lager, oder nur aktive Nutzer — ohne eine `for`-Schleife mit `if` und ein manuell erstelltes Hilfsarray.\nWie `map` verändert `filter` nie das Original-Array."
+  },
+  "instructions": {
+    "pt": "A variável `numeros` (de 1 a 10) já está declarada. Use `.filter()` para criar `pares`, contendo apenas os números pares.",
+    "en": "The `numeros` variable (1 to 10) is already declared. Use `.filter()` to create `pares`, containing only the even numbers.",
+    "es": "La variable `numeros` (del 1 al 10) ya está declarada. Usa `.filter()` para crear `pares`, conteniendo solo los números pares.",
+    "it": "La variabile `numeros` (da 1 a 10) è già dichiarata. Usa `.filter()` per creare `pares`, contenente solo i numeri pari.",
+    "fr": "La variable `numeros` (de 1 à 10) est déjà déclarée. Utilisez `.filter()` pour créer `pares`, contenant uniquement les nombres pairs.",
+    "de": "Die Variable `numeros` (1 bis 10) ist bereits deklariert. Nutze `.filter()`, um `pares` zu erstellen, das nur die geraden Zahlen enthält."
+  },
+  "starter": "var numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];\n// TODO: create \"pares\" using .filter()\n",
+  "solution": "var numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];\nvar pares = numeros.filter(function(n) {\n  return n % 2 === 0;\n});",
+  "tests": [
+    "Array.isArray(pares) && pares.length === 5",
+    "pares.join(',') === '2,4,6,8,10'"
+  ]
+}

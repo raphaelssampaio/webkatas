@@ -1,0 +1,37 @@
+{
+  "id": "js-12-objects-basic",
+  "trail": "javascript",
+  "order": 12,
+  "title": {
+    "pt": "Objetos básicos",
+    "en": "Basic objects",
+    "es": "Objetos básicos",
+    "it": "Oggetti di base",
+    "fr": "Objets de base",
+    "de": "Grundlegende Objekte"
+  },
+  "theory": {
+    "pt": "Um array guarda uma lista de valores na ordem em que aparecem; um objeto guarda valores associados a chaves nomeadas, como um dicionário. Isso é mais expressivo quando os dados têm \"campos\" com significado próprio: `carro.marca` é muito mais claro do que `carro[0]`.\nObjetos são a estrutura de dados mais usada em JavaScript para representar \"coisas do mundo real\" — usuários, produtos, configurações — exatamente porque cada propriedade carrega seu próprio nome.",
+    "en": "An array stores a list of values in the order they appear; an object stores values associated with named keys, like a dictionary. This is more expressive when the data has \"fields\" with their own meaning: `carro.marca` is much clearer than `carro[0]`.\nObjects are the most common data structure in JavaScript for representing \"real-world things\" — users, products, settings — precisely because each property carries its own name.",
+    "es": "Un array guarda una lista de valores en el orden en que aparecen; un objeto guarda valores asociados a claves con nombre, como un diccionario. Esto es más expresivo cuando los datos tienen \"campos\" con significado propio: `carro.marca` es mucho más claro que `carro[0]`.\nLos objetos son la estructura de datos más usada en JavaScript para representar \"cosas del mundo real\" — usuarios, productos, configuraciones — precisamente porque cada propiedad tiene su propio nombre.",
+    "it": "Un array memorizza una lista di valori nell'ordine in cui appaiono; un oggetto memorizza valori associati a chiavi con nome, come un dizionario. Questo è più espressivo quando i dati hanno \"campi\" con un significato proprio: `carro.marca` è molto più chiaro di `carro[0]`.\nGli oggetti sono la struttura dati più usata in JavaScript per rappresentare \"cose del mondo reale\" — utenti, prodotti, impostazioni — proprio perché ogni proprietà porta il proprio nome.",
+    "fr": "Un tableau stocke une liste de valeurs dans l'ordre où elles apparaissent ; un objet stocke des valeurs associées à des clés nommées, comme un dictionnaire. C'est plus expressif quand les données ont des \"champs\" avec leur propre signification : `carro.marca` est bien plus clair que `carro[0]`.\nLes objets sont la structure de données la plus utilisée en JavaScript pour représenter des \"choses du monde réel\" — utilisateurs, produits, paramètres — précisément parce que chaque propriété porte son propre nom.",
+    "de": "Ein Array speichert eine Liste von Werten in der Reihenfolge, in der sie erscheinen; ein Objekt speichert Werte, die benannten Schlüsseln zugeordnet sind, wie ein Wörterbuch. Das ist ausdrucksstärker, wenn die Daten \"Felder\" mit eigener Bedeutung haben: `carro.marca` ist viel klarer als `carro[0]`.\nObjekte sind die meistgenutzte Datenstruktur in JavaScript, um \"Dinge der realen Welt\" darzustellen — Nutzer, Produkte, Einstellungen — gerade weil jede Eigenschaft ihren eigenen Namen trägt."
+  },
+  "instructions": {
+    "pt": "Crie um objeto `carro` com as propriedades `modelo` (string), `marca` (string), `ano` (number) e `cor` (string).",
+    "en": "Create a `carro` object with the properties `modelo` (string), `marca` (string), `ano` (number), and `cor` (string).",
+    "es": "Crea un objeto `carro` con las propiedades `modelo` (string), `marca` (string), `ano` (number) y `cor` (string).",
+    "it": "Crea un oggetto `carro` con le proprietà `modelo` (stringa), `marca` (stringa), `ano` (numero) e `cor` (stringa).",
+    "fr": "Créez un objet `carro` avec les propriétés `modelo` (chaîne), `marca` (chaîne), `ano` (nombre) et `cor` (chaîne).",
+    "de": "Erstelle ein Objekt `carro` mit den Eigenschaften `modelo` (String), `marca` (String), `ano` (Zahl) und `cor` (String)."
+  },
+  "starter": "// TODO: create the \"carro\" object\n",
+  "solution": "var carro = {\n  modelo: \"Civic\",\n  marca: \"Honda\",\n  ano: 2020,\n  cor: \"Preto\"\n};",
+  "tests": [
+    "typeof carro === 'object' && carro !== null",
+    "typeof carro.modelo === 'string' && typeof carro.marca === 'string'",
+    "typeof carro.ano === 'number'",
+    "typeof carro.cor === 'string'"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "js-13-object-methods",
+  "trail": "javascript",
+  "order": 13,
+  "title": {
+    "pt": "Métodos de objeto",
+    "en": "Object methods",
+    "es": "Métodos de objeto",
+    "it": "Metodi degli oggetti",
+    "fr": "Méthodes d'objet",
+    "de": "Objektmethoden"
+  },
+  "theory": {
+    "pt": "Um objeto pode ter funções como propriedades — chamadas de \"métodos\". Dentro de um método, a palavra-chave `this` se refere ao próprio objeto que chamou o método, permitindo acessar suas outras propriedades sem repetir o nome do objeto.\nIsso é o que torna um objeto \"vivo\": ele não apenas guarda dados, mas também sabe como descrevê-los ou processá-los.",
+    "en": "An object can have functions as properties — called \"methods\". Inside a method, the keyword `this` refers to the object that called the method, letting you access its other properties without repeating the object's name.\nThis is what makes an object feel \"alive\": it doesn't just hold data, it also knows how to describe or process it.",
+    "es": "Un objeto puede tener funciones como propiedades — llamadas \"métodos\". Dentro de un método, la palabra clave `this` se refiere al propio objeto que llamó al método, permitiendo acceder a sus otras propiedades sin repetir el nombre del objeto.\nEsto es lo que hace que un objeto esté \"vivo\": no solo guarda datos, también sabe cómo describirlos o procesarlos.",
+    "it": "Un oggetto può avere funzioni come proprietà — chiamate \"metodi\". All'interno di un metodo, la parola chiave `this` si riferisce all'oggetto stesso che ha chiamato il metodo, permettendo di accedere alle sue altre proprietà senza ripetere il nome dell'oggetto.\nQuesto è ciò che rende un oggetto \"vivo\": non si limita a contenere dati, sa anche come descriverli o elaborarli.",
+    "fr": "Un objet peut avoir des fonctions comme propriétés — appelées \"méthodes\". À l'intérieur d'une méthode, le mot-clé `this` fait référence à l'objet lui-même qui a appelé la méthode, permettant d'accéder à ses autres propriétés sans répéter le nom de l'objet.\nC'est ce qui rend un objet \"vivant\" : il ne se contente pas de stocker des données, il sait aussi les décrire ou les traiter.",
+    "de": "Ein Objekt kann Funktionen als Eigenschaften haben — genannt \"Methoden\". Innerhalb einer Methode bezieht sich das Schlüsselwort `this` auf das Objekt selbst, das die Methode aufgerufen hat, und erlaubt den Zugriff auf seine anderen Eigenschaften, ohne den Objektnamen zu wiederholen.\nDas macht ein Objekt \"lebendig\": Es speichert nicht nur Daten, sondern weiß auch, wie man sie beschreibt oder verarbeitet."
+  },
+  "instructions": {
+    "pt": "O objeto `carro` (com `modelo`, `marca`, `ano`, `cor`) já está declarado. Adicione um método `describe` que retorne uma string contendo todas as quatro informações.",
+    "en": "The `carro` object (with `modelo`, `marca`, `ano`, `cor`) is already declared. Add a `describe` method that returns a string containing all four pieces of information.",
+    "es": "El objeto `carro` (con `modelo`, `marca`, `ano`, `cor`) ya está declarado. Añade un método `describe` que devuelva una cadena con las cuatro informaciones.",
+    "it": "L'oggetto `carro` (con `modelo`, `marca`, `ano`, `cor`) è già dichiarato. Aggiungi un metodo `describe` che restituisca una stringa con tutte e quattro le informazioni.",
+    "fr": "L'objet `carro` (avec `modelo`, `marca`, `ano`, `cor`) est déjà déclaré. Ajoutez une méthode `describe` qui renvoie une chaîne contenant les quatre informations.",
+    "de": "Das Objekt `carro` (mit `modelo`, `marca`, `ano`, `cor`) ist bereits deklariert. Füge eine Methode `describe` hinzu, die einen String mit allen vier Informationen zurückgibt."
+  },
+  "starter": "var carro = {\n  modelo: \"Civic\",\n  marca: \"Honda\",\n  ano: 2020,\n  cor: \"Preto\"\n};\n// TODO: add the \"describe\" method\n",
+  "solution": "var carro = {\n  modelo: \"Civic\",\n  marca: \"Honda\",\n  ano: 2020,\n  cor: \"Preto\",\n  describe: function() {\n    return \"Marca: \" + this.marca + \", Modelo: \" + this.modelo + \", Ano: \" + this.ano + \", Cor: \" + this.cor;\n  }\n};",
+  "tests": [
+    "typeof carro.describe === 'function'",
+    "(function(){ var d = carro.describe(); return typeof d === 'string' && d.length > 10; })()",
+    "(function(){ var d = carro.describe(); return d.indexOf(carro.marca) !== -1 && d.indexOf(carro.modelo) !== -1; })()"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "html-01-first-page",
+  "trail": "html",
+  "order": 1,
+  "title": {
+    "pt": "Sua primeira página",
+    "en": "Your first page",
+    "es": "Tu primera página",
+    "it": "La tua prima pagina",
+    "fr": "Votre première page",
+    "de": "Deine erste Seite"
+  },
+  "theory": {
+    "pt": "Toda página HTML é construída com elementos que descrevem a estrutura e o significado do conteúdo, não a sua aparência. O elemento `<h1>` representa o título principal de uma página — deve existir apenas um por página, pois ele diz aos navegadores, leitores de tela e motores de busca qual é o assunto central do documento.\nEntender isso desde já evita um erro comum: usar tags por causa do tamanho da fonte que elas produzem, em vez de pelo significado que carregam. O HTML descreve \"o que é\", o CSS decide \"como aparece\".",
+    "en": "Every HTML page is built from elements that describe the structure and meaning of content, not its appearance. The `<h1>` element represents a page's main heading — there should be only one per page, because it tells browsers, screen readers, and search engines what the document is fundamentally about.\nUnderstanding this early avoids a common mistake: picking tags because of how big the text looks, instead of what they actually mean. HTML describes \"what something is\"; CSS decides \"how it looks\".",
+    "es": "Toda página HTML se construye con elementos que describen la estructura y el significado del contenido, no su apariencia. El elemento `<h1>` representa el título principal de una página — debe existir solo uno por página, porque le indica a los navegadores, lectores de pantalla y motores de búsqueda cuál es el tema central del documento.\nEntender esto desde el inicio evita un error común: elegir etiquetas por el tamaño de letra que producen, en lugar de por su significado. El HTML describe \"qué es algo\"; el CSS decide \"cómo se ve\".",
+    "it": "Ogni pagina HTML è costruita con elementi che descrivono la struttura e il significato del contenuto, non il suo aspetto. L'elemento `<h1>` rappresenta il titolo principale di una pagina — dovrebbe essercene solo uno per pagina, perché comunica a browser, screen reader e motori di ricerca qual è l'argomento centrale del documento.\nCapire questo da subito evita un errore comune: scegliere i tag in base alla dimensione del testo che producono, invece che al loro significato. L'HTML descrive \"cos'è qualcosa\"; il CSS decide \"come appare\".",
+    "fr": "Toute page HTML est construite à partir d'éléments qui décrivent la structure et le sens du contenu, pas son apparence. L'élément `<h1>` représente le titre principal d'une page — il ne doit y en avoir qu'un seul par page, car il indique aux navigateurs, lecteurs d'écran et moteurs de recherche le sujet central du document.\nComprendre cela dès le départ évite une erreur fréquente : choisir une balise pour la taille du texte qu'elle produit, plutôt que pour son sens. Le HTML décrit \"ce qu'est\" le contenu ; le CSS décide de \"son apparence\".",
+    "de": "Jede HTML-Seite besteht aus Elementen, die die Struktur und Bedeutung des Inhalts beschreiben, nicht sein Erscheinungsbild. Das Element `<h1>` stellt die Hauptüberschrift einer Seite dar — es sollte nur eine pro Seite geben, da es Browsern, Screenreadern und Suchmaschinen mitteilt, worum es im Dokument im Kern geht.\nDas früh zu verstehen, vermeidet einen häufigen Fehler: Tags wegen ihrer Schriftgröße zu wählen statt wegen ihrer Bedeutung. HTML beschreibt, \"was etwas ist\"; CSS entscheidet, \"wie es aussieht\"."
+  },
+  "instructions": {
+    "pt": "Dentro do `<body>`, crie um elemento `<h1>` cujo texto seja exatamente \"Hello, World!\".",
+    "en": "Inside the `<body>`, create an `<h1>` element whose text is exactly \"Hello, World!\".",
+    "es": "Dentro del `<body>`, crea un elemento `<h1>` cuyo texto sea exactamente \"Hello, World!\".",
+    "it": "All'interno del `<body>`, crea un elemento `<h1>` con testo esattamente \"Hello, World!\".",
+    "fr": "Dans le `<body>`, créez un élément `<h1>` dont le texte est exactement \"Hello, World!\".",
+    "de": "Erstelle innerhalb des `<body>` ein `<h1>`-Element mit dem exakten Text \"Hello, World!\"."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<h1>Hello, World!</h1>",
+  "tests": [
+    "document.querySelector('h1') !== null",
+    "document.querySelector('h1').textContent.trim() === 'Hello, World!'"
+  ]
+}

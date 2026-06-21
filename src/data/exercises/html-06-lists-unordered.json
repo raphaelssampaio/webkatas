@@ -1,0 +1,35 @@
+{
+  "id": "html-06-lists-unordered",
+  "trail": "html",
+  "order": 6,
+  "title": {
+    "pt": "Listas não ordenadas",
+    "en": "Unordered lists",
+    "es": "Listas no ordenadas",
+    "it": "Liste non ordinate",
+    "fr": "Listes non ordonnées",
+    "de": "Ungeordnete Listen"
+  },
+  "theory": {
+    "pt": "Uma lista não ordenada (`<ul>`) agrupa itens (`<li>`) quando a ordem entre eles não importa, como ingredientes de uma receita ou um menu de navegação. Cada `<li>` deve ficar diretamente dentro de um `<ul>` — o navegador depende dessa relação pai-filho para renderizar os marcadores e para que leitores de tela anunciem \"lista com N itens\".",
+    "en": "An unordered list (`<ul>`) groups items (`<li>`) when their order doesn't matter, like recipe ingredients or a navigation menu. Each `<li>` must sit directly inside a `<ul>` — the browser relies on that parent-child relationship to render bullets and for screen readers to announce \"list with N items\".",
+    "es": "Una lista no ordenada (`<ul>`) agrupa elementos (`<li>`) cuando el orden entre ellos no importa, como ingredientes de una receta o un menú de navegación. Cada `<li>` debe estar directamente dentro de un `<ul>` — el navegador depende de esa relación padre-hijo para renderizar las viñetas y para que los lectores de pantalla anuncien \"lista con N elementos\".",
+    "it": "Una lista non ordinata (`<ul>`) raggruppa elementi (`<li>`) quando il loro ordine non conta, come gli ingredienti di una ricetta o un menu di navigazione. Ogni `<li>` deve trovarsi direttamente dentro un `<ul>` — il browser si basa su questa relazione genitore-figlio per renderizzare i punti elenco e per far annunciare agli screen reader \"lista con N elementi\".",
+    "fr": "Une liste non ordonnée (`<ul>`) regroupe des éléments (`<li>`) quand leur ordre n'a pas d'importance, comme les ingrédients d'une recette ou un menu de navigation. Chaque `<li>` doit se trouver directement dans un `<ul>` — le navigateur s'appuie sur cette relation parent-enfant pour afficher les puces et permettre aux lecteurs d'écran d'annoncer \"liste de N éléments\".",
+    "de": "Eine ungeordnete Liste (`<ul>`) gruppiert Elemente (`<li>`), wenn ihre Reihenfolge keine Rolle spielt, etwa Zutaten eines Rezepts oder ein Navigationsmenü. Jedes `<li>` muss direkt in einem `<ul>` liegen — der Browser verlässt sich auf diese Eltern-Kind-Beziehung, um Aufzählungspunkte darzustellen, und Screenreader nutzen sie, um \"Liste mit N Elementen\" anzusagen."
+  },
+  "instructions": {
+    "pt": "Crie uma `<ul>` contendo exatamente 3 itens `<li>`.",
+    "en": "Create a `<ul>` containing exactly 3 `<li>` items.",
+    "es": "Crea una `<ul>` que contenga exactamente 3 elementos `<li>`.",
+    "it": "Crea una `<ul>` contenente esattamente 3 elementi `<li>`.",
+    "fr": "Créez une `<ul>` contenant exactement 3 éléments `<li>`.",
+    "de": "Erstelle eine `<ul>` mit genau 3 `<li>`-Elementen."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<ul>\n  <li>First item</li>\n  <li>Second item</li>\n  <li>Third item</li>\n</ul>",
+  "tests": [
+    "document.querySelector('ul') !== null",
+    "document.querySelectorAll('ul > li').length === 3"
+  ]
+}

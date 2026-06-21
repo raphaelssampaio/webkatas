@@ -1,0 +1,36 @@
+{
+  "id": "js-20-higher-order",
+  "trail": "javascript",
+  "order": 20,
+  "title": {
+    "pt": "Funções de alta ordem",
+    "en": "Higher-order functions",
+    "es": "Funciones de orden superior",
+    "it": "Funzioni di ordine superiore",
+    "fr": "Fonctions d'ordre supérieur",
+    "de": "Funktionen höherer Ordnung"
+  },
+  "theory": {
+    "pt": "Em JavaScript, funções são \"cidadãos de primeira classe\": podem ser guardadas em variáveis, passadas como argumento para outras funções, e retornadas por outras funções. Uma função que recebe outra função como parâmetro (ou retorna uma função) é chamada de \"função de alta ordem\".\nVocê já usou esse conceito sem perceber: `map`, `filter` e `reduce` são exatamente isso — funções de alta ordem que recebem a função de transformação como argumento.",
+    "en": "In JavaScript, functions are \"first-class citizens\": they can be stored in variables, passed as arguments to other functions, and returned by other functions. A function that receives another function as a parameter (or returns one) is called a \"higher-order function\".\nYou've already used this concept without noticing: `map`, `filter`, and `reduce` are exactly that — higher-order functions that receive the transformation function as an argument.",
+    "es": "En JavaScript, las funciones son \"ciudadanos de primera clase\": pueden guardarse en variables, pasarse como argumento a otras funciones, y ser devueltas por otras funciones. Una función que recibe otra función como parámetro (o devuelve una función) se llama \"función de orden superior\".\nYa has usado este concepto sin darte cuenta: `map`, `filter` y `reduce` son exactamente eso — funciones de orden superior que reciben la función de transformación como argumento.",
+    "it": "In JavaScript, le funzioni sono \"cittadini di prima classe\": possono essere salvate in variabili, passate come argomento ad altre funzioni, e restituite da altre funzioni. Una funzione che riceve un'altra funzione come parametro (o ne restituisce una) si chiama \"funzione di ordine superiore\".\nHai già usato questo concetto senza accorgertene: `map`, `filter` e `reduce` sono esattamente questo — funzioni di ordine superiore che ricevono la funzione di trasformazione come argomento.",
+    "fr": "En JavaScript, les fonctions sont des \"citoyens de première classe\" : elles peuvent être stockées dans des variables, passées en argument à d'autres fonctions, et renvoyées par d'autres fonctions. Une fonction qui reçoit une autre fonction en paramètre (ou en renvoie une) s'appelle une \"fonction d'ordre supérieur\".\nVous avez déjà utilisé ce concept sans le remarquer : `map`, `filter` et `reduce` sont exactement cela — des fonctions d'ordre supérieur qui reçoivent la fonction de transformation en argument.",
+    "de": "In JavaScript sind Funktionen \"First-Class Citizens\": Sie können in Variablen gespeichert, als Argument an andere Funktionen übergeben und von anderen Funktionen zurückgegeben werden. Eine Funktion, die eine andere Funktion als Parameter erhält (oder eine zurückgibt), nennt man \"Funktion höherer Ordnung\".\nDu hast dieses Konzept bereits unbemerkt verwendet: `map`, `filter` und `reduce` sind genau das — Funktionen höherer Ordnung, die die Transformationsfunktion als Argument erhalten."
+  },
+  "instructions": {
+    "pt": "Crie uma função `executar(operacao, valor)` que chame `operacao(valor)` e retorne o resultado. Crie também uma função `dobrar(n)` que retorne `n * 2`, e declare `resultado = executar(dobrar, 5)`.",
+    "en": "Create an `executar(operacao, valor)` function that calls `operacao(valor)` and returns the result. Also create a `dobrar(n)` function that returns `n * 2`, and declare `resultado = executar(dobrar, 5)`.",
+    "es": "Crea una función `executar(operacao, valor)` que llame a `operacao(valor)` y devuelva el resultado. Crea también una función `dobrar(n)` que devuelva `n * 2`, y declara `resultado = executar(dobrar, 5)`.",
+    "it": "Crea una funzione `executar(operacao, valor)` che chiami `operacao(valor)` e restituisca il risultato. Crea anche una funzione `dobrar(n)` che restituisca `n * 2`, e dichiara `resultado = executar(dobrar, 5)`.",
+    "fr": "Créez une fonction `executar(operacao, valor)` qui appelle `operacao(valor)` et renvoie le résultat. Créez aussi une fonction `dobrar(n)` qui renvoie `n * 2`, et déclarez `resultado = executar(dobrar, 5)`.",
+    "de": "Erstelle eine Funktion `executar(operacao, valor)`, die `operacao(valor)` aufruft und das Ergebnis zurückgibt. Erstelle außerdem eine Funktion `dobrar(n)`, die `n * 2` zurückgibt, und deklariere `resultado = executar(dobrar, 5)`."
+  },
+  "starter": "// TODO: create \"executar\", \"dobrar\" and \"resultado\"\n",
+  "solution": "function executar(operacao, valor) {\n  return operacao(valor);\n}\nfunction dobrar(n) {\n  return n * 2;\n}\nvar resultado = executar(dobrar, 5);",
+  "tests": [
+    "typeof executar === 'function'",
+    "executar(function(n){ return n + 1; }, 5) === 6",
+    "typeof resultado === 'number' && resultado === 10"
+  ]
+}

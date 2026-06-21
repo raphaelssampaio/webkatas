@@ -1,0 +1,35 @@
+{
+  "id": "css-03-id-selector",
+  "trail": "css",
+  "order": 3,
+  "title": {
+    "pt": "Seletor de ID",
+    "en": "ID selector",
+    "es": "Selector de ID",
+    "it": "Selettore ID",
+    "fr": "Sélecteur d'ID",
+    "de": "ID-Selektor"
+  },
+  "theory": {
+    "pt": "Um seletor de ID (`#nome { ... }`) tem maior especificidade que uma classe e deve apontar para um único elemento na página, já que IDs precisam ser únicos no HTML. Isso o torna ideal para estilizar um elemento bem específico, como o contêiner principal de uma seção, mas péssimo para estilos reutilizáveis — para isso, classes são a escolha certa.",
+    "en": "An ID selector (`#name { ... }`) has higher specificity than a class and should point to a single element on the page, since IDs must be unique in HTML. That makes it ideal for styling one very specific element, like a section's main container, but poor for reusable styles — for that, classes are the right choice.",
+    "es": "Un selector de ID (`#nombre { ... }`) tiene mayor especificidad que una clase y debe apuntar a un único elemento en la página, ya que los IDs deben ser únicos en el HTML. Esto lo hace ideal para estilizar un elemento muy específico, como el contenedor principal de una sección, pero malo para estilos reutilizables — para eso, las clases son la elección correcta.",
+    "it": "Un selettore di ID (`#nome { ... }`) ha una specificità maggiore di una classe e dovrebbe puntare a un singolo elemento nella pagina, poiché gli ID devono essere unici nell'HTML. Questo lo rende ideale per stilizzare un elemento molto specifico, come il contenitore principale di una sezione, ma scarso per stili riutilizzabili — per quello, le classi sono la scelta giusta.",
+    "fr": "Un sélecteur d'ID (`#nom { ... }`) a une spécificité plus élevée qu'une classe et doit pointer vers un seul élément de la page, car les ID doivent être uniques en HTML. Cela le rend idéal pour styliser un élément très spécifique, comme le conteneur principal d'une section, mais peu adapté aux styles réutilisables — pour cela, les classes sont le bon choix.",
+    "de": "Ein ID-Selektor (`#name { ... }`) hat eine höhere Spezifität als eine Klasse und sollte auf ein einzelnes Element auf der Seite verweisen, da IDs im HTML eindeutig sein müssen. Das macht ihn ideal, um ein ganz bestimmtes Element zu stylen, etwa den Hauptcontainer eines Abschnitts, aber ungeeignet für wiederverwendbare Stile — dafür sind Klassen die richtige Wahl."
+  },
+  "instructions": {
+    "pt": "Crie um `<div id=\"box\">` e, em um `<style>`, use o seletor `#box` para definir `background-color: yellow;`.",
+    "en": "Create a `<div id=\"box\">` and, in a `<style>` tag, use the `#box` selector to set `background-color: yellow;`.",
+    "es": "Crea un `<div id=\"box\">` y, en un `<style>`, usa el selector `#box` para definir `background-color: yellow;`.",
+    "it": "Crea un `<div id=\"box\">` e, in uno `<style>`, usa il selettore `#box` per impostare `background-color: yellow;`.",
+    "fr": "Créez un `<div id=\"box\">` et, dans une balise `<style>`, utilisez le sélecteur `#box` pour définir `background-color: yellow;`.",
+    "de": "Erstelle ein `<div id=\"box\">` und nutze in einem `<style>`-Tag den Selektor `#box`, um `background-color: yellow;` zu setzen."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  #box { background-color: yellow; }\n</style>\n<div id=\"box\">Box</div>",
+  "tests": [
+    "document.querySelector('#box') !== null",
+    "getComputedStyle(document.querySelector('#box')).backgroundColor === 'rgb(255, 255, 0)'"
+  ]
+}

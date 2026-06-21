@@ -1,0 +1,36 @@
+{
+  "id": "html-04-links",
+  "trail": "html",
+  "order": 4,
+  "title": {
+    "pt": "Links",
+    "en": "Links",
+    "es": "Enlaces",
+    "it": "Link",
+    "fr": "Liens",
+    "de": "Links"
+  },
+  "theory": {
+    "pt": "O elemento `<a>` (anchor) cria um link através do atributo `href`. Quando um link deve abrir em uma nova aba, usamos `target=\"_blank\"` — mas isso introduz um risco de segurança: a página aberta recebe acesso parcial à janela de origem via `window.opener`, podendo redirecioná-la (um ataque chamado \"tabnabbing\").\nPor isso, sempre que usar `target=\"_blank\"`, é boa prática adicionar `rel=\"noopener noreferrer\"` para cortar essa referência.",
+    "en": "The `<a>` (anchor) element creates a link through the `href` attribute. When a link should open in a new tab, we use `target=\"_blank\"` — but this introduces a security risk: the opened page gets partial access to the originating window via `window.opener`, and could redirect it (an attack called \"tabnabbing\").\nThat's why, whenever you use `target=\"_blank\"`, it's good practice to add `rel=\"noopener noreferrer\"` to cut off that reference.",
+    "es": "El elemento `<a>` (ancla) crea un enlace mediante el atributo `href`. Cuando un enlace debe abrirse en una pestaña nueva, usamos `target=\"_blank\"` — pero esto introduce un riesgo de seguridad: la página abierta obtiene acceso parcial a la ventana de origen vía `window.opener`, pudiendo redirigirla (un ataque llamado \"tabnabbing\").\nPor eso, siempre que uses `target=\"_blank\"`, es buena práctica añadir `rel=\"noopener noreferrer\"` para cortar esa referencia.",
+    "it": "L'elemento `<a>` (ancora) crea un link tramite l'attributo `href`. Quando un link deve aprirsi in una nuova scheda, usiamo `target=\"_blank\"` — ma questo introduce un rischio di sicurezza: la pagina aperta ottiene accesso parziale alla finestra di origine tramite `window.opener`, potendo reindirizzarla (un attacco chiamato \"tabnabbing\").\nPer questo, ogni volta che usi `target=\"_blank\"`, è buona norma aggiungere `rel=\"noopener noreferrer\"` per tagliare quel riferimento.",
+    "fr": "L'élément `<a>` (ancre) crée un lien via l'attribut `href`. Lorsqu'un lien doit s'ouvrir dans un nouvel onglet, on utilise `target=\"_blank\"` — mais cela introduit un risque de sécurité : la page ouverte obtient un accès partiel à la fenêtre d'origine via `window.opener`, pouvant la rediriger (une attaque appelée \"tabnabbing\").\nC'est pourquoi, dès que vous utilisez `target=\"_blank\"`, il est recommandé d'ajouter `rel=\"noopener noreferrer\"` pour couper cette référence.",
+    "de": "Das Element `<a>` (Anchor) erzeugt über das Attribut `href` einen Link. Soll ein Link in einem neuen Tab öffnen, verwenden wir `target=\"_blank\"` — das birgt jedoch ein Sicherheitsrisiko: Die geöffnete Seite erhält über `window.opener` teilweisen Zugriff auf das Ursprungsfenster und könnte es umleiten (ein Angriff namens \"Tabnabbing\").\nDeshalb sollte man bei `target=\"_blank\"` immer `rel=\"noopener noreferrer\"` ergänzen, um diese Referenz zu kappen."
+  },
+  "instructions": {
+    "pt": "Crie um link `<a>` que aponte para \"https://www.example.com\" e abra em uma nova aba.",
+    "en": "Create an `<a>` link that points to \"https://www.example.com\" and opens in a new tab.",
+    "es": "Crea un enlace `<a>` que apunte a \"https://www.example.com\" y se abra en una pestaña nueva.",
+    "it": "Crea un link `<a>` che punti a \"https://www.example.com\" e si apra in una nuova scheda.",
+    "fr": "Créez un lien `<a>` pointant vers \"https://www.example.com\" et s'ouvrant dans un nouvel onglet.",
+    "de": "Erstelle einen `<a>`-Link, der auf \"https://www.example.com\" zeigt und in einem neuen Tab öffnet."
+  },
+  "starter": "<!-- fill here -->",
+  "solution": "<a href=\"https://www.example.com\" target=\"_blank\" rel=\"noopener noreferrer\">Example</a>",
+  "tests": [
+    "document.querySelector('a') !== null",
+    "document.querySelector('a').getAttribute('href') === 'https://www.example.com'",
+    "document.querySelector('a').getAttribute('target') === '_blank'"
+  ]
+}

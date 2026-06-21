@@ -1,0 +1,36 @@
+{
+  "id": "css-09-multiple-classes",
+  "trail": "css",
+  "order": 9,
+  "title": {
+    "pt": "Múltiplas classes",
+    "en": "Multiple classes",
+    "es": "Múltiples clases",
+    "it": "Classi multiple",
+    "fr": "Classes multiples",
+    "de": "Mehrere Klassen"
+  },
+  "theory": {
+    "pt": "Um elemento pode receber mais de uma classe ao mesmo tempo, separadas por espaço no atributo `class`, como `class=\"bold red\"`. Cada classe contribui com suas próprias propriedades, e o navegador combina todas elas no elemento final.\nEssa composição é uma técnica poderosa: em vez de criar uma classe gigante para cada combinação visual, você cria classes pequenas e as combina conforme necessário.",
+    "en": "An element can receive more than one class at the same time, separated by spaces in the `class` attribute, like `class=\"bold red\"`. Each class contributes its own properties, and the browser combines all of them onto the final element.\nThis composition is a powerful technique: instead of creating one giant class for every visual combination, you build small classes and combine them as needed.",
+    "es": "Un elemento puede recibir más de una clase a la vez, separadas por espacio en el atributo `class`, como `class=\"bold red\"`. Cada clase aporta sus propias propiedades, y el navegador las combina todas en el elemento final.\nEsta composición es una técnica poderosa: en lugar de crear una clase gigante para cada combinación visual, creas clases pequeñas y las combinas según sea necesario.",
+    "it": "Un elemento può ricevere più di una classe contemporaneamente, separate da uno spazio nell'attributo `class`, come `class=\"bold red\"`. Ogni classe contribuisce con le proprie proprietà, e il browser le combina tutte sull'elemento finale.\nQuesta composizione è una tecnica potente: invece di creare una classe gigante per ogni combinazione visiva, crei classi piccole e le combini secondo necessità.",
+    "fr": "Un élément peut recevoir plusieurs classes à la fois, séparées par un espace dans l'attribut `class`, comme `class=\"bold red\"`. Chaque classe apporte ses propres propriétés, et le navigateur les combine toutes sur l'élément final.\nCette composition est une technique puissante : au lieu de créer une classe géante pour chaque combinaison visuelle, vous créez de petites classes et les combinez selon les besoins.",
+    "de": "Ein Element kann mehrere Klassen gleichzeitig erhalten, getrennt durch ein Leerzeichen im `class`-Attribut, wie `class=\"bold red\"`. Jede Klasse trägt ihre eigenen Eigenschaften bei, und der Browser kombiniert sie alle im finalen Element.\nDiese Kombination ist eine mächtige Technik: Statt eine riesige Klasse für jede visuelle Kombination zu erstellen, baut man kleine Klassen und kombiniert sie nach Bedarf."
+  },
+  "instructions": {
+    "pt": "Crie as classes `.bold` (com `font-weight: bold;`) e `.red` (com `color: red;`), e aplique ambas no mesmo `<p>`.",
+    "en": "Create the classes `.bold` (with `font-weight: bold;`) and `.red` (with `color: red;`), and apply both to the same `<p>`.",
+    "es": "Crea las clases `.bold` (con `font-weight: bold;`) y `.red` (con `color: red;`), y aplica ambas al mismo `<p>`.",
+    "it": "Crea le classi `.bold` (con `font-weight: bold;`) e `.red` (con `color: red;`), e applicale entrambe allo stesso `<p>`.",
+    "fr": "Créez les classes `.bold` (avec `font-weight: bold;`) et `.red` (avec `color: red;`), et appliquez les deux au même `<p>`.",
+    "de": "Erstelle die Klassen `.bold` (mit `font-weight: bold;`) und `.red` (mit `color: red;`) und wende beide auf dasselbe `<p>` an."
+  },
+  "starter": "<style>\n  /* fill here */\n</style>\n<!-- fill here -->",
+  "solution": "<style>\n  .bold { font-weight: bold; }\n  .red { color: red; }\n</style>\n<p class=\"bold red\">Text</p>",
+  "tests": [
+    "(function(){ var p = document.querySelector('p'); return !!p && p.classList.contains('bold') && p.classList.contains('red'); })()",
+    "(function(){ var w = getComputedStyle(document.querySelector('p')).fontWeight; return w === '700' || w === 'bold'; })()",
+    "getComputedStyle(document.querySelector('p')).color === 'rgb(255, 0, 0)'"
+  ]
+}
